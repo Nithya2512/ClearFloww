@@ -1,0 +1,17 @@
+{
+ "run_id": "main_xgb_rf40_692819",
+ "block": "main",
+ "model": "XGBoost",
+ "feature_set": "RF importance | top 40",
+ "method": "RF importance",
+ "n_features": 40,
+ "seed": 692819,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 29.8249,
+ "memory_increase_mb": 60.32,
+ "model_size_mb": 3.8195,
+ "inference_ms_per_flow": 0.022031,
+ "converged": true
+}

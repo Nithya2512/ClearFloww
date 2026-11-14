@@ -1,0 +1,17 @@
+{
+ "run_id": "main_lr_rf10_136548",
+ "block": "main",
+ "model": "Logistic Regression",
+ "feature_set": "RF importance | top 10",
+ "method": "RF importance",
+ "n_features": 10,
+ "seed": 136548,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 6.1127,
+ "memory_increase_mb": 12.26,
+ "model_size_mb": 0.0019,
+ "inference_ms_per_flow": 0.000136,
+ "converged": true
+}

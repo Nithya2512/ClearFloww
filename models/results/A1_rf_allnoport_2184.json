@@ -1,0 +1,17 @@
+{
+ "run_id": "A1_rf_allnoport_2184",
+ "block": "A1",
+ "model": "Random Forest",
+ "feature_set": "all 63 without Destination Port",
+ "method": "all",
+ "n_features": 62,
+ "seed": 2184,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 6.2816,
+ "memory_increase_mb": 35.94,
+ "model_size_mb": 20.0948,
+ "inference_ms_per_flow": 0.00832,
+ "converged": true
+}

@@ -1,0 +1,305 @@
+run_id,block,model,feature_set,method,n_features,seed,class_weight,repeat,train_rows,fit_seconds,memory_increase_mb,model_size_mb,inference_ms_per_flow,converged
+main_dt_anova10_425828,main,Decision Tree,ANOVA F | top 10,ANOVA F,10,425828,none,0,67290,0.274,2.73,0.2847,0.00011,True
+main_rf_anova10_425828,main,Random Forest,ANOVA F | top 10,ANOVA F,10,425828,none,0,67290,4.0116,42.94,26.6137,0.008382,True
+main_xgb_anova10_425828,main,XGBoost,ANOVA F | top 10,ANOVA F,10,425828,none,0,67290,17.4614,49.94,5.1584,0.037692,True
+main_lr_anova10_425828,main,Logistic Regression,ANOVA F | top 10,ANOVA F,10,425828,none,0,67290,6.0697,12.26,0.0019,9.4e-05,True
+main_dt_anova20_425828,main,Decision Tree,ANOVA F | top 20,ANOVA F,20,425828,none,0,67290,0.5687,2.41,0.1959,0.000191,True
+main_rf_anova20_425828,main,Random Forest,ANOVA F | top 20,ANOVA F,20,425828,none,0,67290,5.7074,39.96,22.7742,0.008061,True
+main_xgb_anova20_425828,main,XGBoost,ANOVA F | top 20,ANOVA F,20,425828,none,0,67290,13.5461,58.74,4.6811,0.016181,True
+main_lr_anova20_425828,main,Logistic Regression,ANOVA F | top 20,ANOVA F,20,425828,none,0,67290,9.055,17.66,0.0026,0.000139,True
+main_dt_anova40_425828,main,Decision Tree,ANOVA F | top 40,ANOVA F,40,425828,none,0,67290,1.0398,3.16,0.1187,0.000124,True
+main_rf_anova40_425828,main,Random Forest,ANOVA F | top 40,ANOVA F,40,425828,none,0,67290,5.6566,31.63,15.0633,0.007791,True
+main_xgb_anova40_425828,main,XGBoost,ANOVA F | top 40,ANOVA F,40,425828,none,0,67290,48.0,39.91,3.936,0.031886,True
+main_lr_anova40_425828,main,Logistic Regression,ANOVA F | top 40,ANOVA F,40,425828,none,0,67290,17.7222,28.52,0.004,0.000471,True
+main_dt_rfe10_425828,main,Decision Tree,DT-RFE | top 10,DT-RFE,10,425828,none,0,67290,0.2532,3.48,0.1661,0.000116,True
+main_rf_rfe10_425828,main,Random Forest,DT-RFE | top 10,DT-RFE,10,425828,none,0,67290,2.6779,35.41,17.4754,0.007332,True
+main_xgb_rfe10_425828,main,XGBoost,DT-RFE | top 10,DT-RFE,10,425828,none,0,67290,10.2147,45.66,4.4388,0.019568,True
+main_lr_rfe10_425828,main,Logistic Regression,DT-RFE | top 10,DT-RFE,10,425828,none,0,67290,4.0509,12.26,0.0019,0.000103,True
+main_dt_rfe20_425828,main,Decision Tree,DT-RFE | top 20,DT-RFE,20,425828,none,0,67290,0.495,2.36,0.1138,0.00011,True
+main_rf_rfe20_425828,main,Random Forest,DT-RFE | top 20,DT-RFE,20,425828,none,0,67290,4.8435,31.13,13.5923,0.007299,True
+main_xgb_rfe20_425828,main,XGBoost,DT-RFE | top 20,DT-RFE,20,425828,none,0,67290,19.3538,49.57,3.9979,0.024753,True
+main_lr_rfe20_425828,main,Logistic Regression,DT-RFE | top 20,DT-RFE,20,425828,none,0,67290,5.6641,17.67,0.0026,0.000118,True
+main_dt_rfe40_425828,main,Decision Tree,DT-RFE | top 40,DT-RFE,40,425828,none,0,67290,0.9939,2.35,0.1099,0.000134,True
+main_rf_rfe40_425828,main,Random Forest,DT-RFE | top 40,DT-RFE,40,425828,none,0,67290,4.3559,31.16,15.0645,0.004545,True
+main_xgb_rfe40_425828,main,XGBoost,DT-RFE | top 40,DT-RFE,40,425828,none,0,67290,25.3856,59.17,3.952,0.030702,True
+main_lr_rfe40_425828,main,Logistic Regression,DT-RFE | top 40,DT-RFE,40,425828,none,0,67290,9.5338,28.59,0.004,0.000226,True
+main_dt_rf10_425828,main,Decision Tree,RF importance | top 10,RF importance,10,425828,none,0,67290,0.3194,2.36,0.1424,9.6e-05,True
+main_rf_rf10_425828,main,Random Forest,RF importance | top 10,RF importance,10,425828,none,0,67290,2.8901,33.93,17.3125,0.007534,True
+main_xgb_rf10_425828,main,XGBoost,RF importance | top 10,RF importance,10,425828,none,0,67290,15.664,45.93,4.3588,0.026417,True
+main_lr_rf10_425828,main,Logistic Regression,RF importance | top 10,RF importance,10,425828,none,0,67290,10.8281,12.5,0.0019,0.000238,True
+main_dt_rf20_425828,main,Decision Tree,RF importance | top 20,RF importance,20,425828,none,0,67290,0.6036,3.95,0.1242,0.000212,True
+main_rf_rf20_425828,main,Random Forest,RF importance | top 20,RF importance,20,425828,none,0,67290,6.3202,32.9,15.77,0.007497,True
+main_xgb_rf20_425828,main,XGBoost,RF importance | top 20,RF importance,20,425828,none,0,67290,22.8497,50.06,4.1025,0.031558,True
+main_lr_rf20_425828,main,Logistic Regression,RF importance | top 20,RF importance,20,425828,none,0,67290,12.0532,17.66,0.0026,0.000304,True
+main_dt_rf40_425828,main,Decision Tree,RF importance | top 40,RF importance,40,425828,none,0,67290,1.4329,2.36,0.1184,0.000321,True
+main_rf_rf40_425828,main,Random Forest,RF importance | top 40,RF importance,40,425828,none,0,67290,8.8133,31.33,15.0661,0.007964,True
+main_xgb_rf40_425828,main,XGBoost,RF importance | top 40,RF importance,40,425828,none,0,67290,36.62,57.68,3.9311,0.030264,True
+main_lr_rf40_425828,main,Logistic Regression,RF importance | top 40,RF importance,40,425828,none,0,67290,16.0341,28.52,0.004,0.00048,True
+main_dt_all_425828,main,Decision Tree,all 63,all,63,425828,none,0,67290,1.5339,2.38,0.1081,0.000185,True
+main_rf_all_425828,main,Random Forest,all 63,all,63,425828,none,0,67290,4.9988,33.69,16.6007,0.00632,True
+main_xgb_all_425828,main,XGBoost,all 63,all,63,425828,none,0,67290,35.9281,67.37,3.8702,0.021246,True
+main_lr_all_425828,main,Logistic Regression,all 63,all,63,425828,none,0,67290,9.9933,41.1,0.0055,0.000414,True
+main_dt_anova10_142707,main,Decision Tree,ANOVA F | top 10,ANOVA F,10,142707,none,0,67290,0.3722,2.54,0.2838,0.00012,True
+main_rf_anova10_142707,main,Random Forest,ANOVA F | top 10,ANOVA F,10,142707,none,0,67290,4.5661,44.42,26.5344,0.008541,True
+main_xgb_anova10_142707,main,XGBoost,ANOVA F | top 10,ANOVA F,10,142707,none,0,67290,16.2989,51.63,5.0297,0.037089,True
+main_lr_anova10_142707,main,Logistic Regression,ANOVA F | top 10,ANOVA F,10,142707,none,0,67290,14.6008,12.5,0.0019,0.000242,True
+main_dt_anova20_142707,main,Decision Tree,ANOVA F | top 20,ANOVA F,20,142707,none,0,67290,0.4861,2.53,0.1956,0.000106,True
+main_rf_anova20_142707,main,Random Forest,ANOVA F | top 20,ANOVA F,20,142707,none,0,67290,5.5243,40.71,22.7542,0.008464,True
+main_xgb_anova20_142707,main,XGBoost,ANOVA F | top 20,ANOVA F,20,142707,none,0,67290,25.1723,55.29,4.5567,0.036475,True
+main_lr_anova20_142707,main,Logistic Regression,ANOVA F | top 20,ANOVA F,20,142707,none,0,67290,20.4191,17.65,0.0026,0.00031,True
+main_dt_anova40_142707,main,Decision Tree,ANOVA F | top 40,ANOVA F,40,142707,none,0,67290,0.9636,3.82,0.1111,0.000124,True
+main_rf_anova40_142707,main,Random Forest,ANOVA F | top 40,ANOVA F,40,142707,none,0,67290,7.7227,31.57,14.8748,0.007917,True
+main_xgb_anova40_142707,main,XGBoost,ANOVA F | top 40,ANOVA F,40,142707,none,0,67290,32.2735,57.36,3.8253,0.02528,True
+main_lr_anova40_142707,main,Logistic Regression,ANOVA F | top 40,ANOVA F,40,142707,none,0,67290,14.8046,28.48,0.004,0.000455,True
+main_dt_rfe10_142707,main,Decision Tree,DT-RFE | top 10,DT-RFE,10,142707,none,0,67290,0.2422,2.54,0.1789,0.00011,True
+main_rf_rfe10_142707,main,Random Forest,DT-RFE | top 10,DT-RFE,10,142707,none,0,67290,3.2556,34.4,18.1032,0.007155,True
+main_xgb_rfe10_142707,main,XGBoost,DT-RFE | top 10,DT-RFE,10,142707,none,0,67290,15.9909,47.96,4.4702,0.033059,True
+main_lr_rfe10_142707,main,Logistic Regression,DT-RFE | top 10,DT-RFE,10,142707,none,0,67290,10.0941,12.26,0.0019,0.000223,True
+main_dt_rfe20_142707,main,Decision Tree,DT-RFE | top 20,DT-RFE,20,142707,none,0,67290,0.4202,2.35,0.1047,0.000101,True
+main_rf_rfe20_142707,main,Random Forest,DT-RFE | top 20,DT-RFE,20,142707,none,0,67290,4.1644,30.88,13.4491,0.007484,True
+main_xgb_rfe20_142707,main,XGBoost,DT-RFE | top 20,DT-RFE,20,142707,none,0,67290,23.0664,48.48,3.8294,0.030218,True
+main_lr_rfe20_142707,main,Logistic Regression,DT-RFE | top 20,DT-RFE,20,142707,none,0,67290,13.5063,17.7,0.0026,0.000332,True
+main_dt_rfe40_142707,main,Decision Tree,DT-RFE | top 40,DT-RFE,40,142707,none,0,67290,0.9374,3.02,0.1011,0.000394,True
+main_rf_rfe40_142707,main,Random Forest,DT-RFE | top 40,DT-RFE,40,142707,none,0,67290,7.257,31.02,14.3391,0.00813,True
+main_xgb_rfe40_142707,main,XGBoost,DT-RFE | top 40,DT-RFE,40,142707,none,0,67290,38.4106,57.25,3.7981,0.020446,True
+main_lr_rfe40_142707,main,Logistic Regression,DT-RFE | top 40,DT-RFE,40,142707,none,0,67290,12.5092,28.52,0.004,0.000342,True
+main_dt_rf10_142707,main,Decision Tree,RF importance | top 10,RF importance,10,142707,none,0,67290,0.6079,2.41,0.1406,0.000194,True
+main_rf_rf10_142707,main,Random Forest,RF importance | top 10,RF importance,10,142707,none,0,67290,4.5741,33.24,17.1048,0.005618,True
+main_xgb_rf10_142707,main,XGBoost,RF importance | top 10,RF importance,10,142707,none,0,67290,13.8943,45.54,4.3394,0.024663,True
+main_lr_rf10_142707,main,Logistic Regression,RF importance | top 10,RF importance,10,142707,none,0,67290,7.9395,12.27,0.0019,0.000182,True
+main_dt_rf20_142707,main,Decision Tree,RF importance | top 20,RF importance,20,142707,none,0,67290,1.5377,2.27,0.1202,0.000225,True
+main_rf_rf20_142707,main,Random Forest,RF importance | top 20,RF importance,20,142707,none,0,67290,7.0198,31.54,15.5702,0.006594,True
+main_xgb_rf20_142707,main,XGBoost,RF importance | top 20,RF importance,20,142707,none,0,67290,17.9162,46.59,3.9296,0.023904,True
+main_lr_rf20_142707,main,Logistic Regression,RF importance | top 20,RF importance,20,142707,none,0,67290,7.5119,17.67,0.0026,0.000205,True
+main_dt_rf40_142707,main,Decision Tree,RF importance | top 40,RF importance,40,142707,none,0,67290,1.0696,2.8,0.1084,0.000216,True
+main_rf_rf40_142707,main,Random Forest,RF importance | top 40,RF importance,40,142707,none,0,67290,6.0631,31.85,14.6605,0.005198,True
+main_xgb_rf40_142707,main,XGBoost,RF importance | top 40,RF importance,40,142707,none,0,67290,24.8105,58.28,3.7925,0.01867,True
+main_lr_rf40_142707,main,Logistic Regression,RF importance | top 40,RF importance,40,142707,none,0,67290,9.7236,28.52,0.004,0.000299,True
+main_dt_all_142707,main,Decision Tree,all 63,all,63,142707,none,0,67290,1.1803,2.35,0.1005,0.000274,True
+main_rf_all_142707,main,Random Forest,all 63,all,63,142707,none,0,67290,5.3881,32.19,16.206,0.006152,True
+main_xgb_all_142707,main,XGBoost,all 63,all,63,142707,none,0,67290,35.1287,67.3,3.7553,0.01669,True
+main_lr_all_142707,main,Logistic Regression,all 63,all,63,142707,none,0,67290,8.0464,41.11,0.0055,0.000349,True
+main_dt_anova10_692819,main,Decision Tree,ANOVA F | top 10,ANOVA F,10,692819,none,0,67290,0.3082,2.53,0.2756,9.8e-05,True
+main_rf_anova10_692819,main,Random Forest,ANOVA F | top 10,ANOVA F,10,692819,none,0,67290,2.9297,43.5,26.6332,0.004542,True
+main_xgb_anova10_692819,main,XGBoost,ANOVA F | top 10,ANOVA F,10,692819,none,0,67290,9.0587,49.7,5.1333,0.016679,True
+main_lr_anova10_692819,main,Logistic Regression,ANOVA F | top 10,ANOVA F,10,692819,none,0,67290,5.5026,12.26,0.0019,9.8e-05,True
+main_dt_anova20_692819,main,Decision Tree,ANOVA F | top 20,ANOVA F,20,692819,none,0,67290,0.4395,2.36,0.1889,0.000109,True
+main_rf_anova20_692819,main,Random Forest,ANOVA F | top 20,ANOVA F,20,692819,none,0,67290,3.5094,38.65,22.4903,0.005458,True
+main_xgb_anova20_692819,main,XGBoost,ANOVA F | top 20,ANOVA F,20,692819,none,0,67290,19.0752,56.13,4.6244,0.016419,True
+main_lr_anova20_692819,main,Logistic Regression,ANOVA F | top 20,ANOVA F,20,692819,none,0,67290,7.7702,17.95,0.0026,0.000134,True
+main_dt_anova40_692819,main,Decision Tree,ANOVA F | top 40,ANOVA F,40,692819,none,0,67290,1.2918,2.38,0.1065,0.000205,True
+main_rf_anova40_692819,main,Random Forest,ANOVA F | top 40,ANOVA F,40,692819,none,0,67290,5.8082,32.35,14.8766,0.007087,True
+main_xgb_anova40_692819,main,XGBoost,ANOVA F | top 40,ANOVA F,40,692819,none,0,67290,26.1861,58.38,3.8308,0.020795,True
+main_lr_anova40_692819,main,Logistic Regression,ANOVA F | top 40,ANOVA F,40,692819,none,0,67290,10.9693,28.55,0.004,0.000235,True
+main_dt_rfe10_692819,main,Decision Tree,DT-RFE | top 10,DT-RFE,10,692819,none,0,67290,0.2244,3.19,0.164,9.8e-05,True
+main_rf_rfe10_692819,main,Random Forest,DT-RFE | top 10,DT-RFE,10,692819,none,0,67290,3.2371,33.41,16.864,0.005868,True
+main_xgb_rfe10_692819,main,XGBoost,DT-RFE | top 10,DT-RFE,10,692819,none,0,67290,12.1233,44.96,4.3745,0.0217,True
+main_lr_rfe10_692819,main,Logistic Regression,DT-RFE | top 10,DT-RFE,10,692819,none,0,67290,6.7736,12.26,0.0019,0.0001,True
+main_dt_rfe20_692819,main,Decision Tree,DT-RFE | top 20,DT-RFE,20,692819,none,0,67290,0.4765,2.35,0.1071,0.000131,True
+main_rf_rfe20_692819,main,Random Forest,DT-RFE | top 20,DT-RFE,20,692819,none,0,67290,4.3654,30.45,13.1943,0.005456,True
+main_xgb_rfe20_692819,main,XGBoost,DT-RFE | top 20,DT-RFE,20,692819,none,0,67290,15.3733,47.71,3.8711,0.020925,True
+main_lr_rfe20_692819,main,Logistic Regression,DT-RFE | top 20,DT-RFE,20,692819,none,0,67290,7.5429,17.67,0.0026,0.000172,True
+main_dt_rfe40_692819,main,Decision Tree,DT-RFE | top 40,DT-RFE,40,692819,none,0,67290,0.8506,2.38,0.1041,0.000196,True
+main_rf_rfe40_692819,main,Random Forest,DT-RFE | top 40,DT-RFE,40,692819,none,0,67290,5.936,31.3,14.2311,0.005742,True
+main_xgb_rfe40_692819,main,XGBoost,DT-RFE | top 40,DT-RFE,40,692819,none,0,67290,28.7747,59.44,3.8398,0.024666,True
+main_lr_rfe40_692819,main,Logistic Regression,DT-RFE | top 40,DT-RFE,40,692819,none,0,67290,7.5838,28.55,0.004,0.000201,True
+main_dt_rf10_692819,main,Decision Tree,RF importance | top 10,RF importance,10,692819,none,0,67290,0.7105,2.27,0.1418,0.000208,True
+main_rf_rf10_692819,main,Random Forest,RF importance | top 10,RF importance,10,692819,none,0,67290,4.3188,34.14,17.1726,0.005955,True
+main_xgb_rf10_692819,main,XGBoost,RF importance | top 10,RF importance,10,692819,none,0,67290,15.1065,47.3,4.3983,0.023995,True
+main_lr_rf10_692819,main,Logistic Regression,RF importance | top 10,RF importance,10,692819,none,0,67290,5.6976,12.26,0.0019,0.000163,True
+main_dt_rf20_692819,main,Decision Tree,RF importance | top 20,RF importance,20,692819,none,0,67290,0.749,0.68,0.1226,0.000112,True
+main_rf_rf20_692819,main,Random Forest,RF importance | top 20,RF importance,20,692819,none,0,67290,4.9685,32.16,15.4681,0.006667,True
+main_xgb_rf20_692819,main,XGBoost,RF importance | top 20,RF importance,20,692819,none,0,67290,15.9563,46.57,3.9154,0.022471,True
+main_lr_rf20_692819,main,Logistic Regression,RF importance | top 20,RF importance,20,692819,none,0,67290,7.8475,17.69,0.0026,0.000212,True
+main_dt_rf40_692819,main,Decision Tree,RF importance | top 40,RF importance,40,692819,none,0,67290,0.903,2.37,0.1105,0.000108,True
+main_rf_rf40_692819,main,Random Forest,RF importance | top 40,RF importance,40,692819,none,0,67290,7.5927,32.16,14.6081,0.007507,True
+main_xgb_rf40_692819,main,XGBoost,RF importance | top 40,RF importance,40,692819,none,0,67290,29.8249,60.32,3.8195,0.022031,True
+main_lr_rf40_692819,main,Logistic Regression,RF importance | top 40,RF importance,40,692819,none,0,67290,12.4445,28.53,0.004,0.000281,True
+main_dt_all_692819,main,Decision Tree,all 63,all,63,692819,none,0,67290,1.6829,3.55,0.1008,0.000249,True
+main_rf_all_692819,main,Random Forest,all 63,all,63,692819,none,0,67290,5.6937,32.67,16.1486,0.008764,True
+main_xgb_all_692819,main,XGBoost,all 63,all,63,692819,none,0,67290,42.2392,69.28,3.7101,0.027714,True
+main_lr_all_692819,main,Logistic Regression,all 63,all,63,692819,none,0,67290,10.4289,40.89,0.0055,0.000478,True
+main_dt_anova10_2184,main,Decision Tree,ANOVA F | top 10,ANOVA F,10,2184,none,0,67290,0.2842,2.59,0.2807,0.000121,True
+main_rf_anova10_2184,main,Random Forest,ANOVA F | top 10,ANOVA F,10,2184,none,0,67290,3.743,42.2,26.4484,0.006181,True
+main_xgb_anova10_2184,main,XGBoost,ANOVA F | top 10,ANOVA F,10,2184,none,0,67290,13.0848,51.86,5.181,0.028804,True
+main_lr_anova10_2184,main,Logistic Regression,ANOVA F | top 10,ANOVA F,10,2184,none,0,67290,10.1679,12.26,0.0019,0.00018,True
+main_dt_anova20_2184,main,Decision Tree,ANOVA F | top 20,ANOVA F,20,2184,none,0,67290,0.4334,2.53,0.1999,9.6e-05,True
+main_rf_anova20_2184,main,Random Forest,ANOVA F | top 20,ANOVA F,20,2184,none,0,67290,6.0613,40.49,23.0001,0.006582,True
+main_xgb_anova20_2184,main,XGBoost,ANOVA F | top 20,ANOVA F,20,2184,none,0,67290,22.7058,59.11,4.697,0.027233,True
+main_lr_anova20_2184,main,Logistic Regression,ANOVA F | top 20,ANOVA F,20,2184,none,0,67290,16.5685,17.67,0.0026,0.000198,True
+main_dt_anova40_2184,main,Decision Tree,ANOVA F | top 40,ANOVA F,40,2184,none,0,67290,1.565,1.87,0.1023,0.000237,True
+main_rf_anova40_2184,main,Random Forest,ANOVA F | top 40,ANOVA F,40,2184,none,0,67290,7.9623,32.19,14.7249,0.006628,True
+main_xgb_anova40_2184,main,XGBoost,ANOVA F | top 40,ANOVA F,40,2184,none,0,67290,29.5027,57.86,3.8975,0.021477,True
+main_lr_anova40_2184,main,Logistic Regression,ANOVA F | top 40,ANOVA F,40,2184,none,0,67290,11.4131,28.52,0.004,0.000342,True
+main_dt_rfe10_2184,main,Decision Tree,DT-RFE | top 10,DT-RFE,10,2184,none,0,67290,0.2266,2.36,0.1561,9.2e-05,True
+main_rf_rfe10_2184,main,Random Forest,DT-RFE | top 10,DT-RFE,10,2184,none,0,67290,2.7533,34.41,16.9357,0.004894,True
+main_xgb_rfe10_2184,main,XGBoost,DT-RFE | top 10,DT-RFE,10,2184,none,0,67290,12.25,45.42,4.4456,0.023091,True
+main_lr_rfe10_2184,main,Logistic Regression,DT-RFE | top 10,DT-RFE,10,2184,none,0,67290,8.4751,12.26,0.0019,0.000172,True
+main_dt_rfe20_2184,main,Decision Tree,DT-RFE | top 20,DT-RFE,20,2184,none,0,67290,0.4392,3.48,0.1056,0.000112,True
+main_rf_rfe20_2184,main,Random Forest,DT-RFE | top 20,DT-RFE,20,2184,none,0,67290,4.1854,30.14,13.1338,0.007896,True
+main_xgb_rfe20_2184,main,XGBoost,DT-RFE | top 20,DT-RFE,20,2184,none,0,67290,17.3533,47.48,3.9112,0.022383,True
+main_lr_rfe20_2184,main,Logistic Regression,DT-RFE | top 20,DT-RFE,20,2184,none,0,67290,9.508,17.66,0.0026,0.000184,True
+main_dt_rfe40_2184,main,Decision Tree,DT-RFE | top 40,DT-RFE,40,2184,none,0,67290,1.1964,2.35,0.0992,0.000247,True
+main_rf_rfe40_2184,main,Random Forest,DT-RFE | top 40,DT-RFE,40,2184,none,0,67290,6.8128,31.78,14.3491,0.007025,True
+main_xgb_rfe40_2184,main,XGBoost,DT-RFE | top 40,DT-RFE,40,2184,none,0,67290,31.741,58.57,3.8474,0.021883,True
+main_lr_rfe40_2184,main,Logistic Regression,DT-RFE | top 40,DT-RFE,40,2184,none,0,67290,9.1644,28.54,0.004,0.000327,True
+main_dt_rf10_2184,main,Decision Tree,RF importance | top 10,RF importance,10,2184,none,0,67290,0.3566,2.36,0.1454,9.5e-05,True
+main_rf_rf10_2184,main,Random Forest,RF importance | top 10,RF importance,10,2184,none,0,67290,4.5631,34.67,17.0784,0.00647,True
+main_xgb_rf10_2184,main,XGBoost,RF importance | top 10,RF importance,10,2184,none,0,67290,12.6699,45.64,4.388,0.024251,True
+main_lr_rf10_2184,main,Logistic Regression,RF importance | top 10,RF importance,10,2184,none,0,67290,6.0815,12.26,0.0019,0.000162,True
+main_dt_rf20_2184,main,Decision Tree,RF importance | top 20,RF importance,20,2184,none,0,67290,0.5905,2.36,0.1196,0.000112,True
+main_rf_rf20_2184,main,Random Forest,RF importance | top 20,RF importance,20,2184,none,0,67290,5.1701,31.36,15.3826,0.006887,True
+main_xgb_rf20_2184,main,XGBoost,RF importance | top 20,RF importance,20,2184,none,0,67290,18.2277,49.55,3.9837,0.024032,True
+main_lr_rf20_2184,main,Logistic Regression,RF importance | top 20,RF importance,20,2184,none,0,67290,6.9465,17.88,0.0026,0.000176,True
+main_dt_rf40_2184,main,Decision Tree,RF importance | top 40,RF importance,40,2184,none,0,67290,1.2645,2.36,0.1108,0.000218,True
+main_rf_rf40_2184,main,Random Forest,RF importance | top 40,RF importance,40,2184,none,0,67290,6.8627,32.03,14.5914,0.009223,True
+main_xgb_rf40_2184,main,XGBoost,RF importance | top 40,RF importance,40,2184,none,0,67290,35.2997,58.92,3.8584,0.029976,True
+main_lr_rf40_2184,main,Logistic Regression,RF importance | top 40,RF importance,40,2184,none,0,67290,11.8152,28.82,0.004,0.000314,True
+main_dt_all_2184,main,Decision Tree,all 63,all,63,2184,none,0,67290,2.2296,2.26,0.0977,0.000263,True
+main_rf_all_2184,main,Random Forest,all 63,all,63,2184,none,0,67290,7.464,33.55,16.1315,0.0074,True
+main_xgb_all_2184,main,XGBoost,all 63,all,63,2184,none,0,67290,40.2937,68.0,3.7602,0.022268,True
+main_lr_all_2184,main,Logistic Regression,all 63,all,63,2184,none,0,67290,11.138,41.12,0.0055,0.000388,True
+main_dt_anova10_136548,main,Decision Tree,ANOVA F | top 10,ANOVA F,10,136548,none,0,67290,0.3014,2.72,0.278,0.000117,True
+main_rf_anova10_136548,main,Random Forest,ANOVA F | top 10,ANOVA F,10,136548,none,0,67290,3.2991,43.66,26.8703,0.00619,True
+main_xgb_anova10_136548,main,XGBoost,ANOVA F | top 10,ANOVA F,10,136548,none,0,67290,14.7646,52.16,5.1506,0.030188,True
+main_lr_anova10_136548,main,Logistic Regression,ANOVA F | top 10,ANOVA F,10,136548,none,0,67290,12.0732,12.26,0.0019,0.000114,True
+main_dt_anova20_136548,main,Decision Tree,ANOVA F | top 20,ANOVA F,20,136548,none,0,67290,0.5076,3.83,0.1904,0.000178,True
+main_rf_anova20_136548,main,Random Forest,ANOVA F | top 20,ANOVA F,20,136548,none,0,67290,5.9017,40.05,22.9855,0.006764,True
+main_xgb_anova20_136548,main,XGBoost,ANOVA F | top 20,ANOVA F,20,136548,none,0,67290,23.1226,55.79,4.5383,0.026886,True
+main_lr_anova20_136548,main,Logistic Regression,ANOVA F | top 20,ANOVA F,20,136548,none,0,67290,13.1844,17.88,0.0026,0.000213,True
+main_dt_anova40_136548,main,Decision Tree,ANOVA F | top 40,ANOVA F,40,136548,none,0,67290,0.9361,2.35,0.1014,0.000108,True
+main_rf_anova40_136548,main,Random Forest,ANOVA F | top 40,ANOVA F,40,136548,none,0,67290,4.7976,31.51,14.4178,0.006237,True
+main_xgb_anova40_136548,main,XGBoost,ANOVA F | top 40,ANOVA F,40,136548,none,0,67290,28.1105,56.79,3.8191,0.023515,True
+main_lr_anova40_136548,main,Logistic Regression,ANOVA F | top 40,ANOVA F,40,136548,none,0,67290,10.8825,28.73,0.004,0.000302,True
+main_dt_rfe10_136548,main,Decision Tree,DT-RFE | top 10,DT-RFE,10,136548,none,0,67290,0.2419,2.58,0.1698,0.00011,True
+main_rf_rfe10_136548,main,Random Forest,DT-RFE | top 10,DT-RFE,10,136548,none,0,67290,3.7178,34.18,17.1683,0.005882,True
+main_xgb_rfe10_136548,main,XGBoost,DT-RFE | top 10,DT-RFE,10,136548,none,0,67290,13.0059,46.26,4.3511,0.024378,True
+main_lr_rfe10_136548,main,Logistic Regression,DT-RFE | top 10,DT-RFE,10,136548,none,0,67290,6.5203,12.26,0.0019,0.000195,True
+main_dt_rfe20_136548,main,Decision Tree,DT-RFE | top 20,DT-RFE,20,136548,none,0,67290,0.6316,3.58,0.1038,0.000231,True
+main_rf_rfe20_136548,main,Random Forest,DT-RFE | top 20,DT-RFE,20,136548,none,0,67290,4.6812,29.71,13.1229,0.00629,True
+main_xgb_rfe20_136548,main,XGBoost,DT-RFE | top 20,DT-RFE,20,136548,none,0,67290,18.305,46.52,3.8828,0.022299,True
+main_lr_rfe20_136548,main,Logistic Regression,DT-RFE | top 20,DT-RFE,20,136548,none,0,67290,8.0254,17.7,0.0026,0.000221,True
+main_dt_rfe40_136548,main,Decision Tree,DT-RFE | top 40,DT-RFE,40,136548,none,0,67290,1.8606,2.43,0.1005,0.000225,True
+main_rf_rfe40_136548,main,Random Forest,DT-RFE | top 40,DT-RFE,40,136548,none,0,67290,6.6887,31.79,14.3503,0.007416,True
+main_xgb_rfe40_136548,main,XGBoost,DT-RFE | top 40,DT-RFE,40,136548,none,0,67290,33.2603,57.54,3.8353,0.023041,True
+main_lr_rfe40_136548,main,Logistic Regression,DT-RFE | top 40,DT-RFE,40,136548,none,0,67290,8.1793,28.52,0.004,0.00034,True
+main_dt_rf10_136548,main,Decision Tree,RF importance | top 10,RF importance,10,136548,none,0,67290,0.4569,2.35,0.1415,0.000108,True
+main_rf_rf10_136548,main,Random Forest,RF importance | top 10,RF importance,10,136548,none,0,67290,4.9442,33.45,16.8179,0.006941,True
+main_xgb_rf10_136548,main,XGBoost,RF importance | top 10,RF importance,10,136548,none,0,67290,15.4989,45.44,4.3637,0.024563,True
+main_lr_rf10_136548,main,Logistic Regression,RF importance | top 10,RF importance,10,136548,none,0,67290,6.1127,12.26,0.0019,0.000136,True
+main_dt_rf20_136548,main,Decision Tree,RF importance | top 20,RF importance,20,136548,none,0,67290,0.8694,2.35,0.1129,0.000242,True
+main_rf_rf20_136548,main,Random Forest,RF importance | top 20,RF importance,20,136548,none,0,67290,5.8116,32.56,15.3649,0.006907,True
+main_xgb_rf20_136548,main,XGBoost,RF importance | top 20,RF importance,20,136548,none,0,67290,15.4401,47.46,3.9848,0.023179,True
+main_lr_rf20_136548,main,Logistic Regression,RF importance | top 20,RF importance,20,136548,none,0,67290,7.0104,17.68,0.0026,0.000157,True
+main_dt_rf40_136548,main,Decision Tree,RF importance | top 40,RF importance,40,136548,none,0,67290,0.9864,2.37,0.1059,0.000109,True
+main_rf_rf40_136548,main,Random Forest,RF importance | top 40,RF importance,40,136548,none,0,67290,7.0907,30.99,14.5643,0.008465,True
+main_xgb_rf40_136548,main,XGBoost,RF importance | top 40,RF importance,40,136548,none,0,67290,39.532,57.92,3.8198,0.021304,True
+main_lr_rf40_136548,main,Logistic Regression,RF importance | top 40,RF importance,40,136548,none,0,67290,9.5426,28.55,0.004,0.000315,True
+main_dt_all_136548,main,Decision Tree,all 63,all,63,136548,none,0,67290,1.6781,3.56,0.0971,0.000227,True
+main_rf_all_136548,main,Random Forest,all 63,all,63,136548,none,0,67290,6.2975,31.46,15.5787,0.006656,True
+main_xgb_all_136548,main,XGBoost,all 63,all,63,136548,none,0,67290,43.2962,67.49,3.7432,0.02495,True
+main_lr_all_136548,main,Logistic Regression,all 63,all,63,136548,none,0,67290,8.6026,40.9,0.0055,0.000431,True
+A1_dt_allnoport_425828,A1,Decision Tree,all 63 without Destination Port,all,62,425828,none,0,67290,1.698,2.38,0.1351,0.000193,True
+A1_rf_allnoport_425828,A1,Random Forest,all 63 without Destination Port,all,62,425828,none,0,67290,7.1139,38.2,20.1902,0.008087,True
+A1_xgb_allnoport_425828,A1,XGBoost,all 63 without Destination Port,all,62,425828,none,0,67290,44.9657,69.18,4.1916,0.02626,True
+A1_lr_allnoport_425828,A1,Logistic Regression,all 63 without Destination Port,all,62,425828,none,0,67290,10.5475,40.37,0.0055,0.000382,True
+A1_dt_allnoport_142707,A1,Decision Tree,all 63 without Destination Port,all,62,142707,none,0,67290,1.4753,2.42,0.1278,0.000223,True
+A1_rf_allnoport_142707,A1,Random Forest,all 63 without Destination Port,all,62,142707,none,0,67290,6.8578,39.32,20.2589,0.007846,True
+A1_xgb_allnoport_142707,A1,XGBoost,all 63 without Destination Port,all,62,142707,none,0,67290,50.4064,69.24,4.1017,0.027626,True
+A1_lr_allnoport_142707,A1,Logistic Regression,all 63 without Destination Port,all,62,142707,none,0,67290,10.7895,40.38,0.0055,0.000455,True
+A1_dt_allnoport_692819,A1,Decision Tree,all 63 without Destination Port,all,62,692819,none,0,67290,1.698,2.41,0.1284,0.000156,True
+A1_rf_allnoport_692819,A1,Random Forest,all 63 without Destination Port,all,62,692819,none,0,67290,6.4778,36.6,19.8814,0.008459,True
+A1_xgb_allnoport_692819,A1,XGBoost,all 63 without Destination Port,all,62,692819,none,0,67290,41.1695,72.77,4.0533,0.023579,True
+A1_lr_allnoport_692819,A1,Logistic Regression,all 63 without Destination Port,all,62,692819,none,0,67290,9.9803,40.37,0.0055,0.000345,True
+A1_dt_allnoport_2184,A1,Decision Tree,all 63 without Destination Port,all,62,2184,none,0,67290,2.3492,2.39,0.1242,0.000267,True
+A1_rf_allnoport_2184,A1,Random Forest,all 63 without Destination Port,all,62,2184,none,0,67290,6.2816,35.94,20.0948,0.00832,True
+A1_xgb_allnoport_2184,A1,XGBoost,all 63 without Destination Port,all,62,2184,none,0,67290,46.3279,70.98,4.1542,0.024732,True
+A1_lr_allnoport_2184,A1,Logistic Regression,all 63 without Destination Port,all,62,2184,none,0,67290,14.0035,40.37,0.0055,0.000367,True
+A1_dt_allnoport_136548,A1,Decision Tree,all 63 without Destination Port,all,62,136548,none,0,67290,1.8506,3.57,0.1233,0.000284,True
+A1_rf_allnoport_136548,A1,Random Forest,all 63 without Destination Port,all,62,136548,none,0,67290,8.2842,37.79,19.7804,0.008597,True
+A1_xgb_allnoport_136548,A1,XGBoost,all 63 without Destination Port,all,62,136548,none,0,67290,47.6869,69.51,4.1019,0.025496,True
+A1_lr_allnoport_136548,A1,Logistic Regression,all 63 without Destination Port,all,62,136548,none,0,67290,11.1923,40.36,0.0055,0.000403,True
+S1_dt_all_425828,S1,Decision Tree,all 63,all,63,425828,balanced,0,67290,2.2117,2.99,0.1117,0.000191,True
+S1_rf_all_425828,S1,Random Forest,all 63,all,63,425828,balanced,0,67290,5.4499,31.64,15.5938,0.005982,True
+S1_xgb_all_425828,S1,XGBoost,all 63,all,63,425828,balanced,0,67290,42.919,67.51,3.9025,0.024659,True
+S1_lr_all_425828,S1,Logistic Regression,all 63,all,63,425828,balanced,0,67290,12.2815,41.5,0.0055,0.000694,True
+timing_dt_anova10_425828_r1,timing,Decision Tree,ANOVA F | top 10,ANOVA F,10,425828,none,1,67290,0.3398,2.53,0.2847,0.000108,True
+timing_rf_anova10_425828_r1,timing,Random Forest,ANOVA F | top 10,ANOVA F,10,425828,none,1,67290,4.3225,42.63,26.6137,0.006814,True
+timing_xgb_anova10_425828_r1,timing,XGBoost,ANOVA F | top 10,ANOVA F,10,425828,none,1,67290,14.8776,50.64,5.1584,0.027303,True
+timing_lr_anova10_425828_r1,timing,Logistic Regression,ANOVA F | top 10,ANOVA F,10,425828,none,1,67290,10.1307,12.26,0.0019,9.3e-05,True
+timing_dt_anova20_425828_r1,timing,Decision Tree,ANOVA F | top 20,ANOVA F,20,425828,none,1,67290,0.5215,1.97,0.1959,0.000118,True
+timing_rf_anova20_425828_r1,timing,Random Forest,ANOVA F | top 20,ANOVA F,20,425828,none,1,67290,5.3652,40.39,22.7742,0.007858,True
+timing_xgb_anova20_425828_r1,timing,XGBoost,ANOVA F | top 20,ANOVA F,20,425828,none,1,67290,16.8049,56.86,4.6811,0.024435,True
+timing_lr_anova20_425828_r1,timing,Logistic Regression,ANOVA F | top 20,ANOVA F,20,425828,none,1,67290,12.4888,17.65,0.0026,0.000158,True
+timing_dt_anova40_425828_r1,timing,Decision Tree,ANOVA F | top 40,ANOVA F,40,425828,none,1,67290,1.0055,2.35,0.1187,0.000246,True
+timing_rf_anova40_425828_r1,timing,Random Forest,ANOVA F | top 40,ANOVA F,40,425828,none,1,67290,5.5215,31.83,15.0633,0.005569,True
+timing_xgb_anova40_425828_r1,timing,XGBoost,ANOVA F | top 40,ANOVA F,40,425828,none,1,67290,24.4077,57.5,3.936,0.020458,True
+timing_lr_anova40_425828_r1,timing,Logistic Regression,ANOVA F | top 40,ANOVA F,40,425828,none,1,67290,11.3421,28.52,0.004,0.00031,True
+timing_dt_rfe10_425828_r1,timing,Decision Tree,DT-RFE | top 10,DT-RFE,10,425828,none,1,67290,0.3318,2.35,0.1661,0.000129,True
+timing_rf_rfe10_425828_r1,timing,Random Forest,DT-RFE | top 10,DT-RFE,10,425828,none,1,67290,3.401,33.51,17.4754,0.00544,True
+timing_xgb_rfe10_425828_r1,timing,XGBoost,DT-RFE | top 10,DT-RFE,10,425828,none,1,67290,12.7964,46.8,4.4388,0.024837,True
+timing_lr_rfe10_425828_r1,timing,Logistic Regression,DT-RFE | top 10,DT-RFE,10,425828,none,1,67290,5.5978,12.28,0.0019,0.000186,True
+timing_dt_rfe20_425828_r1,timing,Decision Tree,DT-RFE | top 20,DT-RFE,20,425828,none,1,67290,0.5075,2.31,0.1138,0.000149,True
+timing_rf_rfe20_425828_r1,timing,Random Forest,DT-RFE | top 20,DT-RFE,20,425828,none,1,67290,3.438,30.49,13.5923,0.005083,True
+timing_xgb_rfe20_425828_r1,timing,XGBoost,DT-RFE | top 20,DT-RFE,20,425828,none,1,67290,14.4099,48.03,3.9979,0.021841,True
+timing_lr_rfe20_425828_r1,timing,Logistic Regression,DT-RFE | top 20,DT-RFE,20,425828,none,1,67290,7.0842,17.66,0.0026,0.000167,True
+timing_dt_rfe40_425828_r1,timing,Decision Tree,DT-RFE | top 40,DT-RFE,40,425828,none,1,67290,0.8724,2.35,0.1099,0.000118,True
+timing_rf_rfe40_425828_r1,timing,Random Forest,DT-RFE | top 40,DT-RFE,40,425828,none,1,67290,6.2625,31.52,15.0645,0.006471,True
+timing_xgb_rfe40_425828_r1,timing,XGBoost,DT-RFE | top 40,DT-RFE,40,425828,none,1,67290,25.7363,56.73,3.952,0.022857,True
+timing_lr_rfe40_425828_r1,timing,Logistic Regression,DT-RFE | top 40,DT-RFE,40,425828,none,1,67290,7.4254,28.57,0.004,0.00032,True
+timing_dt_rf10_425828_r1,timing,Decision Tree,RF importance | top 10,RF importance,10,425828,none,1,67290,0.4146,3.57,0.1424,0.000126,True
+timing_rf_rf10_425828_r1,timing,Random Forest,RF importance | top 10,RF importance,10,425828,none,1,67290,3.7211,34.42,17.3125,0.006122,True
+timing_xgb_rf10_425828_r1,timing,XGBoost,RF importance | top 10,RF importance,10,425828,none,1,67290,13.2492,45.46,4.3588,0.033882,True
+timing_lr_rf10_425828_r1,timing,Logistic Regression,RF importance | top 10,RF importance,10,425828,none,1,67290,9.7151,12.28,0.0019,0.000241,True
+timing_dt_rf20_425828_r1,timing,Decision Tree,RF importance | top 20,RF importance,20,425828,none,1,67290,0.531,2.27,0.1242,9.8e-05,True
+timing_rf_rf20_425828_r1,timing,Random Forest,RF importance | top 20,RF importance,20,425828,none,1,67290,5.4617,32.49,15.77,0.007611,True
+timing_xgb_rf20_425828_r1,timing,XGBoost,RF importance | top 20,RF importance,20,425828,none,1,67290,23.2191,48.32,4.1025,0.031984,True
+timing_lr_rf20_425828_r1,timing,Logistic Regression,RF importance | top 20,RF importance,20,425828,none,1,67290,11.7906,17.67,0.0026,0.000314,True
+timing_dt_rf40_425828_r1,timing,Decision Tree,RF importance | top 40,RF importance,40,425828,none,1,67290,0.8962,3.67,0.1184,0.000122,True
+timing_rf_rf40_425828_r1,timing,Random Forest,RF importance | top 40,RF importance,40,425828,none,1,67290,7.6934,31.67,15.0661,0.008294,True
+timing_xgb_rf40_425828_r1,timing,XGBoost,RF importance | top 40,RF importance,40,425828,none,1,67290,37.05,60.1,3.9311,0.031319,True
+timing_lr_rf40_425828_r1,timing,Logistic Regression,RF importance | top 40,RF importance,40,425828,none,1,67290,15.5332,28.51,0.004,0.000528,True
+timing_dt_all_425828_r1,timing,Decision Tree,all 63,all,63,425828,none,1,67290,1.1883,2.35,0.1081,0.000357,True
+timing_rf_all_425828_r1,timing,Random Forest,all 63,all,63,425828,none,1,67290,7.3851,33.85,16.6007,0.008932,True
+timing_xgb_all_425828_r1,timing,XGBoost,all 63,all,63,425828,none,1,67290,51.4448,67.09,3.8702,0.029969,True
+timing_lr_all_425828_r1,timing,Logistic Regression,all 63,all,63,425828,none,1,67290,19.3883,40.95,0.0055,0.000628,True
+timing_dt_anova10_425828_r2,timing,Decision Tree,ANOVA F | top 10,ANOVA F,10,425828,none,2,67290,0.7093,2.54,0.2847,0.000311,True
+timing_rf_anova10_425828_r2,timing,Random Forest,ANOVA F | top 10,ANOVA F,10,425828,none,2,67290,4.6238,44.45,26.6137,0.008005,True
+timing_xgb_anova10_425828_r2,timing,XGBoost,ANOVA F | top 10,ANOVA F,10,425828,none,2,67290,17.1276,51.95,5.1584,0.034951,True
+timing_lr_anova10_425828_r2,timing,Logistic Regression,ANOVA F | top 10,ANOVA F,10,425828,none,2,67290,10.4319,12.26,0.0019,0.000238,True
+timing_dt_anova20_425828_r2,timing,Decision Tree,ANOVA F | top 20,ANOVA F,20,425828,none,2,67290,0.458,3.6,0.1959,0.000103,True
+timing_rf_anova20_425828_r2,timing,Random Forest,ANOVA F | top 20,ANOVA F,20,425828,none,2,67290,4.7152,40.55,22.7742,0.008,True
+timing_xgb_anova20_425828_r2,timing,XGBoost,ANOVA F | top 20,ANOVA F,20,425828,none,2,67290,24.5191,58.89,4.6811,0.036025,True
+timing_lr_anova20_425828_r2,timing,Logistic Regression,ANOVA F | top 20,ANOVA F,20,425828,none,2,67290,22.2862,17.66,0.0026,0.000314,True
+timing_dt_anova40_425828_r2,timing,Decision Tree,ANOVA F | top 40,ANOVA F,40,425828,none,2,67290,0.9261,2.27,0.1187,0.000117,True
+timing_rf_anova40_425828_r2,timing,Random Forest,ANOVA F | top 40,ANOVA F,40,425828,none,2,67290,6.6123,32.78,15.0633,0.00793,True
+timing_xgb_anova40_425828_r2,timing,XGBoost,ANOVA F | top 40,ANOVA F,40,425828,none,2,67290,36.007,58.18,3.936,0.032189,True
+timing_lr_anova40_425828_r2,timing,Logistic Regression,ANOVA F | top 40,ANOVA F,40,425828,none,2,67290,17.322,28.52,0.004,0.000489,True
+timing_dt_rfe10_425828_r2,timing,Decision Tree,DT-RFE | top 10,DT-RFE,10,425828,none,2,67290,0.2279,2.59,0.1661,9.2e-05,True
+timing_rf_rfe10_425828_r2,timing,Random Forest,DT-RFE | top 10,DT-RFE,10,425828,none,2,67290,2.582,34.4,17.4754,0.00758,True
+timing_xgb_rfe10_425828_r2,timing,XGBoost,DT-RFE | top 10,DT-RFE,10,425828,none,2,67290,15.0843,45.9,4.4388,0.033848,True
+timing_lr_rfe10_425828_r2,timing,Logistic Regression,DT-RFE | top 10,DT-RFE,10,425828,none,2,67290,8.3623,12.26,0.0019,0.00022,True
+timing_dt_rfe20_425828_r2,timing,Decision Tree,DT-RFE | top 20,DT-RFE,20,425828,none,2,67290,0.4285,2.35,0.1138,0.000116,True
+timing_rf_rfe20_425828_r2,timing,Random Forest,DT-RFE | top 20,DT-RFE,20,425828,none,2,67290,4.0823,31.54,13.5923,0.007425,True
+timing_xgb_rfe20_425828_r2,timing,XGBoost,DT-RFE | top 20,DT-RFE,20,425828,none,2,67290,20.8437,47.97,3.9979,0.031814,True
+timing_lr_rfe20_425828_r2,timing,Logistic Regression,DT-RFE | top 20,DT-RFE,20,425828,none,2,67290,11.394,17.68,0.0026,0.000298,True
+timing_dt_rfe40_425828_r2,timing,Decision Tree,DT-RFE | top 40,DT-RFE,40,425828,none,2,67290,0.8535,2.35,0.1099,0.000108,True
+timing_rf_rfe40_425828_r2,timing,Random Forest,DT-RFE | top 40,DT-RFE,40,425828,none,2,67290,6.9399,32.62,15.0645,0.008041,True
+timing_xgb_rfe40_425828_r2,timing,XGBoost,DT-RFE | top 40,DT-RFE,40,425828,none,2,67290,35.0886,59.22,3.952,0.032032,True
+timing_lr_rfe40_425828_r2,timing,Logistic Regression,DT-RFE | top 40,DT-RFE,40,425828,none,2,67290,13.5423,28.52,0.004,0.000492,True
+timing_dt_rf10_425828_r2,timing,Decision Tree,RF importance | top 10,RF importance,10,425828,none,2,67290,0.3985,2.36,0.1424,0.000127,True
+timing_rf_rf10_425828_r2,timing,Random Forest,RF importance | top 10,RF importance,10,425828,none,2,67290,4.4153,34.43,17.3125,0.007382,True
+timing_xgb_rf10_425828_r2,timing,XGBoost,RF importance | top 10,RF importance,10,425828,none,2,67290,15.9708,44.99,4.3588,0.034294,True
+timing_lr_rf10_425828_r2,timing,Logistic Regression,RF importance | top 10,RF importance,10,425828,none,2,67290,9.9193,12.26,0.0019,0.000239,True
+timing_dt_rf20_425828_r2,timing,Decision Tree,RF importance | top 20,RF importance,20,425828,none,2,67290,0.5278,3.42,0.1242,9.9e-05,True
+timing_rf_rf20_425828_r2,timing,Random Forest,RF importance | top 20,RF importance,20,425828,none,2,67290,5.0944,33.63,15.77,0.00764,True
+timing_xgb_rf20_425828_r2,timing,XGBoost,RF importance | top 20,RF importance,20,425828,none,2,67290,22.0593,50.24,4.1025,0.033386,True
+timing_lr_rf20_425828_r2,timing,Logistic Regression,RF importance | top 20,RF importance,20,425828,none,2,67290,11.6054,17.67,0.0026,0.000315,True
+timing_dt_rf40_425828_r2,timing,Decision Tree,RF importance | top 40,RF importance,40,425828,none,2,67290,0.8611,2.37,0.1184,0.000113,True
+timing_rf_rf40_425828_r2,timing,Random Forest,RF importance | top 40,RF importance,40,425828,none,2,67290,7.6673,31.34,15.0661,0.007981,True
+timing_xgb_rf40_425828_r2,timing,XGBoost,RF importance | top 40,RF importance,40,425828,none,2,67290,36.6546,59.58,3.9311,0.033367,True
+timing_lr_rf40_425828_r2,timing,Logistic Regression,RF importance | top 40,RF importance,40,425828,none,2,67290,19.1502,28.79,0.004,0.000544,True
+timing_dt_all_425828_r2,timing,Decision Tree,all 63,all,63,425828,none,2,67290,4.0735,3.21,0.1081,0.000382,True
+timing_rf_all_425828_r2,timing,Random Forest,all 63,all,63,425828,none,2,67290,9.0253,33.74,16.6007,0.009024,True
+timing_xgb_all_425828_r2,timing,XGBoost,all 63,all,63,425828,none,2,67290,55.156,67.42,3.8702,0.032544,True
+timing_lr_all_425828_r2,timing,Logistic Regression,all 63,all,63,425828,none,2,67290,15.9365,40.96,0.0055,0.00075,True

@@ -1,0 +1,17 @@
+{
+ "run_id": "main_rf_anova40_692819",
+ "block": "main",
+ "model": "Random Forest",
+ "feature_set": "ANOVA F | top 40",
+ "method": "ANOVA F",
+ "n_features": 40,
+ "seed": 692819,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 5.8082,
+ "memory_increase_mb": 32.35,
+ "model_size_mb": 14.8766,
+ "inference_ms_per_flow": 0.007087,
+ "converged": true
+}

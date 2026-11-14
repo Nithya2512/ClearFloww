@@ -1,0 +1,17 @@
+{
+ "run_id": "main_dt_all_136548",
+ "block": "main",
+ "model": "Decision Tree",
+ "feature_set": "all 63",
+ "method": "all",
+ "n_features": 63,
+ "seed": 136548,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 1.6781,
+ "memory_increase_mb": 3.56,
+ "model_size_mb": 0.0971,
+ "inference_ms_per_flow": 0.000227,
+ "converged": true
+}

@@ -1,0 +1,16 @@
+column,reason
+Bwd PSH Flags,only one value
+Bwd URG Flags,only one value
+Fwd Avg Bytes/Bulk,only one value
+Fwd Avg Packets/Bulk,only one value
+Fwd Avg Bulk Rate,only one value
+Bwd Avg Bytes/Bulk,only one value
+Bwd Avg Packets/Bulk,only one value
+Bwd Avg Bulk Rate,only one value
+Subflow Fwd Packets,copy of another column
+Subflow Bwd Packets,copy of another column
+Avg Fwd Segment Size,copy of another column
+Avg Bwd Segment Size,copy of another column
+SYN Flag Count,copy of another column
+CWE Flag Count,copy of another column
+Fwd Header Length.1,copy of another column

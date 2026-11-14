@@ -1,0 +1,17 @@
+{
+ "run_id": "main_lr_all_2184",
+ "block": "main",
+ "model": "Logistic Regression",
+ "feature_set": "all 63",
+ "method": "all",
+ "n_features": 63,
+ "seed": 2184,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 11.138,
+ "memory_increase_mb": 41.12,
+ "model_size_mb": 0.0055,
+ "inference_ms_per_flow": 0.000388,
+ "converged": true
+}

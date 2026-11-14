@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_lr_all_425828_r1",
+ "block": "timing",
+ "model": "Logistic Regression",
+ "feature_set": "all 63",
+ "method": "all",
+ "n_features": 63,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 1,
+ "train_rows": 67290,
+ "fit_seconds": 19.3883,
+ "memory_increase_mb": 40.95,
+ "model_size_mb": 0.0055,
+ "inference_ms_per_flow": 0.000628,
+ "converged": true
+}

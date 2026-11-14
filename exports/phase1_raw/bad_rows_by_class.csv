@@ -1,0 +1,16 @@
+Label,missing_or_inf,negative,rows
+BENIGN,1777,1321662,2273097
+Bot,10,0,1966
+DDoS,2,46547,128027
+DoS GoldenEye,0,2584,10293
+DoS Hulk,949,67219,231073
+DoS Slowhttptest,0,3172,5499
+DoS slowloris,0,1642,5796
+FTP-Patator,3,1498,7938
+Heartbleed,0,4,11
+Infiltration,0,4,36
+PortScan,126,64,158930
+SSH-Patator,0,14,5897
+Web Attack - Brute Force,0,0,1507
+Web Attack - Sql Injection,0,0,21
+Web Attack - XSS,0,17,652

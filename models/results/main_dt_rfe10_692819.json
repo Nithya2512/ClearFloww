@@ -1,0 +1,17 @@
+{
+ "run_id": "main_dt_rfe10_692819",
+ "block": "main",
+ "model": "Decision Tree",
+ "feature_set": "DT-RFE | top 10",
+ "method": "DT-RFE",
+ "n_features": 10,
+ "seed": 692819,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 0.2244,
+ "memory_increase_mb": 3.19,
+ "model_size_mb": 0.164,
+ "inference_ms_per_flow": 9.8e-05,
+ "converged": true
+}

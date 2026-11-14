@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_dt_rf10_425828_r2",
+ "block": "timing",
+ "model": "Decision Tree",
+ "feature_set": "RF importance | top 10",
+ "method": "RF importance",
+ "n_features": 10,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 2,
+ "train_rows": 67290,
+ "fit_seconds": 0.3985,
+ "memory_increase_mb": 2.36,
+ "model_size_mb": 0.1424,
+ "inference_ms_per_flow": 0.000127,
+ "converged": true
+}

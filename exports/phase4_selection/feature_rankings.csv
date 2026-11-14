@@ -1,0 +1,190 @@
+feature,method,score,rank
+Destination Port,RF importance,0.05833824466105204,1
+Flow Duration,RF importance,0.023697943706674295,12
+Total Fwd Packets,RF importance,0.020069246269655717,21
+Total Backward Packets,RF importance,0.013059242020455716,36
+Total Length of Fwd Packets,RF importance,0.024395398811348893,10
+Total Length of Bwd Packets,RF importance,0.019324980408966193,27
+Fwd Packet Length Max,RF importance,0.027424221581101166,7
+Fwd Packet Length Min,RF importance,0.008871633484045797,48
+Fwd Packet Length Mean,RF importance,0.02406120855378711,11
+Fwd Packet Length Std,RF importance,0.017304063999073124,32
+Bwd Packet Length Max,RF importance,0.019576043516584964,25
+Bwd Packet Length Min,RF importance,0.01282121359087286,37
+Bwd Packet Length Mean,RF importance,0.02141417666707514,18
+Bwd Packet Length Std,RF importance,0.02167620682741737,16
+Flow Bytes/s,RF importance,0.012249956903981597,39
+Flow Packets/s,RF importance,0.020251847323146967,20
+Flow IAT Mean,RF importance,0.01858259810788438,29
+Flow IAT Std,RF importance,0.01856426243753234,30
+Flow IAT Max,RF importance,0.03066182793893125,3
+Flow IAT Min,RF importance,0.00990765742355661,44
+Fwd IAT Total,RF importance,0.019409189374828172,26
+Fwd IAT Mean,RF importance,0.01985051478637263,23
+Fwd IAT Std,RF importance,0.021046060457808272,19
+Fwd IAT Max,RF importance,0.025313209617013114,8
+Fwd IAT Min,RF importance,0.01609006301677865,34
+Bwd IAT Total,RF importance,0.0058418993499223795,52
+Bwd IAT Mean,RF importance,0.011021654765760166,43
+Bwd IAT Std,RF importance,0.012342836439974128,38
+Bwd IAT Max,RF importance,0.008322540306225094,49
+Bwd IAT Min,RF importance,0.0068423551063105485,50
+Fwd PSH Flags,RF importance,0.001882751047673344,57
+Fwd URG Flags,RF importance,0.0,62
+Fwd Header Length,RF importance,0.022936791416420032,14
+Bwd Header Length,RF importance,0.019183377393675434,28
+Fwd Packets/s,RF importance,0.02474647581216872,9
+Bwd Packets/s,RF importance,0.0305414555897292,5
+Min Packet Length,RF importance,0.00928777625679429,46
+Max Packet Length,RF importance,0.0196423899078652,24
+Packet Length Mean,RF importance,0.023296112391335222,13
+Packet Length Std,RF importance,0.02166325684844566,17
+Packet Length Variance,RF importance,0.017249148229164835,33
+FIN Flag Count,RF importance,0.0008150553609206979,60
+RST Flag Count,RF importance,0.0,63
+PSH Flag Count,RF importance,0.01120395396944509,42
+ACK Flag Count,RF importance,0.004677887619678558,53
+URG Flag Count,RF importance,0.002785497928071569,54
+ECE Flag Count,RF importance,2.249258172868973e-07,61
+Down/Up Ratio,RF importance,0.0025308481636628264,55
+Average Packet Size,RF importance,0.01985490962859679,22
+Subflow Fwd Bytes,RF importance,0.028277922199167322,6
+Subflow Bwd Bytes,RF importance,0.0223992081965425,15
+Init_Win_bytes_forward,RF importance,0.030576376261652712,4
+Init_Win_bytes_backward,RF importance,0.015871213315057434,35
+act_data_pkt_fwd,RF importance,0.017612472436677833,31
+min_seg_size_forward,RF importance,0.031091825495628236,2
+Active Mean,RF importance,0.006802490661891573,51
+Active Std,RF importance,0.0008462963891739981,59
+Active Max,RF importance,0.002063266852438809,56
+Active Min,RF importance,0.00891260743791665,47
+Idle Mean,RF importance,0.011987159273067104,40
+Idle Std,RF importance,0.0014362099698564904,58
+Idle Max,RF importance,0.011680998173172696,41
+Idle Min,RF importance,0.00981174339415503,45
+Destination Port,ANOVA F,1597.9723323477147,36
+Flow Duration,ANOVA F,5968.271805534651,17
+Total Fwd Packets,ANOVA F,587.7450062560322,51
+Total Backward Packets,ANOVA F,936.8410148424712,42
+Total Length of Fwd Packets,ANOVA F,156.93433259182976,58
+Total Length of Bwd Packets,ANOVA F,163.50039859246812,56
+Fwd Packet Length Max,ANOVA F,662.4613978512147,50
+Fwd Packet Length Min,ANOVA F,313.9701633330423,54
+Fwd Packet Length Mean,ANOVA F,365.83669589980457,53
+Fwd Packet Length Std,ANOVA F,689.25050921047,49
+Bwd Packet Length Max,ANOVA F,7215.041680119828,5
+Bwd Packet Length Min,ANOVA F,2444.0236619312504,28
+Bwd Packet Length Mean,ANOVA F,8750.69099319162,1
+Bwd Packet Length Std,ANOVA F,6585.404668213991,14
+Flow Bytes/s,ANOVA F,15.278647515567162,60
+Flow Packets/s,ANOVA F,491.00767639592095,52
+Flow IAT Mean,ANOVA F,1566.4557768782197,37
+Flow IAT Std,ANOVA F,4387.609988023948,21
+Flow IAT Max,ANOVA F,7004.270299474539,8
+Flow IAT Min,ANOVA F,1105.8819248507584,41
+Fwd IAT Total,ANOVA F,6027.348815398791,15
+Fwd IAT Mean,ANOVA F,1652.7993513121812,34
+Fwd IAT Std,ANOVA F,8728.948764563926,2
+Fwd IAT Max,ANOVA F,6972.061731899212,9
+Fwd IAT Min,ANOVA F,1318.2759219972909,40
+Bwd IAT Total,ANOVA F,2051.3546550554556,32
+Bwd IAT Mean,ANOVA F,3783.1644491391207,24
+Bwd IAT Std,ANOVA F,1378.880804593753,39
+Bwd IAT Max,ANOVA F,2252.542349995734,30
+Bwd IAT Min,ANOVA F,3244.522374912868,26
+Fwd PSH Flags,ANOVA F,1607.5859943359378,35
+Fwd URG Flags,ANOVA F,0.5728636247086357,63
+Fwd Header Length,ANOVA F,926.4010746098947,44
+Bwd Header Length,ANOVA F,1909.3501834198682,33
+Fwd Packets/s,ANOVA F,308.7851687929567,55
+Bwd Packets/s,ANOVA F,883.8011913387397,46
+Min Packet Length,ANOVA F,897.0591066528077,45
+Max Packet Length,ANOVA F,6731.841766684462,12
+Packet Length Mean,ANOVA F,7886.573709022821,3
+Packet Length Std,ANOVA F,7151.895001254646,6
+Packet Length Variance,ANOVA F,4017.1270336445914,23
+FIN Flag Count,ANOVA F,2830.9183765991115,27
+RST Flag Count,ANOVA F,1.145841891030717,61
+PSH Flag Count,ANOVA F,4176.7966411913,22
+ACK Flag Count,ANOVA F,1429.4698254602893,38
+URG Flag Count,ANOVA F,926.8741214773289,43
+ECE Flag Count,ANOVA F,1.145841891030717,62
+Down/Up Ratio,ANOVA F,2145.044733954878,31
+Average Packet Size,ANOVA F,7610.7171290459255,4
+Subflow Fwd Bytes,ANOVA F,156.93433259182976,59
+Subflow Bwd Bytes,ANOVA F,163.50039859246812,57
+Init_Win_bytes_forward,ANOVA F,3524.3455499448814,25
+Init_Win_bytes_backward,ANOVA F,4528.919339101179,19
+act_data_pkt_fwd,ANOVA F,715.7912858037766,48
+min_seg_size_forward,ANOVA F,7107.271530253165,7
+Active Mean,ANOVA F,5866.882277832863,18
+Active Std,ANOVA F,2271.9194026856185,29
+Active Max,ANOVA F,4504.180585221774,20
+Active Min,ANOVA F,5989.987504027282,16
+Idle Mean,ANOVA F,6957.214032660999,10
+Idle Std,ANOVA F,825.8815598637517,47
+Idle Max,ANOVA F,6908.990552487882,11
+Idle Min,ANOVA F,6664.889007475371,13
+Destination Port,DT-RFE,-2.0,2
+Flow Duration,DT-RFE,-1.0,1
+Total Fwd Packets,DT-RFE,-60.0,60
+Total Backward Packets,DT-RFE,-63.0,63
+Total Length of Fwd Packets,DT-RFE,-8.0,8
+Total Length of Bwd Packets,DT-RFE,-21.0,21
+Fwd Packet Length Max,DT-RFE,-3.0,3
+Fwd Packet Length Min,DT-RFE,-31.0,31
+Fwd Packet Length Mean,DT-RFE,-34.0,34
+Fwd Packet Length Std,DT-RFE,-29.0,29
+Bwd Packet Length Max,DT-RFE,-5.0,5
+Bwd Packet Length Min,DT-RFE,-22.0,22
+Bwd Packet Length Mean,DT-RFE,-58.0,58
+Bwd Packet Length Std,DT-RFE,-20.0,20
+Flow Bytes/s,DT-RFE,-26.0,26
+Flow Packets/s,DT-RFE,-43.0,43
+Flow IAT Mean,DT-RFE,-30.0,30
+Flow IAT Std,DT-RFE,-24.0,24
+Flow IAT Max,DT-RFE,-27.0,27
+Flow IAT Min,DT-RFE,-10.0,10
+Fwd IAT Total,DT-RFE,-18.0,18
+Fwd IAT Mean,DT-RFE,-37.0,37
+Fwd IAT Std,DT-RFE,-4.0,4
+Fwd IAT Max,DT-RFE,-32.0,32
+Fwd IAT Min,DT-RFE,-17.0,17
+Bwd IAT Total,DT-RFE,-57.0,57
+Bwd IAT Mean,DT-RFE,-11.0,11
+Bwd IAT Std,DT-RFE,-45.0,45
+Bwd IAT Max,DT-RFE,-48.0,48
+Bwd IAT Min,DT-RFE,-28.0,28
+Fwd PSH Flags,DT-RFE,-61.0,61
+Fwd URG Flags,DT-RFE,-62.0,62
+Fwd Header Length,DT-RFE,-23.0,23
+Bwd Header Length,DT-RFE,-7.0,7
+Fwd Packets/s,DT-RFE,-33.0,33
+Bwd Packets/s,DT-RFE,-12.0,12
+Min Packet Length,DT-RFE,-59.0,59
+Max Packet Length,DT-RFE,-36.0,36
+Packet Length Mean,DT-RFE,-41.0,41
+Packet Length Std,DT-RFE,-38.0,38
+Packet Length Variance,DT-RFE,-14.0,14
+FIN Flag Count,DT-RFE,-46.0,46
+RST Flag Count,DT-RFE,-56.0,56
+PSH Flag Count,DT-RFE,-9.0,9
+ACK Flag Count,DT-RFE,-42.0,42
+URG Flag Count,DT-RFE,-15.0,15
+ECE Flag Count,DT-RFE,-55.0,55
+Down/Up Ratio,DT-RFE,-40.0,40
+Average Packet Size,DT-RFE,-25.0,25
+Subflow Fwd Bytes,DT-RFE,-35.0,35
+Subflow Bwd Bytes,DT-RFE,-39.0,39
+Init_Win_bytes_forward,DT-RFE,-16.0,16
+Init_Win_bytes_backward,DT-RFE,-19.0,19
+act_data_pkt_fwd,DT-RFE,-54.0,54
+min_seg_size_forward,DT-RFE,-6.0,6
+Active Mean,DT-RFE,-13.0,13
+Active Std,DT-RFE,-52.0,52
+Active Max,DT-RFE,-49.0,49
+Active Min,DT-RFE,-44.0,44
+Idle Mean,DT-RFE,-53.0,53
+Idle Std,DT-RFE,-51.0,51
+Idle Max,DT-RFE,-47.0,47
+Idle Min,DT-RFE,-50.0,50

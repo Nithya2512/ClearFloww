@@ -1,0 +1,17 @@
+{
+ "run_id": "main_dt_rf10_136548",
+ "block": "main",
+ "model": "Decision Tree",
+ "feature_set": "RF importance | top 10",
+ "method": "RF importance",
+ "n_features": 10,
+ "seed": 136548,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 0.4569,
+ "memory_increase_mb": 2.35,
+ "model_size_mb": 0.1415,
+ "inference_ms_per_flow": 0.000108,
+ "converged": true
+}

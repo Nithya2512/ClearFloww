@@ -1,0 +1,17 @@
+{
+ "run_id": "main_rf_rf20_425828",
+ "block": "main",
+ "model": "Random Forest",
+ "feature_set": "RF importance | top 20",
+ "method": "RF importance",
+ "n_features": 20,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 6.3202,
+ "memory_increase_mb": 32.9,
+ "model_size_mb": 15.77,
+ "inference_ms_per_flow": 0.007497,
+ "converged": true
+}

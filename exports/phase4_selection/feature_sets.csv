@@ -1,0 +1,274 @@
+feature_set,method,size,feature,position
+RF importance | top 10,RF importance,10,Destination Port,1
+RF importance | top 10,RF importance,10,min_seg_size_forward,2
+RF importance | top 10,RF importance,10,Flow IAT Max,3
+RF importance | top 10,RF importance,10,Init_Win_bytes_forward,4
+RF importance | top 10,RF importance,10,Bwd Packets/s,5
+RF importance | top 10,RF importance,10,Subflow Fwd Bytes,6
+RF importance | top 10,RF importance,10,Fwd Packet Length Max,7
+RF importance | top 10,RF importance,10,Fwd IAT Max,8
+RF importance | top 10,RF importance,10,Fwd Packets/s,9
+RF importance | top 10,RF importance,10,Total Length of Fwd Packets,10
+RF importance | top 20,RF importance,20,Destination Port,1
+RF importance | top 20,RF importance,20,min_seg_size_forward,2
+RF importance | top 20,RF importance,20,Flow IAT Max,3
+RF importance | top 20,RF importance,20,Init_Win_bytes_forward,4
+RF importance | top 20,RF importance,20,Bwd Packets/s,5
+RF importance | top 20,RF importance,20,Subflow Fwd Bytes,6
+RF importance | top 20,RF importance,20,Fwd Packet Length Max,7
+RF importance | top 20,RF importance,20,Fwd IAT Max,8
+RF importance | top 20,RF importance,20,Fwd Packets/s,9
+RF importance | top 20,RF importance,20,Total Length of Fwd Packets,10
+RF importance | top 20,RF importance,20,Fwd Packet Length Mean,11
+RF importance | top 20,RF importance,20,Flow Duration,12
+RF importance | top 20,RF importance,20,Packet Length Mean,13
+RF importance | top 20,RF importance,20,Fwd Header Length,14
+RF importance | top 20,RF importance,20,Subflow Bwd Bytes,15
+RF importance | top 20,RF importance,20,Bwd Packet Length Std,16
+RF importance | top 20,RF importance,20,Packet Length Std,17
+RF importance | top 20,RF importance,20,Bwd Packet Length Mean,18
+RF importance | top 20,RF importance,20,Fwd IAT Std,19
+RF importance | top 20,RF importance,20,Flow Packets/s,20
+RF importance | top 40,RF importance,40,Destination Port,1
+RF importance | top 40,RF importance,40,min_seg_size_forward,2
+RF importance | top 40,RF importance,40,Flow IAT Max,3
+RF importance | top 40,RF importance,40,Init_Win_bytes_forward,4
+RF importance | top 40,RF importance,40,Bwd Packets/s,5
+RF importance | top 40,RF importance,40,Subflow Fwd Bytes,6
+RF importance | top 40,RF importance,40,Fwd Packet Length Max,7
+RF importance | top 40,RF importance,40,Fwd IAT Max,8
+RF importance | top 40,RF importance,40,Fwd Packets/s,9
+RF importance | top 40,RF importance,40,Total Length of Fwd Packets,10
+RF importance | top 40,RF importance,40,Fwd Packet Length Mean,11
+RF importance | top 40,RF importance,40,Flow Duration,12
+RF importance | top 40,RF importance,40,Packet Length Mean,13
+RF importance | top 40,RF importance,40,Fwd Header Length,14
+RF importance | top 40,RF importance,40,Subflow Bwd Bytes,15
+RF importance | top 40,RF importance,40,Bwd Packet Length Std,16
+RF importance | top 40,RF importance,40,Packet Length Std,17
+RF importance | top 40,RF importance,40,Bwd Packet Length Mean,18
+RF importance | top 40,RF importance,40,Fwd IAT Std,19
+RF importance | top 40,RF importance,40,Flow Packets/s,20
+RF importance | top 40,RF importance,40,Total Fwd Packets,21
+RF importance | top 40,RF importance,40,Average Packet Size,22
+RF importance | top 40,RF importance,40,Fwd IAT Mean,23
+RF importance | top 40,RF importance,40,Max Packet Length,24
+RF importance | top 40,RF importance,40,Bwd Packet Length Max,25
+RF importance | top 40,RF importance,40,Fwd IAT Total,26
+RF importance | top 40,RF importance,40,Total Length of Bwd Packets,27
+RF importance | top 40,RF importance,40,Bwd Header Length,28
+RF importance | top 40,RF importance,40,Flow IAT Mean,29
+RF importance | top 40,RF importance,40,Flow IAT Std,30
+RF importance | top 40,RF importance,40,act_data_pkt_fwd,31
+RF importance | top 40,RF importance,40,Fwd Packet Length Std,32
+RF importance | top 40,RF importance,40,Packet Length Variance,33
+RF importance | top 40,RF importance,40,Fwd IAT Min,34
+RF importance | top 40,RF importance,40,Init_Win_bytes_backward,35
+RF importance | top 40,RF importance,40,Total Backward Packets,36
+RF importance | top 40,RF importance,40,Bwd Packet Length Min,37
+RF importance | top 40,RF importance,40,Bwd IAT Std,38
+RF importance | top 40,RF importance,40,Flow Bytes/s,39
+RF importance | top 40,RF importance,40,Idle Mean,40
+ANOVA F | top 10,ANOVA F,10,Bwd Packet Length Mean,1
+ANOVA F | top 10,ANOVA F,10,Fwd IAT Std,2
+ANOVA F | top 10,ANOVA F,10,Packet Length Mean,3
+ANOVA F | top 10,ANOVA F,10,Average Packet Size,4
+ANOVA F | top 10,ANOVA F,10,Bwd Packet Length Max,5
+ANOVA F | top 10,ANOVA F,10,Packet Length Std,6
+ANOVA F | top 10,ANOVA F,10,min_seg_size_forward,7
+ANOVA F | top 10,ANOVA F,10,Flow IAT Max,8
+ANOVA F | top 10,ANOVA F,10,Fwd IAT Max,9
+ANOVA F | top 10,ANOVA F,10,Idle Mean,10
+ANOVA F | top 20,ANOVA F,20,Bwd Packet Length Mean,1
+ANOVA F | top 20,ANOVA F,20,Fwd IAT Std,2
+ANOVA F | top 20,ANOVA F,20,Packet Length Mean,3
+ANOVA F | top 20,ANOVA F,20,Average Packet Size,4
+ANOVA F | top 20,ANOVA F,20,Bwd Packet Length Max,5
+ANOVA F | top 20,ANOVA F,20,Packet Length Std,6
+ANOVA F | top 20,ANOVA F,20,min_seg_size_forward,7
+ANOVA F | top 20,ANOVA F,20,Flow IAT Max,8
+ANOVA F | top 20,ANOVA F,20,Fwd IAT Max,9
+ANOVA F | top 20,ANOVA F,20,Idle Mean,10
+ANOVA F | top 20,ANOVA F,20,Idle Max,11
+ANOVA F | top 20,ANOVA F,20,Max Packet Length,12
+ANOVA F | top 20,ANOVA F,20,Idle Min,13
+ANOVA F | top 20,ANOVA F,20,Bwd Packet Length Std,14
+ANOVA F | top 20,ANOVA F,20,Fwd IAT Total,15
+ANOVA F | top 20,ANOVA F,20,Active Min,16
+ANOVA F | top 20,ANOVA F,20,Flow Duration,17
+ANOVA F | top 20,ANOVA F,20,Active Mean,18
+ANOVA F | top 20,ANOVA F,20,Init_Win_bytes_backward,19
+ANOVA F | top 20,ANOVA F,20,Active Max,20
+ANOVA F | top 40,ANOVA F,40,Bwd Packet Length Mean,1
+ANOVA F | top 40,ANOVA F,40,Fwd IAT Std,2
+ANOVA F | top 40,ANOVA F,40,Packet Length Mean,3
+ANOVA F | top 40,ANOVA F,40,Average Packet Size,4
+ANOVA F | top 40,ANOVA F,40,Bwd Packet Length Max,5
+ANOVA F | top 40,ANOVA F,40,Packet Length Std,6
+ANOVA F | top 40,ANOVA F,40,min_seg_size_forward,7
+ANOVA F | top 40,ANOVA F,40,Flow IAT Max,8
+ANOVA F | top 40,ANOVA F,40,Fwd IAT Max,9
+ANOVA F | top 40,ANOVA F,40,Idle Mean,10
+ANOVA F | top 40,ANOVA F,40,Idle Max,11
+ANOVA F | top 40,ANOVA F,40,Max Packet Length,12
+ANOVA F | top 40,ANOVA F,40,Idle Min,13
+ANOVA F | top 40,ANOVA F,40,Bwd Packet Length Std,14
+ANOVA F | top 40,ANOVA F,40,Fwd IAT Total,15
+ANOVA F | top 40,ANOVA F,40,Active Min,16
+ANOVA F | top 40,ANOVA F,40,Flow Duration,17
+ANOVA F | top 40,ANOVA F,40,Active Mean,18
+ANOVA F | top 40,ANOVA F,40,Init_Win_bytes_backward,19
+ANOVA F | top 40,ANOVA F,40,Active Max,20
+ANOVA F | top 40,ANOVA F,40,Flow IAT Std,21
+ANOVA F | top 40,ANOVA F,40,PSH Flag Count,22
+ANOVA F | top 40,ANOVA F,40,Packet Length Variance,23
+ANOVA F | top 40,ANOVA F,40,Bwd IAT Mean,24
+ANOVA F | top 40,ANOVA F,40,Init_Win_bytes_forward,25
+ANOVA F | top 40,ANOVA F,40,Bwd IAT Min,26
+ANOVA F | top 40,ANOVA F,40,FIN Flag Count,27
+ANOVA F | top 40,ANOVA F,40,Bwd Packet Length Min,28
+ANOVA F | top 40,ANOVA F,40,Active Std,29
+ANOVA F | top 40,ANOVA F,40,Bwd IAT Max,30
+ANOVA F | top 40,ANOVA F,40,Down/Up Ratio,31
+ANOVA F | top 40,ANOVA F,40,Bwd IAT Total,32
+ANOVA F | top 40,ANOVA F,40,Bwd Header Length,33
+ANOVA F | top 40,ANOVA F,40,Fwd IAT Mean,34
+ANOVA F | top 40,ANOVA F,40,Fwd PSH Flags,35
+ANOVA F | top 40,ANOVA F,40,Destination Port,36
+ANOVA F | top 40,ANOVA F,40,Flow IAT Mean,37
+ANOVA F | top 40,ANOVA F,40,ACK Flag Count,38
+ANOVA F | top 40,ANOVA F,40,Bwd IAT Std,39
+ANOVA F | top 40,ANOVA F,40,Fwd IAT Min,40
+DT-RFE | top 10,DT-RFE,10,Flow Duration,1
+DT-RFE | top 10,DT-RFE,10,Destination Port,2
+DT-RFE | top 10,DT-RFE,10,Fwd Packet Length Max,3
+DT-RFE | top 10,DT-RFE,10,Fwd IAT Std,4
+DT-RFE | top 10,DT-RFE,10,Bwd Packet Length Max,5
+DT-RFE | top 10,DT-RFE,10,min_seg_size_forward,6
+DT-RFE | top 10,DT-RFE,10,Bwd Header Length,7
+DT-RFE | top 10,DT-RFE,10,Total Length of Fwd Packets,8
+DT-RFE | top 10,DT-RFE,10,PSH Flag Count,9
+DT-RFE | top 10,DT-RFE,10,Flow IAT Min,10
+DT-RFE | top 20,DT-RFE,20,Flow Duration,1
+DT-RFE | top 20,DT-RFE,20,Destination Port,2
+DT-RFE | top 20,DT-RFE,20,Fwd Packet Length Max,3
+DT-RFE | top 20,DT-RFE,20,Fwd IAT Std,4
+DT-RFE | top 20,DT-RFE,20,Bwd Packet Length Max,5
+DT-RFE | top 20,DT-RFE,20,min_seg_size_forward,6
+DT-RFE | top 20,DT-RFE,20,Bwd Header Length,7
+DT-RFE | top 20,DT-RFE,20,Total Length of Fwd Packets,8
+DT-RFE | top 20,DT-RFE,20,PSH Flag Count,9
+DT-RFE | top 20,DT-RFE,20,Flow IAT Min,10
+DT-RFE | top 20,DT-RFE,20,Bwd IAT Mean,11
+DT-RFE | top 20,DT-RFE,20,Bwd Packets/s,12
+DT-RFE | top 20,DT-RFE,20,Active Mean,13
+DT-RFE | top 20,DT-RFE,20,Packet Length Variance,14
+DT-RFE | top 20,DT-RFE,20,URG Flag Count,15
+DT-RFE | top 20,DT-RFE,20,Init_Win_bytes_forward,16
+DT-RFE | top 20,DT-RFE,20,Fwd IAT Min,17
+DT-RFE | top 20,DT-RFE,20,Fwd IAT Total,18
+DT-RFE | top 20,DT-RFE,20,Init_Win_bytes_backward,19
+DT-RFE | top 20,DT-RFE,20,Bwd Packet Length Std,20
+DT-RFE | top 40,DT-RFE,40,Flow Duration,1
+DT-RFE | top 40,DT-RFE,40,Destination Port,2
+DT-RFE | top 40,DT-RFE,40,Fwd Packet Length Max,3
+DT-RFE | top 40,DT-RFE,40,Fwd IAT Std,4
+DT-RFE | top 40,DT-RFE,40,Bwd Packet Length Max,5
+DT-RFE | top 40,DT-RFE,40,min_seg_size_forward,6
+DT-RFE | top 40,DT-RFE,40,Bwd Header Length,7
+DT-RFE | top 40,DT-RFE,40,Total Length of Fwd Packets,8
+DT-RFE | top 40,DT-RFE,40,PSH Flag Count,9
+DT-RFE | top 40,DT-RFE,40,Flow IAT Min,10
+DT-RFE | top 40,DT-RFE,40,Bwd IAT Mean,11
+DT-RFE | top 40,DT-RFE,40,Bwd Packets/s,12
+DT-RFE | top 40,DT-RFE,40,Active Mean,13
+DT-RFE | top 40,DT-RFE,40,Packet Length Variance,14
+DT-RFE | top 40,DT-RFE,40,URG Flag Count,15
+DT-RFE | top 40,DT-RFE,40,Init_Win_bytes_forward,16
+DT-RFE | top 40,DT-RFE,40,Fwd IAT Min,17
+DT-RFE | top 40,DT-RFE,40,Fwd IAT Total,18
+DT-RFE | top 40,DT-RFE,40,Init_Win_bytes_backward,19
+DT-RFE | top 40,DT-RFE,40,Bwd Packet Length Std,20
+DT-RFE | top 40,DT-RFE,40,Total Length of Bwd Packets,21
+DT-RFE | top 40,DT-RFE,40,Bwd Packet Length Min,22
+DT-RFE | top 40,DT-RFE,40,Fwd Header Length,23
+DT-RFE | top 40,DT-RFE,40,Flow IAT Std,24
+DT-RFE | top 40,DT-RFE,40,Average Packet Size,25
+DT-RFE | top 40,DT-RFE,40,Flow Bytes/s,26
+DT-RFE | top 40,DT-RFE,40,Flow IAT Max,27
+DT-RFE | top 40,DT-RFE,40,Bwd IAT Min,28
+DT-RFE | top 40,DT-RFE,40,Fwd Packet Length Std,29
+DT-RFE | top 40,DT-RFE,40,Flow IAT Mean,30
+DT-RFE | top 40,DT-RFE,40,Fwd Packet Length Min,31
+DT-RFE | top 40,DT-RFE,40,Fwd IAT Max,32
+DT-RFE | top 40,DT-RFE,40,Fwd Packets/s,33
+DT-RFE | top 40,DT-RFE,40,Fwd Packet Length Mean,34
+DT-RFE | top 40,DT-RFE,40,Subflow Fwd Bytes,35
+DT-RFE | top 40,DT-RFE,40,Max Packet Length,36
+DT-RFE | top 40,DT-RFE,40,Fwd IAT Mean,37
+DT-RFE | top 40,DT-RFE,40,Packet Length Std,38
+DT-RFE | top 40,DT-RFE,40,Subflow Bwd Bytes,39
+DT-RFE | top 40,DT-RFE,40,Down/Up Ratio,40
+all 63,all,63,Destination Port,1
+all 63,all,63,Flow Duration,2
+all 63,all,63,Total Fwd Packets,3
+all 63,all,63,Total Backward Packets,4
+all 63,all,63,Total Length of Fwd Packets,5
+all 63,all,63,Total Length of Bwd Packets,6
+all 63,all,63,Fwd Packet Length Max,7
+all 63,all,63,Fwd Packet Length Min,8
+all 63,all,63,Fwd Packet Length Mean,9
+all 63,all,63,Fwd Packet Length Std,10
+all 63,all,63,Bwd Packet Length Max,11
+all 63,all,63,Bwd Packet Length Min,12
+all 63,all,63,Bwd Packet Length Mean,13
+all 63,all,63,Bwd Packet Length Std,14
+all 63,all,63,Flow Bytes/s,15
+all 63,all,63,Flow Packets/s,16
+all 63,all,63,Flow IAT Mean,17
+all 63,all,63,Flow IAT Std,18
+all 63,all,63,Flow IAT Max,19
+all 63,all,63,Flow IAT Min,20
+all 63,all,63,Fwd IAT Total,21
+all 63,all,63,Fwd IAT Mean,22
+all 63,all,63,Fwd IAT Std,23
+all 63,all,63,Fwd IAT Max,24
+all 63,all,63,Fwd IAT Min,25
+all 63,all,63,Bwd IAT Total,26
+all 63,all,63,Bwd IAT Mean,27
+all 63,all,63,Bwd IAT Std,28
+all 63,all,63,Bwd IAT Max,29
+all 63,all,63,Bwd IAT Min,30
+all 63,all,63,Fwd PSH Flags,31
+all 63,all,63,Fwd URG Flags,32
+all 63,all,63,Fwd Header Length,33
+all 63,all,63,Bwd Header Length,34
+all 63,all,63,Fwd Packets/s,35
+all 63,all,63,Bwd Packets/s,36
+all 63,all,63,Min Packet Length,37
+all 63,all,63,Max Packet Length,38
+all 63,all,63,Packet Length Mean,39
+all 63,all,63,Packet Length Std,40
+all 63,all,63,Packet Length Variance,41
+all 63,all,63,FIN Flag Count,42
+all 63,all,63,RST Flag Count,43
+all 63,all,63,PSH Flag Count,44
+all 63,all,63,ACK Flag Count,45
+all 63,all,63,URG Flag Count,46
+all 63,all,63,ECE Flag Count,47
+all 63,all,63,Down/Up Ratio,48
+all 63,all,63,Average Packet Size,49
+all 63,all,63,Subflow Fwd Bytes,50
+all 63,all,63,Subflow Bwd Bytes,51
+all 63,all,63,Init_Win_bytes_forward,52
+all 63,all,63,Init_Win_bytes_backward,53
+all 63,all,63,act_data_pkt_fwd,54
+all 63,all,63,min_seg_size_forward,55
+all 63,all,63,Active Mean,56
+all 63,all,63,Active Std,57
+all 63,all,63,Active Max,58
+all 63,all,63,Active Min,59
+all 63,all,63,Idle Mean,60
+all 63,all,63,Idle Std,61
+all 63,all,63,Idle Max,62
+all 63,all,63,Idle Min,63

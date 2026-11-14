@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_lr_rfe20_425828_r1",
+ "block": "timing",
+ "model": "Logistic Regression",
+ "feature_set": "DT-RFE | top 20",
+ "method": "DT-RFE",
+ "n_features": 20,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 1,
+ "train_rows": 67290,
+ "fit_seconds": 7.0842,
+ "memory_increase_mb": 17.66,
+ "model_size_mb": 0.0026,
+ "inference_ms_per_flow": 0.000167,
+ "converged": true
+}

@@ -1,0 +1,111 @@
+run_id,class,feature,mean_abs_shap,signed_mean_shap,share,rank
+main_lr_anova10_692819,Benign,Bwd Packet Length Mean,0.7151481,-0.6682434,0.047694314,7
+main_lr_anova10_692819,Benign,Fwd IAT Std,0.111114234,0.096998386,0.0074103773,10
+main_lr_anova10_692819,Benign,Packet Length Mean,1.8742901,-1.4998639,0.12499926,4
+main_lr_anova10_692819,Benign,Average Packet Size,2.8353376,-2.247773,0.18909298,2
+main_lr_anova10_692819,Benign,Bwd Packet Length Max,1.7154121,1.6703124,0.11440345,6
+main_lr_anova10_692819,Benign,Packet Length Std,1.8887401,1.7273233,0.12596294,3
+main_lr_anova10_692819,Benign,min_seg_size_forward,0.64568186,0.2811324,0.043061506,8
+main_lr_anova10_692819,Benign,Flow IAT Max,1.7404782,-1.1649992,0.116075136,5
+main_lr_anova10_692819,Benign,Fwd IAT Max,0.3609901,-0.24133581,0.02407498,9
+main_lr_anova10_692819,Benign,Idle Mean,3.1072166,-1.9749708,0.20722501,1
+main_lr_anova10_692819,Bot,Bwd Packet Length Mean,3.3674657,3.367464,0.15080823,3
+main_lr_anova10_692819,Bot,Fwd IAT Std,4.300934,4.3009357,0.19261256,1
+main_lr_anova10_692819,Bot,Packet Length Mean,2.5780807,-2.2613516,0.11545649,4
+main_lr_anova10_692819,Bot,Average Packet Size,2.272815,2.020273,0.1017855,6
+main_lr_anova10_692819,Bot,Bwd Packet Length Max,0.13623427,0.13623424,0.006101101,10
+main_lr_anova10_692819,Bot,Packet Length Std,3.5091803,-3.1522388,0.15715475,2
+main_lr_anova10_692819,Bot,min_seg_size_forward,1.9646987,1.9646977,0.08798686,7
+main_lr_anova10_692819,Bot,Flow IAT Max,2.2979224,2.2979221,0.10290991,5
+main_lr_anova10_692819,Bot,Fwd IAT Max,1.5261638,1.5261643,0.06834756,8
+main_lr_anova10_692819,Bot,Idle Mean,0.37596282,0.3759627,0.01683708,9
+main_lr_anova10_692819,DDoS,Bwd Packet Length Mean,8.913231,4.8445463,0.26224825,1
+main_lr_anova10_692819,DDoS,Fwd IAT Std,2.5620878,-0.9338526,0.07538266,6
+main_lr_anova10_692819,DDoS,Packet Length Mean,1.9887772,-1.1474359,0.058514506,7
+main_lr_anova10_692819,DDoS,Average Packet Size,3.6915908,2.1609375,0.108615294,4
+main_lr_anova10_692819,DDoS,Bwd Packet Length Max,3.7042043,-1.9247509,0.108986415,3
+main_lr_anova10_692819,DDoS,Packet Length Std,2.9264927,1.6401569,0.0861043,5
+main_lr_anova10_692819,DDoS,min_seg_size_forward,8.349717,8.349716,0.24566834,2
+main_lr_anova10_692819,DDoS,Flow IAT Max,0.05192347,0.022415655,0.0015277107,10
+main_lr_anova10_692819,DDoS,Fwd IAT Max,1.5540595,-0.67543864,0.04572409,8
+main_lr_anova10_692819,DDoS,Idle Mean,0.24567883,-0.13720678,0.0072284495,9
+main_lr_anova10_692819,DoS GoldenEye,Bwd Packet Length Mean,6.1285133,2.3108692,0.19706538,1
+main_lr_anova10_692819,DoS GoldenEye,Fwd IAT Std,2.583535,2.5835357,0.083074845,6
+main_lr_anova10_692819,DoS GoldenEye,Packet Length Mean,2.5478168,0.6343517,0.08192631,7
+main_lr_anova10_692819,DoS GoldenEye,Average Packet Size,4.8211665,-1.152007,0.155027,3
+main_lr_anova10_692819,DoS GoldenEye,Bwd Packet Length Max,2.7789807,-1.2218117,0.08935951,5
+main_lr_anova10_692819,DoS GoldenEye,Packet Length Std,4.8572364,1.999178,0.15618685,2
+main_lr_anova10_692819,DoS GoldenEye,min_seg_size_forward,0.4033952,0.40339524,0.012971373,9
+main_lr_anova10_692819,DoS GoldenEye,Flow IAT Max,2.0679865,0.19318508,0.06649713,8
+main_lr_anova10_692819,DoS GoldenEye,Fwd IAT Max,0.22948976,0.02122489,0.0073793572,10
+main_lr_anova10_692819,DoS GoldenEye,Idle Mean,4.680762,0.90435624,0.15051222,4
+main_lr_anova10_692819,DoS Hulk,Bwd Packet Length Mean,2.7251873,2.2976263,0.084121026,5
+main_lr_anova10_692819,DoS Hulk,Fwd IAT Std,5.966961,5.154655,0.18418802,4
+main_lr_anova10_692819,DoS Hulk,Packet Length Mean,0.7843756,-0.65589446,0.02421209,7
+main_lr_anova10_692819,DoS Hulk,Average Packet Size,7.2546787,6.0365596,0.22393727,1
+main_lr_anova10_692819,DoS Hulk,Bwd Packet Length Max,0.22424398,-0.18677233,0.0069219586,10
+main_lr_anova10_692819,DoS Hulk,Packet Length Std,1.6922756,-1.3871069,0.05223713,6
+main_lr_anova10_692819,DoS Hulk,min_seg_size_forward,0.63644266,0.27523282,0.019645698,9
+main_lr_anova10_692819,DoS Hulk,Flow IAT Max,0.6819861,-0.5709822,0.021051534,8
+main_lr_anova10_692819,DoS Hulk,Fwd IAT Max,6.2587366,5.2405148,0.19319455,2
+main_lr_anova10_692819,DoS Hulk,Idle Mean,6.171141,5.313753,0.19049066,3
+main_lr_anova10_692819,DoS Slowhttptest,Bwd Packet Length Mean,1.2596627,1.2234789,0.033940222,8
+main_lr_anova10_692819,DoS Slowhttptest,Fwd IAT Std,1.8739841,1.2844405,0.050492432,6
+main_lr_anova10_692819,DoS Slowhttptest,Packet Length Mean,7.871626,6.6192904,0.21209227,2
+main_lr_anova10_692819,DoS Slowhttptest,Average Packet Size,13.354986,-9.964694,0.35983536,1
+main_lr_anova10_692819,DoS Slowhttptest,Bwd Packet Length Max,1.8454103,1.8454084,0.04972254,7
+main_lr_anova10_692819,DoS Slowhttptest,Packet Length Std,0.3815083,0.36142024,0.010279319,10
+main_lr_anova10_692819,DoS Slowhttptest,min_seg_size_forward,3.8595796,3.7661624,0.103992105,4
+main_lr_anova10_692819,DoS Slowhttptest,Flow IAT Max,4.121659,2.7592273,0.11105354,3
+main_lr_anova10_692819,DoS Slowhttptest,Fwd IAT Max,1.9883801,1.3379444,0.053574704,5
+main_lr_anova10_692819,DoS Slowhttptest,Idle Mean,0.5573621,0.28227565,0.015017506,9
+main_lr_anova10_692819,DoS slowloris,Bwd Packet Length Mean,2.2018695,2.2018685,0.077983566,6
+main_lr_anova10_692819,DoS slowloris,Fwd IAT Std,0.07724999,0.008127675,0.0027359612,9
+main_lr_anova10_692819,DoS slowloris,Packet Length Mean,5.796664,-5.796667,0.20530035,1
+main_lr_anova10_692819,DoS slowloris,Average Packet Size,0.013369897,-0.013369901,0.0004735214,10
+main_lr_anova10_692819,DoS slowloris,Bwd Packet Length Max,3.302512,3.30251,0.116964996,5
+main_lr_anova10_692819,DoS slowloris,Packet Length Std,3.4216297,3.4216294,0.12118379,4
+main_lr_anova10_692819,DoS slowloris,min_seg_size_forward,1.8811195,1.8811204,0.06662357,7
+main_lr_anova10_692819,DoS slowloris,Flow IAT Max,4.809914,3.050126,0.17035264,3
+main_lr_anova10_692819,DoS slowloris,Fwd IAT Max,5.1108418,3.2560084,0.18101057,2
+main_lr_anova10_692819,DoS slowloris,Idle Mean,1.6198751,0.81311953,0.057371084,8
+main_lr_anova10_692819,FTP-Patator,Bwd Packet Length Mean,5.7498894,5.749891,0.2574446,1
+main_lr_anova10_692819,FTP-Patator,Fwd IAT Std,1.5758667,-1.575867,0.07055759,5
+main_lr_anova10_692819,FTP-Patator,Packet Length Mean,1.1111224,-1.1111225,0.049749207,8
+main_lr_anova10_692819,FTP-Patator,Average Packet Size,3.1467986,3.1467981,0.14089423,4
+main_lr_anova10_692819,FTP-Patator,Bwd Packet Length Max,3.294393,3.2943914,0.1475026,3
+main_lr_anova10_692819,FTP-Patator,Packet Length Std,1.1368341,-1.1368339,0.050900422,7
+main_lr_anova10_692819,FTP-Patator,min_seg_size_forward,0.28264564,0.28264531,0.012655129,10
+main_lr_anova10_692819,FTP-Patator,Flow IAT Max,1.2536098,-1.25361,0.05612891,6
+main_lr_anova10_692819,FTP-Patator,Fwd IAT Max,0.5201699,-0.52017,0.02329,9
+main_lr_anova10_692819,FTP-Patator,Idle Mean,4.263146,4.2631454,0.19087738,2
+main_lr_anova10_692819,PortScan,Bwd Packet Length Mean,10.970531,-10.970539,0.15358636,3
+main_lr_anova10_692819,PortScan,Fwd IAT Std,11.182561,11.182573,0.15655474,2
+main_lr_anova10_692819,PortScan,Packet Length Mean,10.900475,10.900471,0.15260556,4
+main_lr_anova10_692819,PortScan,Average Packet Size,12.24506,12.24507,0.17142962,1
+main_lr_anova10_692819,PortScan,Bwd Packet Length Max,3.9404047,-3.9404047,0.055165276,8
+main_lr_anova10_692819,PortScan,Packet Length Std,1.6192077,-1.6192073,0.022668747,9
+main_lr_anova10_692819,PortScan,min_seg_size_forward,0.6908643,0.28450596,0.009672032,10
+main_lr_anova10_692819,PortScan,Flow IAT Max,6.5264325,6.5264344,0.091369405,6
+main_lr_anova10_692819,PortScan,Fwd IAT Max,4.1371107,4.137106,0.05791914,7
+main_lr_anova10_692819,PortScan,Idle Mean,9.21643,-9.216428,0.1290291,5
+main_lr_anova10_692819,SSH-Patator,Bwd Packet Length Mean,14.589551,14.58956,0.4475652,1
+main_lr_anova10_692819,SSH-Patator,Fwd IAT Std,1.4672014,1.4672009,0.04500949,5
+main_lr_anova10_692819,SSH-Patator,Packet Length Mean,2.626114,-2.6261141,0.08056157,4
+main_lr_anova10_692819,SSH-Patator,Average Packet Size,0.21734326,0.21734321,0.006667462,9
+main_lr_anova10_692819,SSH-Patator,Bwd Packet Length Max,7.430376,-7.430381,0.22794244,2
+main_lr_anova10_692819,SSH-Patator,Packet Length Std,1.2146225,1.214623,0.037261102,6
+main_lr_anova10_692819,SSH-Patator,min_seg_size_forward,0.33980167,0.3398014,0.0104241315,8
+main_lr_anova10_692819,SSH-Patator,Flow IAT Max,0.37618512,-0.37618512,0.01154027,7
+main_lr_anova10_692819,SSH-Patator,Fwd IAT Max,0.047287345,0.047287356,0.0014506389,10
+main_lr_anova10_692819,SSH-Patator,Idle Mean,4.2891164,4.289116,0.13157767,3
+main_lr_anova10_692819,Web Attack,Bwd Packet Length Mean,5.6485887,-5.449808,0.14912198,3
+main_lr_anova10_692819,Web Attack,Fwd IAT Std,7.8116093,-7.81161,0.20622544,2
+main_lr_anova10_692819,Web Attack,Packet Length Mean,2.6733413,-2.5603225,0.070575856,5
+main_lr_anova10_692819,Web Attack,Average Packet Size,1.8254755,1.7750823,0.048192307,8
+main_lr_anova10_692819,Web Attack,Bwd Packet Length Max,1.5273439,1.5273428,0.040321674,9
+main_lr_anova10_692819,Web Attack,Packet Length Std,2.651245,2.6449015,0.06999252,6
+main_lr_anova10_692819,Web Attack,min_seg_size_forward,0.44936237,0.44936204,0.011863107,10
+main_lr_anova10_692819,Web Attack,Flow IAT Max,1.8579965,1.8579968,0.04905086,7
+main_lr_anova10_692819,Web Attack,Fwd IAT Max,2.7555523,2.755553,0.07274622,4
+main_lr_anova10_692819,Web Attack,Idle Mean,10.678466,10.678466,0.2819101,1

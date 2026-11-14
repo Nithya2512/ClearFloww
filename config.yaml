@@ -1,0 +1,82 @@
+# settings shared by all the notebooks
+
+data:
+  raw_dir: data/raw
+  expected_files: 8
+  expected_rows: 2830743     # row count of the original release, only used as a check
+  labels:                    # the 15 labels we expect in the raw files
+    - BENIGN
+    - DoS Hulk
+    - PortScan
+    - DDoS
+    - DoS GoldenEye
+    - FTP-Patator
+    - SSH-Patator
+    - DoS slowloris
+    - DoS Slowhttptest
+    - Bot
+    - Web Attack - Brute Force
+    - Web Attack - XSS
+    - Web Attack - Sql Injection
+    - Infiltration
+    - Heartbleed
+
+eda:
+  sample_per_class: 2000     # rows per class for the box plots
+  corr_sample: 200000        # rows used for the correlation heatmap
+  high_corr: 0.95
+  boxplot_features:          # Destination Port is not here: it is a label, shown in its own heatmap
+    - Flow Duration
+    - Total Fwd Packets
+    - Flow Packets/s
+    - Packet Length Mean
+    - Init_Win_bytes_forward
+
+cleaning:
+  drop_labels: [Infiltration, Heartbleed]
+  min_class_rows: 1500
+  # -1 here means the value was not available, so these negatives are kept
+  keep_negative: [Init_Win_bytes_forward, Init_Win_bytes_backward]
+  negative_row_limit: 0.01   # remove other negative rows only if they are under 1% of the data
+
+split:
+  test_size: 0.2
+  random_state: 42
+
+feature_selection:
+  sizes: [10, 20, 40]          # plus the all-feature set -> 10 feature sets
+  sample_per_class: 10000      # class-capped sample from the training split only
+  random_state: 42             # seed of the main selection sample
+  rf_trees: 100                # trees in the Random Forest used for ranking
+
+training:
+  seeds: [425828, 142707, 692819, 2184, 136548]
+  rows_per_class: 10000      # class-capped training sample, drawn again for every seed
+  n_jobs: 4                  # threads for Random Forest and XGBoost (Decision Tree and LR use 1)
+  inference_repeats: 3       # prediction time = median of this many runs on the full test set
+  timing_repeats: 2          # extra re-fits of every seed-1 model, only to measure timing noise
+  ablation_drop: Destination Port   # A1: all features without this one
+
+models:                      # fixed settings, the same for every feature set and seed, never tuned
+  decision_tree: {}
+  random_forest:
+    n_estimators: 100
+  xgboost:
+    n_estimators: 200
+    max_depth: 8
+    learning_rate: 0.1
+    tree_method: hist
+  logistic_regression:       # inside a StandardScaler -> LogisticRegression pipeline
+    C: 1.0
+    max_iter: 3000
+
+evaluation:
+  trade_off_margin: 0.01     # "best trade-off" = cheapest configuration within 1 Macro-F1 point of the best
+  bootstrap: 1000            # resamples of the test rows for confidence intervals
+  bootstrap_seed: 42
+
+shap:
+  rows_per_class: 100        # explanation sample: 100 test rows of every class, drawn once
+  random_state: 42
+  additivity_tolerance: 0.001   # SHAP values + base value must give the model output within this
+  top_k: 10                  # top-k features compared with Jaccard overlap

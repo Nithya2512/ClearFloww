@@ -1,0 +1,221 @@
+run_id,explainer,output_scale,n_features,additivity_error,seconds,predictions_match_phase5,block,model,feature_set,method,seed
+main_dt_anova10_425828,tree,probability,10,4.107825191113079e-15,0.99,True,main,Decision Tree,ANOVA F | top 10,ANOVA F,425828
+main_rf_anova10_425828,tree,probability,10,1.84297022087776e-14,54.72,True,main,Random Forest,ANOVA F | top 10,ANOVA F,425828
+main_xgb_anova10_425828,tree,log-odds (margin),10,6.198883056640625e-06,5.16,True,main,XGBoost,ANOVA F | top 10,ANOVA F,425828
+main_lr_anova10_425828,linear,log-odds (linear score),10,2.1457672119140625e-05,0.03,True,main,Logistic Regression,ANOVA F | top 10,ANOVA F,425828
+main_dt_anova20_425828,tree,probability,20,4.368727601899991e-14,0.43,True,main,Decision Tree,ANOVA F | top 20,ANOVA F,425828
+main_rf_anova20_425828,tree,probability,20,9.242606680004428e-15,53.22,True,main,Random Forest,ANOVA F | top 20,ANOVA F,425828
+main_xgb_anova20_425828,tree,log-odds (margin),20,7.152557373046875e-06,4.81,True,main,XGBoost,ANOVA F | top 20,ANOVA F,425828
+main_lr_anova20_425828,linear,log-odds (linear score),20,2.288818359375e-05,0.02,True,main,Logistic Regression,ANOVA F | top 20,ANOVA F,425828
+main_dt_anova40_425828,tree,probability,40,2.945976795842853e-13,0.45,True,main,Decision Tree,ANOVA F | top 40,ANOVA F,425828
+main_rf_anova40_425828,tree,probability,40,1.7985612998927536e-14,57.17,True,main,Random Forest,ANOVA F | top 40,ANOVA F,425828
+main_xgb_anova40_425828,tree,log-odds (margin),40,8.106231689453125e-06,4.62,True,main,XGBoost,ANOVA F | top 40,ANOVA F,425828
+main_lr_anova40_425828,linear,log-odds (linear score),40,4.57763671875e-05,0.04,True,main,Logistic Regression,ANOVA F | top 40,ANOVA F,425828
+main_dt_rfe10_425828,tree,probability,10,5.329070518200751e-15,0.37,True,main,Decision Tree,DT-RFE | top 10,DT-RFE,425828
+main_rf_rfe10_425828,tree,probability,10,9.43689570931383e-15,38.25,True,main,Random Forest,DT-RFE | top 10,DT-RFE,425828
+main_xgb_rfe10_425828,tree,log-odds (margin),10,7.62939453125e-06,4.36,True,main,XGBoost,DT-RFE | top 10,DT-RFE,425828
+main_lr_rfe10_425828,linear,log-odds (linear score),10,4.57763671875e-05,0.03,True,main,Logistic Regression,DT-RFE | top 10,DT-RFE,425828
+main_dt_rfe20_425828,tree,probability,20,2.6617597015388128e-14,0.38,True,main,Decision Tree,DT-RFE | top 20,DT-RFE,425828
+main_rf_rfe20_425828,tree,probability,20,6.439293542825908e-15,47.78,True,main,Random Forest,DT-RFE | top 20,DT-RFE,425828
+main_xgb_rfe20_425828,tree,log-odds (margin),20,6.67572021484375e-06,2.57,True,main,XGBoost,DT-RFE | top 20,DT-RFE,425828
+main_lr_rfe20_425828,linear,log-odds (linear score),20,0.00018310546875,0.03,True,main,Logistic Regression,DT-RFE | top 20,DT-RFE,425828
+main_dt_rfe40_425828,tree,probability,40,4.2299497238218464e-14,0.35,True,main,Decision Tree,DT-RFE | top 40,DT-RFE,425828
+main_rf_rfe40_425828,tree,probability,40,2.932376563791195e-14,40.43,True,main,Random Forest,DT-RFE | top 40,DT-RFE,425828
+main_xgb_rfe40_425828,tree,log-odds (margin),40,8.58306884765625e-06,2.37,True,main,XGBoost,DT-RFE | top 40,DT-RFE,425828
+main_lr_rfe40_425828,linear,log-odds (linear score),40,0.0001220703125,0.02,True,main,Logistic Regression,DT-RFE | top 40,DT-RFE,425828
+main_dt_rf10_425828,tree,probability,10,5.329070518200751e-15,0.21,True,main,Decision Tree,RF importance | top 10,RF importance,425828
+main_rf_rf10_425828,tree,probability,10,3.6637359812630166e-15,26.88,True,main,Random Forest,RF importance | top 10,RF importance,425828
+main_xgb_rf10_425828,tree,log-odds (margin),10,7.62939453125e-06,2.67,True,main,XGBoost,RF importance | top 10,RF importance,425828
+main_lr_rf10_425828,linear,log-odds (linear score),10,0.0001220703125,0.03,True,main,Logistic Regression,RF importance | top 10,RF importance,425828
+main_dt_rf20_425828,tree,probability,20,2.3717139363554907e-14,0.27,True,main,Decision Tree,RF importance | top 20,RF importance,425828
+main_rf_rf20_425828,tree,probability,20,4.884981308350689e-15,37.12,True,main,Random Forest,RF importance | top 20,RF importance,425828
+main_xgb_rf20_425828,tree,log-odds (margin),20,8.58306884765625e-06,3.64,True,main,XGBoost,RF importance | top 20,RF importance,425828
+main_lr_rf20_425828,linear,log-odds (linear score),20,0.00018310546875,0.02,True,main,Logistic Regression,RF importance | top 20,RF importance,425828
+main_dt_rf40_425828,tree,probability,40,1.4299672557172016e-13,0.5,True,main,Decision Tree,RF importance | top 40,RF importance,425828
+main_rf_rf40_425828,tree,probability,40,2.020605904817785e-14,54.46,True,main,Random Forest,RF importance | top 40,RF importance,425828
+main_xgb_rf40_425828,tree,log-odds (margin),40,6.198883056640625e-06,2.31,True,main,XGBoost,RF importance | top 40,RF importance,425828
+main_lr_rf40_425828,linear,log-odds (linear score),40,0.00018310546875,0.04,True,main,Logistic Regression,RF importance | top 40,RF importance,425828
+main_dt_all_425828,tree,probability,63,7.716050021144838e-14,0.39,True,main,Decision Tree,all 63,all,425828
+main_rf_all_425828,tree,probability,63,2.8238522631340857e-13,69.19,True,main,Random Forest,all 63,all,425828
+main_xgb_all_425828,tree,log-odds (margin),63,8.106231689453125e-06,3.98,True,main,XGBoost,all 63,all,425828
+main_lr_all_425828,linear,log-odds (linear score),63,0.0001220703125,0.08,True,main,Logistic Regression,all 63,all,425828
+main_dt_anova10_142707,tree,probability,10,5.995204332975845e-15,0.3,True,main,Decision Tree,ANOVA F | top 10,ANOVA F,142707
+main_rf_anova10_142707,tree,probability,10,2.0539125955565396e-14,35.28,True,main,Random Forest,ANOVA F | top 10,ANOVA F,142707
+main_xgb_anova10_142707,tree,log-odds (margin),10,6.67572021484375e-06,2.93,True,main,XGBoost,ANOVA F | top 10,ANOVA F,142707
+main_lr_anova10_142707,linear,log-odds (linear score),10,2.47955322265625e-05,0.03,True,main,Logistic Regression,ANOVA F | top 10,ANOVA F,142707
+main_dt_anova20_142707,tree,probability,20,3.530509218307998e-14,0.44,True,main,Decision Tree,ANOVA F | top 20,ANOVA F,142707
+main_rf_anova20_142707,tree,probability,20,1.04638520070921e-14,77.75,True,main,Random Forest,ANOVA F | top 20,ANOVA F,142707
+main_xgb_anova20_142707,tree,log-odds (margin),20,7.152557373046875e-06,4.25,True,main,XGBoost,ANOVA F | top 20,ANOVA F,142707
+main_lr_anova20_142707,linear,log-odds (linear score),20,2.288818359375e-05,0.04,True,main,Logistic Regression,ANOVA F | top 20,ANOVA F,142707
+main_dt_anova40_142707,tree,probability,40,3.218536548388329e-13,0.37,True,main,Decision Tree,ANOVA F | top 40,ANOVA F,142707
+main_rf_anova40_142707,tree,probability,40,3.3291078227470905e-14,47.24,True,main,Random Forest,ANOVA F | top 40,ANOVA F,142707
+main_xgb_anova40_142707,tree,log-odds (margin),40,6.67572021484375e-06,2.04,True,main,XGBoost,ANOVA F | top 40,ANOVA F,142707
+main_lr_anova40_142707,linear,log-odds (linear score),40,3.0517578125e-05,0.02,True,main,Logistic Regression,ANOVA F | top 40,ANOVA F,142707
+main_dt_rfe10_142707,tree,probability,10,7.549516567451064e-15,0.29,True,main,Decision Tree,DT-RFE | top 10,DT-RFE,142707
+main_rf_rfe10_142707,tree,probability,10,1.0103029524088925e-14,28.15,True,main,Random Forest,DT-RFE | top 10,DT-RFE,142707
+main_xgb_rfe10_142707,tree,log-odds (margin),10,7.62939453125e-06,2.59,True,main,XGBoost,DT-RFE | top 10,DT-RFE,142707
+main_lr_rfe10_142707,linear,log-odds (linear score),10,6.103515625e-05,0.02,True,main,Logistic Regression,DT-RFE | top 10,DT-RFE,142707
+main_dt_rfe20_142707,tree,probability,20,1.9512169657787126e-14,0.2,True,main,Decision Tree,DT-RFE | top 20,DT-RFE,142707
+main_rf_rfe20_142707,tree,probability,20,4.6629367034256575e-15,29.47,True,main,Random Forest,DT-RFE | top 20,DT-RFE,142707
+main_xgb_rfe20_142707,tree,log-odds (margin),20,5.7220458984375e-06,2.08,True,main,XGBoost,DT-RFE | top 20,DT-RFE,142707
+main_lr_rfe20_142707,linear,log-odds (linear score),20,9.1552734375e-05,0.03,True,main,Logistic Regression,DT-RFE | top 20,DT-RFE,142707
+main_dt_rfe40_142707,tree,probability,40,8.859579736508749e-14,0.23,True,main,Decision Tree,DT-RFE | top 40,DT-RFE,142707
+main_rf_rfe40_142707,tree,probability,40,3.774758283725532e-14,39.96,True,main,Random Forest,DT-RFE | top 40,DT-RFE,142707
+main_xgb_rfe40_142707,tree,log-odds (margin),40,6.67572021484375e-06,2.07,True,main,XGBoost,DT-RFE | top 40,DT-RFE,142707
+main_lr_rfe40_142707,linear,log-odds (linear score),40,9.1552734375e-05,0.03,True,main,Logistic Regression,DT-RFE | top 40,DT-RFE,142707
+main_dt_rf10_142707,tree,probability,10,5.573319583618286e-14,0.28,True,main,Decision Tree,RF importance | top 10,RF importance,142707
+main_rf_rf10_142707,tree,probability,10,4.551914400963142e-15,27.05,True,main,Random Forest,RF importance | top 10,RF importance,142707
+main_xgb_rf10_142707,tree,log-odds (margin),10,7.62939453125e-06,4.03,True,main,XGBoost,RF importance | top 10,RF importance,142707
+main_lr_rf10_142707,linear,log-odds (linear score),10,0.000244140625,0.02,True,main,Logistic Regression,RF importance | top 10,RF importance,142707
+main_dt_rf20_142707,tree,probability,20,5.716538353794931e-13,0.38,True,main,Decision Tree,RF importance | top 20,RF importance,142707
+main_rf_rf20_142707,tree,probability,20,7.327471962526033e-15,37.17,True,main,Random Forest,RF importance | top 20,RF importance,142707
+main_xgb_rf20_142707,tree,log-odds (margin),20,7.152557373046875e-06,2.7,True,main,XGBoost,RF importance | top 20,RF importance,142707
+main_lr_rf20_142707,linear,log-odds (linear score),20,0.0001220703125,0.02,True,main,Logistic Regression,RF importance | top 20,RF importance,142707
+main_dt_rf40_142707,tree,probability,40,3.1308289294429414e-14,0.26,True,main,Decision Tree,RF importance | top 40,RF importance,142707
+main_rf_rf40_142707,tree,probability,40,8.770761894538737e-14,54.68,True,main,Random Forest,RF importance | top 40,RF importance,142707
+main_xgb_rf40_142707,tree,log-odds (margin),40,7.152557373046875e-06,3.25,True,main,XGBoost,RF importance | top 40,RF importance,142707
+main_lr_rf40_142707,linear,log-odds (linear score),40,0.00018310546875,0.04,True,main,Logistic Regression,RF importance | top 40,RF importance,142707
+main_dt_all_142707,tree,probability,63,8.71594463269787e-14,0.36,True,main,Decision Tree,all 63,all,142707
+main_rf_all_142707,tree,probability,63,6.283862319378386e-14,55.37,True,main,Random Forest,all 63,all,142707
+main_xgb_all_142707,tree,log-odds (margin),63,6.67572021484375e-06,2.06,True,main,XGBoost,all 63,all,142707
+main_lr_all_142707,linear,log-odds (linear score),63,0.0001220703125,0.04,True,main,Logistic Regression,all 63,all,142707
+main_dt_anova10_692819,tree,probability,10,4.6629367034256575e-15,0.37,True,main,Decision Tree,ANOVA F | top 10,ANOVA F,692819
+main_rf_anova10_692819,tree,probability,10,1.3988810110276972e-14,35.4,True,main,Random Forest,ANOVA F | top 10,ANOVA F,692819
+main_xgb_anova10_692819,tree,log-odds (margin),10,6.67572021484375e-06,4.01,True,main,XGBoost,ANOVA F | top 10,ANOVA F,692819
+main_lr_anova10_692819,linear,log-odds (linear score),10,2.956390380859375e-05,0.04,True,main,Logistic Regression,ANOVA F | top 10,ANOVA F,692819
+main_dt_anova20_692819,tree,probability,20,2.4480417692984702e-14,0.45,True,main,Decision Tree,ANOVA F | top 20,ANOVA F,692819
+main_rf_anova20_692819,tree,probability,20,6.957975862142973e-15,54.08,True,main,Random Forest,ANOVA F | top 20,ANOVA F,692819
+main_xgb_anova20_692819,tree,log-odds (margin),20,8.106231689453125e-06,3.93,True,main,XGBoost,ANOVA F | top 20,ANOVA F,692819
+main_lr_anova20_692819,linear,log-odds (linear score),20,2.288818359375e-05,0.02,True,main,Logistic Regression,ANOVA F | top 20,ANOVA F,692819
+main_dt_anova40_692819,tree,probability,40,1.0409451078885468e-12,0.24,True,main,Decision Tree,ANOVA F | top 40,ANOVA F,692819
+main_rf_anova40_692819,tree,probability,40,4.707345624410664e-14,46.2,True,main,Random Forest,ANOVA F | top 40,ANOVA F,692819
+main_xgb_anova40_692819,tree,log-odds (margin),40,7.152557373046875e-06,4.27,True,main,XGBoost,ANOVA F | top 40,ANOVA F,692819
+main_lr_anova40_692819,linear,log-odds (linear score),40,5.340576171875e-05,0.08,True,main,Logistic Regression,ANOVA F | top 40,ANOVA F,692819
+main_dt_rfe10_692819,tree,probability,10,5.10702591327572e-15,0.57,True,main,Decision Tree,DT-RFE | top 10,DT-RFE,692819
+main_rf_rfe10_692819,tree,probability,10,7.327471962526033e-15,22.5,True,main,Random Forest,DT-RFE | top 10,DT-RFE,692819
+main_xgb_rfe10_692819,tree,log-odds (margin),10,7.62939453125e-06,2.63,True,main,XGBoost,DT-RFE | top 10,DT-RFE,692819
+main_lr_rfe10_692819,linear,log-odds (linear score),10,6.103515625e-05,0.02,True,main,Logistic Regression,DT-RFE | top 10,DT-RFE,692819
+main_dt_rfe20_692819,tree,probability,20,2.7755575615628914e-14,0.36,True,main,Decision Tree,DT-RFE | top 20,DT-RFE,692819
+main_rf_rfe20_692819,tree,probability,20,5.329070518200751e-15,27.17,True,main,Random Forest,DT-RFE | top 20,DT-RFE,692819
+main_xgb_rfe20_692819,tree,log-odds (margin),20,8.58306884765625e-06,2.25,True,main,XGBoost,DT-RFE | top 20,DT-RFE,692819
+main_lr_rfe20_692819,linear,log-odds (linear score),20,0.0001220703125,0.02,True,main,Logistic Regression,DT-RFE | top 20,DT-RFE,692819
+main_dt_rfe40_692819,tree,probability,40,7.860379014346108e-14,0.35,True,main,Decision Tree,DT-RFE | top 40,DT-RFE,692819
+main_rf_rfe40_692819,tree,probability,40,2.0317081350640365e-14,46.71,True,main,Random Forest,DT-RFE | top 40,DT-RFE,692819
+main_xgb_rfe40_692819,tree,log-odds (margin),40,8.106231689453125e-06,2.73,True,main,XGBoost,DT-RFE | top 40,DT-RFE,692819
+main_lr_rfe40_692819,linear,log-odds (linear score),40,0.0001220703125,0.04,True,main,Logistic Regression,DT-RFE | top 40,DT-RFE,692819
+main_dt_rf10_692819,tree,probability,10,2.098321516541546e-14,0.33,True,main,Decision Tree,RF importance | top 10,RF importance,692819
+main_rf_rf10_692819,tree,probability,10,4.6629367034256575e-15,33.6,True,main,Random Forest,RF importance | top 10,RF importance,692819
+main_xgb_rf10_692819,tree,log-odds (margin),10,7.62939453125e-06,3.48,True,main,XGBoost,RF importance | top 10,RF importance,692819
+main_lr_rf10_692819,linear,log-odds (linear score),10,0.0001220703125,0.02,True,main,Logistic Regression,RF importance | top 10,RF importance,692819
+main_dt_rf20_692819,tree,probability,20,5.639932965095795e-14,0.41,True,main,Decision Tree,RF importance | top 20,RF importance,692819
+main_rf_rf20_692819,tree,probability,20,1.584843367652411e-14,34.44,True,main,Random Forest,RF importance | top 20,RF importance,692819
+main_xgb_rf20_692819,tree,log-odds (margin),20,9.5367431640625e-06,2.18,True,main,XGBoost,RF importance | top 20,RF importance,692819
+main_lr_rf20_692819,linear,log-odds (linear score),20,0.0001220703125,0.02,True,main,Logistic Regression,RF importance | top 20,RF importance,692819
+main_dt_rf40_692819,tree,probability,40,8.37108160567368e-14,0.33,True,main,Decision Tree,RF importance | top 40,RF importance,692819
+main_rf_rf40_692819,tree,probability,40,5.0182080713057076e-14,37.17,True,main,Random Forest,RF importance | top 40,RF importance,692819
+main_xgb_rf40_692819,tree,log-odds (margin),40,7.152557373046875e-06,2.2,True,main,XGBoost,RF importance | top 40,RF importance,692819
+main_lr_rf40_692819,linear,log-odds (linear score),40,0.00042724609375,0.03,True,main,Logistic Regression,RF importance | top 40,RF importance,692819
+main_dt_all_692819,tree,probability,63,3.3795188869589765e-13,0.34,True,main,Decision Tree,all 63,all,692819
+main_rf_all_692819,tree,probability,63,2.1275342598769953e-13,59.59,True,main,Random Forest,all 63,all,692819
+main_xgb_all_692819,tree,log-odds (margin),63,7.62939453125e-06,2.03,True,main,XGBoost,all 63,all,692819
+main_lr_all_692819,linear,log-odds (linear score),63,0.0001220703125,0.04,True,main,Logistic Regression,all 63,all,692819
+main_dt_anova10_2184,tree,probability,10,5.329070518200751e-15,0.26,True,main,Decision Tree,ANOVA F | top 10,ANOVA F,2184
+main_rf_anova10_2184,tree,probability,10,1.7319479184152442e-14,33.98,True,main,Random Forest,ANOVA F | top 10,ANOVA F,2184
+main_xgb_anova10_2184,tree,log-odds (margin),10,7.62939453125e-06,3.33,True,main,XGBoost,ANOVA F | top 10,ANOVA F,2184
+main_lr_anova10_2184,linear,log-odds (linear score),10,2.288818359375e-05,0.03,True,main,Logistic Regression,ANOVA F | top 10,ANOVA F,2184
+main_dt_anova20_2184,tree,probability,20,7.085998454670062e-14,0.38,True,main,Decision Tree,ANOVA F | top 20,ANOVA F,2184
+main_rf_anova20_2184,tree,probability,20,1.27675647831893e-14,54.66,True,main,Random Forest,ANOVA F | top 20,ANOVA F,2184
+main_xgb_anova20_2184,tree,log-odds (margin),20,7.152557373046875e-06,5.13,True,main,XGBoost,ANOVA F | top 20,ANOVA F,2184
+main_lr_anova20_2184,linear,log-odds (linear score),20,2.288818359375e-05,0.04,True,main,Logistic Regression,ANOVA F | top 20,ANOVA F,2184
+main_dt_anova40_2184,tree,probability,40,4.660161145864095e-13,0.55,True,main,Decision Tree,ANOVA F | top 40,ANOVA F,2184
+main_rf_anova40_2184,tree,probability,40,1.6475709685437323e-13,41.63,True,main,Random Forest,ANOVA F | top 40,ANOVA F,2184
+main_xgb_anova40_2184,tree,log-odds (margin),40,7.152557373046875e-06,4.99,True,main,XGBoost,ANOVA F | top 40,ANOVA F,2184
+main_lr_anova40_2184,linear,log-odds (linear score),40,2.288818359375e-05,0.04,True,main,Logistic Regression,ANOVA F | top 40,ANOVA F,2184
+main_dt_rfe10_2184,tree,probability,10,6.1201044232461754e-15,0.52,True,main,Decision Tree,DT-RFE | top 10,DT-RFE,2184
+main_rf_rfe10_2184,tree,probability,10,7.771561172376096e-15,57.15,True,main,Random Forest,DT-RFE | top 10,DT-RFE,2184
+main_xgb_rfe10_2184,tree,log-odds (margin),10,7.62939453125e-06,5.04,True,main,XGBoost,DT-RFE | top 10,DT-RFE,2184
+main_lr_rfe10_2184,linear,log-odds (linear score),10,6.103515625e-05,0.04,True,main,Logistic Regression,DT-RFE | top 10,DT-RFE,2184
+main_dt_rfe20_2184,tree,probability,20,2.2537527399890678e-14,0.58,True,main,Decision Tree,DT-RFE | top 20,DT-RFE,2184
+main_rf_rfe20_2184,tree,probability,20,6.106226635438361e-15,41.85,True,main,Random Forest,DT-RFE | top 20,DT-RFE,2184
+main_xgb_rfe20_2184,tree,log-odds (margin),20,8.58306884765625e-06,4.16,True,main,XGBoost,DT-RFE | top 20,DT-RFE,2184
+main_lr_rfe20_2184,linear,log-odds (linear score),20,0.0001220703125,0.03,True,main,Logistic Regression,DT-RFE | top 20,DT-RFE,2184
+main_dt_rfe40_2184,tree,probability,40,1.9407392359838127e-13,0.51,True,main,Decision Tree,DT-RFE | top 40,DT-RFE,2184
+main_rf_rfe40_2184,tree,probability,40,4.0533548739674075e-14,49.26,True,main,Random Forest,DT-RFE | top 40,DT-RFE,2184
+main_xgb_rfe40_2184,tree,log-odds (margin),40,7.152557373046875e-06,2.13,True,main,XGBoost,DT-RFE | top 40,DT-RFE,2184
+main_lr_rfe40_2184,linear,log-odds (linear score),40,0.0001220703125,0.03,True,main,Logistic Regression,DT-RFE | top 40,DT-RFE,2184
+main_dt_rf10_2184,tree,probability,10,9.769962616701378e-15,0.2,True,main,Decision Tree,RF importance | top 10,RF importance,2184
+main_rf_rf10_2184,tree,probability,10,6.439293542825908e-15,26.34,True,main,Random Forest,RF importance | top 10,RF importance,2184
+main_xgb_rf10_2184,tree,log-odds (margin),10,7.62939453125e-06,2.58,True,main,XGBoost,RF importance | top 10,RF importance,2184
+main_lr_rf10_2184,linear,log-odds (linear score),10,6.103515625e-05,0.02,True,main,Logistic Regression,RF importance | top 10,RF importance,2184
+main_dt_rf20_2184,tree,probability,20,5.062616992290714e-14,0.23,True,main,Decision Tree,RF importance | top 20,RF importance,2184
+main_rf_rf20_2184,tree,probability,20,1.4099832412739488e-14,33.82,True,main,Random Forest,RF importance | top 20,RF importance,2184
+main_xgb_rf20_2184,tree,log-odds (margin),20,7.62939453125e-06,2.52,True,main,XGBoost,RF importance | top 20,RF importance,2184
+main_lr_rf20_2184,linear,log-odds (linear score),20,0.0001220703125,0.03,True,main,Logistic Regression,RF importance | top 20,RF importance,2184
+main_dt_rf40_2184,tree,probability,40,1.014743844507393e-12,0.4,True,main,Decision Tree,RF importance | top 40,RF importance,2184
+main_rf_rf40_2184,tree,probability,40,8.293365993949919e-14,42.19,True,main,Random Forest,RF importance | top 40,RF importance,2184
+main_xgb_rf40_2184,tree,log-odds (margin),40,6.67572021484375e-06,3.0,True,main,XGBoost,RF importance | top 40,RF importance,2184
+main_lr_rf40_2184,linear,log-odds (linear score),40,0.000244140625,0.03,True,main,Logistic Regression,RF importance | top 40,RF importance,2184
+main_dt_all_2184,tree,probability,63,2.355893258254582e-13,0.38,True,main,Decision Tree,all 63,all,2184
+main_rf_all_2184,tree,probability,63,2.473576898864849e-13,69.61,True,main,Random Forest,all 63,all,2184
+main_xgb_all_2184,tree,log-odds (margin),63,6.198883056640625e-06,3.67,True,main,XGBoost,all 63,all,2184
+main_lr_all_2184,linear,log-odds (linear score),63,0.0001220703125,0.05,True,main,Logistic Regression,all 63,all,2184
+main_dt_anova10_136548,tree,probability,10,7.521760991835436e-15,0.65,True,main,Decision Tree,ANOVA F | top 10,ANOVA F,136548
+main_rf_anova10_136548,tree,probability,10,1.942890293094024e-14,59.52,True,main,Random Forest,ANOVA F | top 10,ANOVA F,136548
+main_xgb_anova10_136548,tree,log-odds (margin),10,8.58306884765625e-06,6.99,True,main,XGBoost,ANOVA F | top 10,ANOVA F,136548
+main_lr_anova10_136548,linear,log-odds (linear score),10,2.288818359375e-05,0.05,True,main,Logistic Regression,ANOVA F | top 10,ANOVA F,136548
+main_dt_anova20_136548,tree,probability,20,6.994405055138486e-15,0.83,True,main,Decision Tree,ANOVA F | top 20,ANOVA F,136548
+main_rf_anova20_136548,tree,probability,20,1.6910084443821916e-14,45.58,True,main,Random Forest,ANOVA F | top 20,ANOVA F,136548
+main_xgb_anova20_136548,tree,log-odds (margin),20,9.5367431640625e-06,2.59,True,main,XGBoost,ANOVA F | top 20,ANOVA F,136548
+main_lr_anova20_136548,linear,log-odds (linear score),20,2.288818359375e-05,0.03,True,main,Logistic Regression,ANOVA F | top 20,ANOVA F,136548
+main_dt_anova40_136548,tree,probability,40,1.904587598744456e-13,0.26,True,main,Decision Tree,ANOVA F | top 40,ANOVA F,136548
+main_rf_anova40_136548,tree,probability,40,7.503199450642484e-14,42.09,True,main,Random Forest,ANOVA F | top 40,ANOVA F,136548
+main_xgb_anova40_136548,tree,log-odds (margin),40,5.7220458984375e-06,2.08,True,main,XGBoost,ANOVA F | top 40,ANOVA F,136548
+main_lr_anova40_136548,linear,log-odds (linear score),40,6.103515625e-05,0.03,True,main,Logistic Regression,ANOVA F | top 40,ANOVA F,136548
+main_dt_rfe10_136548,tree,probability,10,7.549516567451064e-15,0.36,True,main,Decision Tree,DT-RFE | top 10,DT-RFE,136548
+main_rf_rfe10_136548,tree,probability,10,6.217248937900877e-15,25.11,True,main,Random Forest,DT-RFE | top 10,DT-RFE,136548
+main_xgb_rfe10_136548,tree,log-odds (margin),10,6.67572021484375e-06,3.06,True,main,XGBoost,DT-RFE | top 10,DT-RFE,136548
+main_lr_rfe10_136548,linear,log-odds (linear score),10,0.00018310546875,0.02,True,main,Logistic Regression,DT-RFE | top 10,DT-RFE,136548
+main_dt_rfe20_136548,tree,probability,20,5.46229728115577e-14,0.19,True,main,Decision Tree,DT-RFE | top 20,DT-RFE,136548
+main_rf_rfe20_136548,tree,probability,20,1.432187701766452e-14,27.48,True,main,Random Forest,DT-RFE | top 20,DT-RFE,136548
+main_xgb_rfe20_136548,tree,log-odds (margin),20,8.58306884765625e-06,2.11,True,main,XGBoost,DT-RFE | top 20,DT-RFE,136548
+main_lr_rfe20_136548,linear,log-odds (linear score),20,0.00018310546875,0.02,True,main,Logistic Regression,DT-RFE | top 20,DT-RFE,136548
+main_dt_rfe40_136548,tree,probability,40,6.59472476627343e-14,0.28,True,main,Decision Tree,DT-RFE | top 40,DT-RFE,136548
+main_rf_rfe40_136548,tree,probability,40,3.530509218307998e-14,39.17,True,main,Random Forest,DT-RFE | top 40,DT-RFE,136548
+main_xgb_rfe40_136548,tree,log-odds (margin),40,8.106231689453125e-06,2.21,True,main,XGBoost,DT-RFE | top 40,DT-RFE,136548
+main_lr_rfe40_136548,linear,log-odds (linear score),40,6.103515625e-05,0.03,True,main,Logistic Regression,DT-RFE | top 40,DT-RFE,136548
+main_dt_rf10_136548,tree,probability,10,1.2212453270876722e-14,0.23,True,main,Decision Tree,RF importance | top 10,RF importance,136548
+main_rf_rf10_136548,tree,probability,10,4.773959005888173e-15,26.42,True,main,Random Forest,RF importance | top 10,RF importance,136548
+main_xgb_rf10_136548,tree,log-odds (margin),10,7.62939453125e-06,3.4,True,main,XGBoost,RF importance | top 10,RF importance,136548
+main_lr_rf10_136548,linear,log-odds (linear score),10,6.103515625e-05,0.02,True,main,Logistic Regression,RF importance | top 10,RF importance,136548
+main_dt_rf20_136548,tree,probability,20,1.702804564018834e-14,0.38,True,main,Decision Tree,RF importance | top 20,RF importance,136548
+main_rf_rf20_136548,tree,probability,20,1.9761969838327786e-14,33.9,True,main,Random Forest,RF importance | top 20,RF importance,136548
+main_xgb_rf20_136548,tree,log-odds (margin),20,6.67572021484375e-06,2.8,True,main,XGBoost,RF importance | top 20,RF importance,136548
+main_lr_rf20_136548,linear,log-odds (linear score),20,0.0001220703125,0.03,True,main,Logistic Regression,RF importance | top 20,RF importance,136548
+main_dt_rf40_136548,tree,probability,40,1.751931932858497e-13,0.28,True,main,Decision Tree,RF importance | top 40,RF importance,136548
+main_rf_rf40_136548,tree,probability,40,1.3877787807814457e-14,37.26,True,main,Random Forest,RF importance | top 40,RF importance,136548
+main_xgb_rf40_136548,tree,log-odds (margin),40,8.58306884765625e-06,1.9,True,main,XGBoost,RF importance | top 40,RF importance,136548
+main_lr_rf40_136548,linear,log-odds (linear score),40,0.0001220703125,0.02,True,main,Logistic Regression,RF importance | top 40,RF importance,136548
+main_dt_all_136548,tree,probability,63,8.504308368628699e-14,0.23,True,main,Decision Tree,all 63,all,136548
+main_rf_all_136548,tree,probability,63,2.3975266216780255e-13,58.36,True,main,Random Forest,all 63,all,136548
+main_xgb_all_136548,tree,log-odds (margin),63,7.62939453125e-06,3.47,True,main,XGBoost,all 63,all,136548
+main_lr_all_136548,linear,log-odds (linear score),63,0.00018310546875,0.07,True,main,Logistic Regression,all 63,all,136548
+A1_dt_allnoport_425828,tree,probability,62,5.1736392947532295e-14,0.66,True,A1,Decision Tree,all 63 without Destination Port,all,425828
+A1_rf_allnoport_425828,tree,probability,62,7.380207556195728e-14,70.54,True,A1,Random Forest,all 63 without Destination Port,all,425828
+A1_xgb_allnoport_425828,tree,log-odds (margin),62,6.198883056640625e-06,2.33,True,A1,XGBoost,all 63 without Destination Port,all,425828
+A1_lr_allnoport_425828,linear,log-odds (linear score),62,0.00018310546875,0.04,True,A1,Logistic Regression,all 63 without Destination Port,all,425828
+A1_dt_allnoport_142707,tree,probability,62,3.0686564400639327e-13,0.46,True,A1,Decision Tree,all 63 without Destination Port,all,142707
+A1_rf_allnoport_142707,tree,probability,62,1.5689186061429439e-13,75.3,True,A1,Random Forest,all 63 without Destination Port,all,142707
+A1_xgb_allnoport_142707,tree,log-odds (margin),62,6.198883056640625e-06,3.18,True,A1,XGBoost,all 63 without Destination Port,all,142707
+A1_lr_allnoport_142707,linear,log-odds (linear score),62,0.00018310546875,0.04,True,A1,Logistic Regression,all 63 without Destination Port,all,142707
+A1_dt_allnoport_692819,tree,probability,62,1.865174681370263e-14,0.45,True,A1,Decision Tree,all 63 without Destination Port,all,692819
+A1_rf_allnoport_692819,tree,probability,62,2.1604940059205546e-13,78.88,True,A1,Random Forest,all 63 without Destination Port,all,692819
+A1_xgb_allnoport_692819,tree,log-odds (margin),62,7.152557373046875e-06,2.1,True,A1,XGBoost,all 63 without Destination Port,all,692819
+A1_lr_allnoport_692819,linear,log-odds (linear score),62,0.00018310546875,0.04,True,A1,Logistic Regression,all 63 without Destination Port,all,692819
+A1_dt_allnoport_2184,tree,probability,62,1.7940093854917905e-12,0.41,True,A1,Decision Tree,all 63 without Destination Port,all,2184
+A1_rf_allnoport_2184,tree,probability,62,1.6583956430338276e-13,73.83,True,A1,Random Forest,all 63 without Destination Port,all,2184
+A1_xgb_allnoport_2184,tree,log-odds (margin),62,7.152557373046875e-06,3.09,True,A1,XGBoost,all 63 without Destination Port,all,2184
+A1_lr_allnoport_2184,linear,log-odds (linear score),62,0.0001220703125,0.05,True,A1,Logistic Regression,all 63 without Destination Port,all,2184
+A1_dt_allnoport_136548,tree,probability,62,4.6074255521943996e-14,0.48,True,A1,Decision Tree,all 63 without Destination Port,all,136548
+A1_rf_allnoport_136548,tree,probability,62,1.907363156306019e-13,82.65,True,A1,Random Forest,all 63 without Destination Port,all,136548
+A1_xgb_allnoport_136548,tree,log-odds (margin),62,6.67572021484375e-06,3.93,True,A1,XGBoost,all 63 without Destination Port,all,136548
+A1_lr_allnoport_136548,linear,log-odds (linear score),62,0.000213623046875,0.05,True,A1,Logistic Regression,all 63 without Destination Port,all,136548

@@ -1,0 +1,17 @@
+{
+ "run_id": "main_lr_rfe10_692819",
+ "block": "main",
+ "model": "Logistic Regression",
+ "feature_set": "DT-RFE | top 10",
+ "method": "DT-RFE",
+ "n_features": 10,
+ "seed": 692819,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 6.7736,
+ "memory_increase_mb": 12.26,
+ "model_size_mb": 0.0019,
+ "inference_ms_per_flow": 0.0001,
+ "converged": true
+}

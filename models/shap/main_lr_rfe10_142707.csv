@@ -1,0 +1,111 @@
+run_id,class,feature,mean_abs_shap,signed_mean_shap,share,rank
+main_lr_rfe10_142707,Benign,Flow Duration,0.80235624,-0.44913453,0.025294917,9
+main_lr_rfe10_142707,Benign,Destination Port,16.680153,10.053524,0.52585506,1
+main_lr_rfe10_142707,Benign,Fwd Packet Length Max,2.5404868,0.6385812,0.08009086,3
+main_lr_rfe10_142707,Benign,Fwd IAT Std,1.3527981,-1.1640779,0.042648032,6
+main_lr_rfe10_142707,Benign,Bwd Packet Length Max,0.87773013,0.84217435,0.027671138,8
+main_lr_rfe10_142707,Benign,min_seg_size_forward,1.1966131,0.47049412,0.037724175,7
+main_lr_rfe10_142707,Benign,Bwd Header Length,4.7156506,-0.6456076,0.14866462,2
+main_lr_rfe10_142707,Benign,Total Length of Fwd Packets,0.26024348,0.1069585,0.008204382,10
+main_lr_rfe10_142707,Benign,PSH Flag Count,1.8892289,1.0185971,0.059559442,4
+main_lr_rfe10_142707,Benign,Flow IAT Min,1.404799,-1.0897309,0.044287402,5
+main_lr_rfe10_142707,Bot,Flow Duration,1.4363676,1.4363676,0.034431696,7
+main_lr_rfe10_142707,Bot,Destination Port,19.819286,19.628452,0.4750954,1
+main_lr_rfe10_142707,Bot,Fwd Packet Length Max,3.0530443,1.4762208,0.073185645,5
+main_lr_rfe10_142707,Bot,Fwd IAT Std,3.7711694,3.7711718,0.09040009,3
+main_lr_rfe10_142707,Bot,Bwd Packet Length Max,6.8943214,6.894318,0.16526632,2
+main_lr_rfe10_142707,Bot,min_seg_size_forward,2.3254063,2.3254075,0.05574317,6
+main_lr_rfe10_142707,Bot,Bwd Header Length,3.0548477,-2.134799,0.07322888,4
+main_lr_rfe10_142707,Bot,Total Length of Fwd Packets,0.94669443,0.6737808,0.022693561,8
+main_lr_rfe10_142707,Bot,PSH Flag Count,0.3388699,0.031396188,0.008123175,9
+main_lr_rfe10_142707,Bot,Flow IAT Min,0.07642437,0.07642435,0.0018319966,10
+main_lr_rfe10_142707,DDoS,Flow Duration,1.8877798,0.9674873,0.04709212,7
+main_lr_rfe10_142707,DDoS,Destination Port,1.532043,1.5320418,0.03821799,8
+main_lr_rfe10_142707,DDoS,Fwd Packet Length Max,6.0955644,6.0955634,0.15205854,2
+main_lr_rfe10_142707,DDoS,Fwd IAT Std,4.274378,-1.3959271,0.10662765,4
+main_lr_rfe10_142707,DDoS,Bwd Packet Length Max,15.261323,8.645695,0.38070545,1
+main_lr_rfe10_142707,DDoS,min_seg_size_forward,5.6499233,5.6499176,0.1409417,3
+main_lr_rfe10_142707,DDoS,Bwd Header Length,3.1825035,3.178793,0.079390004,5
+main_lr_rfe10_142707,DDoS,Total Length of Fwd Packets,0.13835211,0.13835217,0.0034513,9
+main_lr_rfe10_142707,DDoS,PSH Flag Count,1.9628578,0.37005627,0.048965,6
+main_lr_rfe10_142707,DDoS,Flow IAT Min,0.10223201,-0.102232,0.0025502562,10
+main_lr_rfe10_142707,DoS GoldenEye,Flow Duration,2.2882254,0.015808836,0.081211895,4
+main_lr_rfe10_142707,DoS GoldenEye,Destination Port,0.7417755,0.7417755,0.026326513,6
+main_lr_rfe10_142707,DoS GoldenEye,Fwd Packet Length Max,2.9918277,1.7130414,0.106183596,3
+main_lr_rfe10_142707,DoS GoldenEye,Fwd IAT Std,0.26557148,-0.26557145,0.009425454,8
+main_lr_rfe10_142707,DoS GoldenEye,Bwd Packet Length Max,7.2595367,3.623604,0.25764978,2
+main_lr_rfe10_142707,DoS GoldenEye,min_seg_size_forward,0.64820075,0.64820015,0.023005432,7
+main_lr_rfe10_142707,DoS GoldenEye,Bwd Header Length,1.6074698,0.9484299,0.057051055,5
+main_lr_rfe10_142707,DoS GoldenEye,Total Length of Fwd Packets,0.06598395,0.0022868346,0.0023418507,10
+main_lr_rfe10_142707,DoS GoldenEye,PSH Flag Count,0.09625208,-0.010928695,0.003416103,9
+main_lr_rfe10_142707,DoS GoldenEye,Flow IAT Min,12.211143,9.948766,0.43338826,1
+main_lr_rfe10_142707,DoS Hulk,Flow Duration,3.5745425,-2.8238354,0.110045895,3
+main_lr_rfe10_142707,DoS Hulk,Destination Port,0.5475265,0.54752636,0.016856154,7
+main_lr_rfe10_142707,DoS Hulk,Fwd Packet Length Max,1.016445,0.7735871,0.031292286,6
+main_lr_rfe10_142707,DoS Hulk,Fwd IAT Std,13.183727,11.498634,0.40587434,1
+main_lr_rfe10_142707,DoS Hulk,Bwd Packet Length Max,9.09802,7.771842,0.2800917,2
+main_lr_rfe10_142707,DoS Hulk,min_seg_size_forward,1.152561,0.44500422,0.03548275,5
+main_lr_rfe10_142707,DoS Hulk,Bwd Header Length,0.37662238,0.20351212,0.0115947,8
+main_lr_rfe10_142707,DoS Hulk,Total Length of Fwd Packets,0.055745155,0.021898258,0.0017161708,10
+main_lr_rfe10_142707,DoS Hulk,PSH Flag Count,3.1502142,2.6027734,0.096982524,4
+main_lr_rfe10_142707,DoS Hulk,Flow IAT Min,0.32688695,0.3268871,0.010063545,9
+main_lr_rfe10_142707,DoS Slowhttptest,Flow Duration,3.8950872,2.886264,0.15826702,2
+main_lr_rfe10_142707,DoS Slowhttptest,Destination Port,1.2118379,1.211838,0.049239967,7
+main_lr_rfe10_142707,DoS Slowhttptest,Fwd Packet Length Max,2.53945,0.07344998,0.10318413,6
+main_lr_rfe10_142707,DoS Slowhttptest,Fwd IAT Std,3.268059,2.3088472,0.13278931,4
+main_lr_rfe10_142707,DoS Slowhttptest,Bwd Packet Length Max,3.5843115,-3.581615,0.14563943,3
+main_lr_rfe10_142707,DoS Slowhttptest,min_seg_size_forward,3.0889504,3.0188766,0.12551169,5
+main_lr_rfe10_142707,DoS Slowhttptest,Bwd Header Length,5.3267884,5.3267884,0.21644057,1
+main_lr_rfe10_142707,DoS Slowhttptest,Total Length of Fwd Packets,0.35641566,0.047877807,0.014482048,9
+main_lr_rfe10_142707,DoS Slowhttptest,PSH Flag Count,0.26652762,-0.14204755,0.010829676,10
+main_lr_rfe10_142707,DoS Slowhttptest,Flow IAT Min,1.0734316,-0.65437204,0.04361618,8
+main_lr_rfe10_142707,DoS slowloris,Flow Duration,5.2792997,3.6301882,0.2990724,1
+main_lr_rfe10_142707,DoS slowloris,Destination Port,2.582013,2.5820107,0.14627106,3
+main_lr_rfe10_142707,DoS slowloris,Fwd Packet Length Max,0.7234261,-0.3785257,0.040982097,7
+main_lr_rfe10_142707,DoS slowloris,Fwd IAT Std,0.6358623,-0.03505984,0.03602161,9
+main_lr_rfe10_142707,DoS slowloris,Bwd Packet Length Max,3.6520586,3.652058,0.20688917,2
+main_lr_rfe10_142707,DoS slowloris,min_seg_size_forward,1.9984653,1.9984655,0.113213085,4
+main_lr_rfe10_142707,DoS slowloris,Bwd Header Length,1.1311738,-1.1311737,0.06408101,5
+main_lr_rfe10_142707,DoS slowloris,Total Length of Fwd Packets,0.02734318,0.013246045,0.0015489915,10
+main_lr_rfe10_142707,DoS slowloris,PSH Flag Count,0.6762568,0.23735906,0.038309954,8
+main_lr_rfe10_142707,DoS slowloris,Flow IAT Min,0.94634855,-0.9463485,0.053610656,6
+main_lr_rfe10_142707,FTP-Patator,Flow Duration,0.19729309,0.19729303,0.007220023,9
+main_lr_rfe10_142707,FTP-Patator,Destination Port,2.7706158,2.7706156,0.10139184,3
+main_lr_rfe10_142707,FTP-Patator,Fwd Packet Length Max,1.8059207,1.8059201,0.06608842,5
+main_lr_rfe10_142707,FTP-Patator,Fwd IAT Std,2.0586538,2.0586538,0.07533729,4
+main_lr_rfe10_142707,FTP-Patator,Bwd Packet Length Max,9.394722,9.394728,0.34380376,2
+main_lr_rfe10_142707,FTP-Patator,min_seg_size_forward,0.2704931,0.27049327,0.009898807,8
+main_lr_rfe10_142707,FTP-Patator,Bwd Header Length,9.682313,7.538767,0.35432827,1
+main_lr_rfe10_142707,FTP-Patator,Total Length of Fwd Packets,0.36170486,0.36170492,0.01323674,7
+main_lr_rfe10_142707,FTP-Patator,PSH Flag Count,0.092471264,0.036592904,0.0033840244,10
+main_lr_rfe10_142707,FTP-Patator,Flow IAT Min,0.69163924,0.6916392,0.025310826,6
+main_lr_rfe10_142707,PortScan,Flow Duration,0.20409827,-0.2040983,0.005712896,9
+main_lr_rfe10_142707,PortScan,Destination Port,7.9748383,5.143213,0.22322299,1
+main_lr_rfe10_142707,PortScan,Fwd Packet Length Max,1.0932548,1.0932552,0.030601198,7
+main_lr_rfe10_142707,PortScan,Fwd IAT Std,7.3872414,7.387237,0.2067756,2
+main_lr_rfe10_142707,PortScan,Bwd Packet Length Max,4.015962,-4.015962,0.11241043,4
+main_lr_rfe10_142707,PortScan,min_seg_size_forward,0.42002028,0.18664385,0.01175675,8
+main_lr_rfe10_142707,PortScan,Bwd Header Length,7.228283,7.2282777,0.20232622,3
+main_lr_rfe10_142707,PortScan,Total Length of Fwd Packets,0.1338682,0.13386823,0.0037470928,10
+main_lr_rfe10_142707,PortScan,PSH Flag Count,3.8123572,3.8123586,0.10671135,5
+main_lr_rfe10_142707,PortScan,Flow IAT Min,3.4559577,3.4559586,0.0967354,6
+main_lr_rfe10_142707,SSH-Patator,Flow Duration,0.07223692,-0.07223692,0.0018894281,10
+main_lr_rfe10_142707,SSH-Patator,Destination Port,2.4255369,2.4255364,0.06344232,3
+main_lr_rfe10_142707,SSH-Patator,Fwd Packet Length Max,4.7760677,4.497095,0.12492278,2
+main_lr_rfe10_142707,SSH-Patator,Fwd IAT Std,1.7331002,1.7330999,0.045330953,5
+main_lr_rfe10_142707,SSH-Patator,Bwd Packet Length Max,1.8869702,1.8869702,0.049355574,4
+main_lr_rfe10_142707,SSH-Patator,min_seg_size_forward,0.5946951,0.5946946,0.01555484,6
+main_lr_rfe10_142707,SSH-Patator,Bwd Header Length,26.330347,25.730688,0.6886963,1
+main_lr_rfe10_142707,SSH-Patator,Total Length of Fwd Packets,0.15144457,0.14451699,0.0039611827,7
+main_lr_rfe10_142707,SSH-Patator,PSH Flag Count,0.15057951,-0.120017506,0.003938556,8
+main_lr_rfe10_142707,SSH-Patator,Flow IAT Min,0.11117897,0.11117898,0.0029079963,9
+main_lr_rfe10_142707,Web Attack,Flow Duration,2.7711062,2.556142,0.13212714,2
+main_lr_rfe10_142707,Web Attack,Destination Port,1.7243302,1.7243294,0.08221655,5
+main_lr_rfe10_142707,Web Attack,Fwd Packet Length Max,0.95822996,0.6021492,0.045688674,7
+main_lr_rfe10_142707,Web Attack,Fwd IAT Std,2.0258088,-2.0258086,0.09659114,4
+main_lr_rfe10_142707,Web Attack,Bwd Packet Length Max,0.85148984,0.8514905,0.040599275,8
+main_lr_rfe10_142707,Web Attack,min_seg_size_forward,0.43358964,0.43358934,0.020673677,10
+main_lr_rfe10_142707,Web Attack,Bwd Header Length,7.229184,2.2946851,0.34468955,1
+main_lr_rfe10_142707,Web Attack,Total Length of Fwd Packets,2.7080114,2.012595,0.12911876,3
+main_lr_rfe10_142707,Web Attack,PSH Flag Count,1.4415879,1.0427684,0.06873532,6
+main_lr_rfe10_142707,Web Attack,Flow IAT Min,0.8296936,0.82969344,0.039560027,9

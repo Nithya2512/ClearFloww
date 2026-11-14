@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_xgb_rf40_425828_r1",
+ "block": "timing",
+ "model": "XGBoost",
+ "feature_set": "RF importance | top 40",
+ "method": "RF importance",
+ "n_features": 40,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 1,
+ "train_rows": 67290,
+ "fit_seconds": 37.05,
+ "memory_increase_mb": 60.1,
+ "model_size_mb": 3.9311,
+ "inference_ms_per_flow": 0.031319,
+ "converged": true
+}

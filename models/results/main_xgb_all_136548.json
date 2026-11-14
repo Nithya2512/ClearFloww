@@ -1,0 +1,17 @@
+{
+ "run_id": "main_xgb_all_136548",
+ "block": "main",
+ "model": "XGBoost",
+ "feature_set": "all 63",
+ "method": "all",
+ "n_features": 63,
+ "seed": 136548,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 43.2962,
+ "memory_increase_mb": 67.49,
+ "model_size_mb": 3.7432,
+ "inference_ms_per_flow": 0.02495,
+ "converged": true
+}

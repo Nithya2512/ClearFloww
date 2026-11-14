@@ -1,0 +1,17 @@
+{
+ "run_id": "main_xgb_rfe40_136548",
+ "block": "main",
+ "model": "XGBoost",
+ "feature_set": "DT-RFE | top 40",
+ "method": "DT-RFE",
+ "n_features": 40,
+ "seed": 136548,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 33.2603,
+ "memory_increase_mb": 57.54,
+ "model_size_mb": 3.8353,
+ "inference_ms_per_flow": 0.023041,
+ "converged": true
+}

@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_xgb_rfe20_425828_r1",
+ "block": "timing",
+ "model": "XGBoost",
+ "feature_set": "DT-RFE | top 20",
+ "method": "DT-RFE",
+ "n_features": 20,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 1,
+ "train_rows": 67290,
+ "fit_seconds": 14.4099,
+ "memory_increase_mb": 48.03,
+ "model_size_mb": 3.9979,
+ "inference_ms_per_flow": 0.021841,
+ "converged": true
+}

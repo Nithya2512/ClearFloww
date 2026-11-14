@@ -1,0 +1,9 @@
+model,within,smallest set,mean change (points),worst seed (points),fit s (set),fit s (all 63)
+Decision Tree,1 point,DT-RFE | top 40,-0.16,-1.1,1.17,1.66
+Decision Tree,2 points,DT-RFE | top 20,-1.12,-1.88,0.49,1.66
+Random Forest,1 point,DT-RFE | top 20,2.42,1.8,4.45,5.97
+Random Forest,2 points,DT-RFE | top 20,2.42,1.8,4.45,5.97
+XGBoost,1 point,DT-RFE | top 20,-0.11,-0.61,18.69,39.38
+XGBoost,2 points,DT-RFE | top 20,-0.11,-0.61,18.69,39.38
+Logistic Regression,1 point,none,,,,
+Logistic Regression,2 points,none,,,,

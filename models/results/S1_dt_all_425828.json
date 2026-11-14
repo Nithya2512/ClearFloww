@@ -1,0 +1,17 @@
+{
+ "run_id": "S1_dt_all_425828",
+ "block": "S1",
+ "model": "Decision Tree",
+ "feature_set": "all 63",
+ "method": "all",
+ "n_features": 63,
+ "seed": 425828,
+ "class_weight": "balanced",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 2.2117,
+ "memory_increase_mb": 2.99,
+ "model_size_mb": 0.1117,
+ "inference_ms_per_flow": 0.000191,
+ "converged": true
+}

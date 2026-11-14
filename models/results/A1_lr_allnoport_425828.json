@@ -1,0 +1,17 @@
+{
+ "run_id": "A1_lr_allnoport_425828",
+ "block": "A1",
+ "model": "Logistic Regression",
+ "feature_set": "all 63 without Destination Port",
+ "method": "all",
+ "n_features": 62,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 10.5475,
+ "memory_increase_mb": 40.37,
+ "model_size_mb": 0.0055,
+ "inference_ms_per_flow": 0.000382,
+ "converged": true
+}

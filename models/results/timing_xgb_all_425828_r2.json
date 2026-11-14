@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_xgb_all_425828_r2",
+ "block": "timing",
+ "model": "XGBoost",
+ "feature_set": "all 63",
+ "method": "all",
+ "n_features": 63,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 2,
+ "train_rows": 67290,
+ "fit_seconds": 55.156,
+ "memory_increase_mb": 67.42,
+ "model_size_mb": 3.8702,
+ "inference_ms_per_flow": 0.032544,
+ "converged": true
+}

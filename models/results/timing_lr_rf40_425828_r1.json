@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_lr_rf40_425828_r1",
+ "block": "timing",
+ "model": "Logistic Regression",
+ "feature_set": "RF importance | top 40",
+ "method": "RF importance",
+ "n_features": 40,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 1,
+ "train_rows": 67290,
+ "fit_seconds": 15.5332,
+ "memory_increase_mb": 28.51,
+ "model_size_mb": 0.004,
+ "inference_ms_per_flow": 0.000528,
+ "converged": true
+}

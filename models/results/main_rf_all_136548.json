@@ -1,0 +1,17 @@
+{
+ "run_id": "main_rf_all_136548",
+ "block": "main",
+ "model": "Random Forest",
+ "feature_set": "all 63",
+ "method": "all",
+ "n_features": 63,
+ "seed": 136548,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 6.2975,
+ "memory_increase_mb": 31.46,
+ "model_size_mb": 15.5787,
+ "inference_ms_per_flow": 0.006656,
+ "converged": true
+}

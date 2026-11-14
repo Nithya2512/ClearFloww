@@ -1,0 +1,221 @@
+run_id,class,feature,mean_abs_shap,signed_mean_shap,share,rank
+main_lr_rfe20_2184,Benign,Flow Duration,2.136043,1.2724547,0.051591177,8
+main_lr_rfe20_2184,Benign,Destination Port,12.517805,8.34302,0.3023386,1
+main_lr_rfe20_2184,Benign,Fwd Packet Length Max,2.646561,0.7269717,0.063921556,6
+main_lr_rfe20_2184,Benign,Fwd IAT Std,0.27069816,0.24027982,0.0065380875,17
+main_lr_rfe20_2184,Benign,Bwd Packet Length Max,4.0791965,-3.965737,0.09852355,2
+main_lr_rfe20_2184,Benign,min_seg_size_forward,1.2890564,0.4613499,0.031134175,10
+main_lr_rfe20_2184,Benign,Bwd Header Length,2.2075737,-0.3538944,0.053318832,7
+main_lr_rfe20_2184,Benign,Total Length of Fwd Packets,0.24873371,0.1176895,0.006007587,18
+main_lr_rfe20_2184,Benign,PSH Flag Count,3.0095172,1.6485382,0.072687924,5
+main_lr_rfe20_2184,Benign,Flow IAT Min,0.7426599,-0.4924296,0.017937232,12
+main_lr_rfe20_2184,Benign,Bwd IAT Mean,1.353973,-0.55543303,0.032702085,9
+main_lr_rfe20_2184,Benign,Bwd Packets/s,0.4271578,-0.106553644,0.010317008,16
+main_lr_rfe20_2184,Benign,Active Mean,0.7211946,-0.42813835,0.017418787,13
+main_lr_rfe20_2184,Benign,Packet Length Variance,0.5821855,0.53854173,0.014061344,15
+main_lr_rfe20_2184,Benign,URG Flag Count,0.056007635,-0.030597653,0.0013527347,19
+main_lr_rfe20_2184,Benign,Init_Win_bytes_forward,0.6788008,-0.30502766,0.016394863,14
+main_lr_rfe20_2184,Benign,Fwd IAT Min,0.0356377,0.012295561,0.00086074614,20
+main_lr_rfe20_2184,Benign,Fwd IAT Total,3.560333,-2.0865197,0.085991606,4
+main_lr_rfe20_2184,Benign,Init_Win_bytes_backward,1.2446483,0.41910258,0.0300616,11
+main_lr_rfe20_2184,Benign,Bwd Packet Length Std,3.5954816,3.5896065,0.08684054,3
+main_lr_rfe20_2184,Bot,Flow Duration,2.975646,2.9756463,0.06560947,6
+main_lr_rfe20_2184,Bot,Destination Port,15.25997,15.217441,0.33646426,1
+main_lr_rfe20_2184,Bot,Fwd Packet Length Max,3.3614864,1.6816244,0.074116796,5
+main_lr_rfe20_2184,Bot,Fwd IAT Std,3.85917,3.8591683,0.08509013,2
+main_lr_rfe20_2184,Bot,Bwd Packet Length Max,3.5499053,3.549906,0.07827121,3
+main_lr_rfe20_2184,Bot,min_seg_size_forward,2.2787733,2.2787707,0.050244253,7
+main_lr_rfe20_2184,Bot,Bwd Header Length,1.3150377,-0.9345049,0.028995026,9
+main_lr_rfe20_2184,Bot,Total Length of Fwd Packets,0.78882456,0.5892562,0.017392648,14
+main_lr_rfe20_2184,Bot,PSH Flag Count,0.99178934,0.07985423,0.021867782,11
+main_lr_rfe20_2184,Bot,Flow IAT Min,0.10239689,0.102396876,0.0022577303,20
+main_lr_rfe20_2184,Bot,Bwd IAT Mean,0.63469404,-0.6346946,0.013994252,16
+main_lr_rfe20_2184,Bot,Bwd Packets/s,1.0357535,0.54619557,0.022837138,10
+main_lr_rfe20_2184,Bot,Active Mean,0.35795596,0.35795617,0.007892505,19
+main_lr_rfe20_2184,Bot,Packet Length Variance,0.655764,0.5808054,0.014458819,15
+main_lr_rfe20_2184,Bot,URG Flag Count,2.159867,1.8714993,0.047622513,8
+main_lr_rfe20_2184,Bot,Init_Win_bytes_forward,0.38182583,-0.37776065,0.008418808,18
+main_lr_rfe20_2184,Bot,Fwd IAT Min,0.9304211,-0.9304215,0.020514684,12
+main_lr_rfe20_2184,Bot,Fwd IAT Total,0.8322841,-0.83228403,0.018350879,13
+main_lr_rfe20_2184,Bot,Init_Win_bytes_backward,0.44247803,-0.16876297,0.009756117,17
+main_lr_rfe20_2184,Bot,Bwd Packet Length Std,3.4398687,3.4398682,0.07584503,4
+main_lr_rfe20_2184,DDoS,Flow Duration,0.24313182,0.13457072,0.0061908546,15
+main_lr_rfe20_2184,DDoS,Destination Port,0.25339448,-0.2533942,0.0064521725,14
+main_lr_rfe20_2184,DDoS,Fwd Packet Length Max,5.2460546,5.2460527,0.13358006,4
+main_lr_rfe20_2184,DDoS,Fwd IAT Std,4.0586505,-1.6652101,0.10334524,5
+main_lr_rfe20_2184,DDoS,Bwd Packet Length Max,3.2922764,1.7288971,0.08383109,6
+main_lr_rfe20_2184,DDoS,min_seg_size_forward,6.815737,6.8157415,0.1735488,1
+main_lr_rfe20_2184,DDoS,Bwd Header Length,1.5952308,1.5950112,0.04061929,8
+main_lr_rfe20_2184,DDoS,Total Length of Fwd Packets,0.22125168,0.22125176,0.0056337216,17
+main_lr_rfe20_2184,DDoS,PSH Flag Count,0.86005926,0.17226417,0.02189965,10
+main_lr_rfe20_2184,DDoS,Flow IAT Min,0.23114613,-0.23114613,0.0058856634,16
+main_lr_rfe20_2184,DDoS,Bwd IAT Mean,1.7961662,1.7961655,0.0457357,7
+main_lr_rfe20_2184,DDoS,Bwd Packets/s,0.61569464,0.6156945,0.015677406,11
+main_lr_rfe20_2184,DDoS,Active Mean,0.016552804,0.013296349,0.0004214833,20
+main_lr_rfe20_2184,DDoS,Packet Length Variance,6.1497054,3.9959753,0.15658967,2
+main_lr_rfe20_2184,DDoS,URG Flag Count,0.28027576,0.28027582,0.007136649,13
+main_lr_rfe20_2184,DDoS,Init_Win_bytes_forward,0.59040505,0.5904045,0.015033457,12
+main_lr_rfe20_2184,DDoS,Fwd IAT Min,0.1694047,-0.16940476,0.0043135444,19
+main_lr_rfe20_2184,DDoS,Fwd IAT Total,0.20871426,0.114462115,0.005314482,18
+main_lr_rfe20_2184,DDoS,Init_Win_bytes_backward,1.2599459,1.2599466,0.032081947,9
+main_lr_rfe20_2184,DDoS,Bwd Packet Length Std,5.368945,2.932132,0.13670921,3
+main_lr_rfe20_2184,DoS GoldenEye,Flow Duration,6.7107887,-0.5031877,0.15448733,3
+main_lr_rfe20_2184,DoS GoldenEye,Destination Port,0.37680587,0.37680575,0.008674351,16
+main_lr_rfe20_2184,DoS GoldenEye,Fwd Packet Length Max,2.6689737,1.5766499,0.061441753,5
+main_lr_rfe20_2184,DoS GoldenEye,Fwd IAT Std,0.34030256,0.34030265,0.007834017,18
+main_lr_rfe20_2184,DoS GoldenEye,Bwd Packet Length Max,1.0219567,-0.4566665,0.023526201,10
+main_lr_rfe20_2184,DoS GoldenEye,min_seg_size_forward,0.88179517,0.881795,0.020299578,12
+main_lr_rfe20_2184,DoS GoldenEye,Bwd Header Length,1.1109717,0.7093351,0.025575392,9
+main_lr_rfe20_2184,DoS GoldenEye,Total Length of Fwd Packets,0.029913262,0.0037795794,0.00068862544,20
+main_lr_rfe20_2184,DoS GoldenEye,PSH Flag Count,0.54615515,-0.055411693,0.012572897,15
+main_lr_rfe20_2184,DoS GoldenEye,Flow IAT Min,9.149728,7.9851317,0.21063352,1
+main_lr_rfe20_2184,DoS GoldenEye,Bwd IAT Mean,0.35784656,-0.35784668,0.008237893,17
+main_lr_rfe20_2184,DoS GoldenEye,Bwd Packets/s,0.95216036,0.9521606,0.021919437,11
+main_lr_rfe20_2184,DoS GoldenEye,Active Mean,0.87290245,-0.71992415,0.020094862,13
+main_lr_rfe20_2184,DoS GoldenEye,Packet Length Variance,0.6617153,0.17030157,0.015233178,14
+main_lr_rfe20_2184,DoS GoldenEye,URG Flag Count,0.09738265,0.06091181,0.0022418208,19
+main_lr_rfe20_2184,DoS GoldenEye,Init_Win_bytes_forward,1.1373584,-0.43642548,0.026182834,7
+main_lr_rfe20_2184,DoS GoldenEye,Fwd IAT Min,1.6222863,1.1970074,0.037346233,6
+main_lr_rfe20_2184,DoS GoldenEye,Fwd IAT Total,4.936604,0.7506366,0.11364429,4
+main_lr_rfe20_2184,DoS GoldenEye,Init_Win_bytes_backward,1.1243341,1.1243345,0.025883004,8
+main_lr_rfe20_2184,DoS GoldenEye,Bwd Packet Length Std,8.839106,4.2546067,0.20348276,2
+main_lr_rfe20_2184,DoS Hulk,Flow Duration,7.5726843,-5.832524,0.17864297,2
+main_lr_rfe20_2184,DoS Hulk,Destination Port,0.5474627,0.54746294,0.012914888,13
+main_lr_rfe20_2184,DoS Hulk,Fwd Packet Length Max,0.23611878,0.18291938,0.0055701463,18
+main_lr_rfe20_2184,DoS Hulk,Fwd IAT Std,6.7521124,5.7573195,0.15928532,3
+main_lr_rfe20_2184,DoS Hulk,Bwd Packet Length Max,1.4514028,1.2126284,0.034239233,7
+main_lr_rfe20_2184,DoS Hulk,min_seg_size_forward,0.9312399,0.3237576,0.021968361,9
+main_lr_rfe20_2184,DoS Hulk,Bwd Header Length,0.4846157,0.24307817,0.011432299,14
+main_lr_rfe20_2184,DoS Hulk,Total Length of Fwd Packets,0.026907615,-0.0036820197,0.0006347625,20
+main_lr_rfe20_2184,DoS Hulk,PSH Flag Count,2.9572337,2.4546878,0.06976245,5
+main_lr_rfe20_2184,DoS Hulk,Flow IAT Min,0.33491847,0.3349184,0.007900875,16
+main_lr_rfe20_2184,DoS Hulk,Bwd IAT Mean,1.4081028,0.47165158,0.033217765,8
+main_lr_rfe20_2184,DoS Hulk,Bwd Packets/s,1.6438223,1.6438218,0.038778495,6
+main_lr_rfe20_2184,DoS Hulk,Active Mean,0.8045498,0.8045498,0.018979685,10
+main_lr_rfe20_2184,DoS Hulk,Packet Length Variance,4.4076204,3.3757348,0.10397772,4
+main_lr_rfe20_2184,DoS Hulk,URG Flag Count,0.1711788,0.1711788,0.0040381835,19
+main_lr_rfe20_2184,DoS Hulk,Init_Win_bytes_forward,0.45989114,-0.32831532,0.010849035,15
+main_lr_rfe20_2184,DoS Hulk,Fwd IAT Min,0.70588905,0.7058889,0.016652234,11
+main_lr_rfe20_2184,DoS Hulk,Fwd IAT Total,10.595739,8.230386,0.24995817,1
+main_lr_rfe20_2184,DoS Hulk,Init_Win_bytes_backward,0.30174196,-0.30174172,0.007118226,17
+main_lr_rfe20_2184,DoS Hulk,Bwd Packet Length Std,0.596817,0.484738,0.014079178,12
+main_lr_rfe20_2184,DoS Slowhttptest,Flow Duration,0.26508602,0.18830231,0.007431259,17
+main_lr_rfe20_2184,DoS Slowhttptest,Destination Port,0.60829157,0.60829145,0.017052472,13
+main_lr_rfe20_2184,DoS Slowhttptest,Fwd Packet Length Max,2.3216238,0.12919056,0.065082975,5
+main_lr_rfe20_2184,DoS Slowhttptest,Fwd IAT Std,1.373205,0.9016979,0.038495585,8
+main_lr_rfe20_2184,DoS Slowhttptest,Bwd Packet Length Max,2.849884,2.8498838,0.0798919,4
+main_lr_rfe20_2184,DoS Slowhttptest,min_seg_size_forward,2.2888398,2.2396407,0.06416393,6
+main_lr_rfe20_2184,DoS Slowhttptest,Bwd Header Length,1.9795735,1.979573,0.05549415,7
+main_lr_rfe20_2184,DoS Slowhttptest,Total Length of Fwd Packets,0.16566296,0.035800055,0.0046440936,20
+main_lr_rfe20_2184,DoS Slowhttptest,PSH Flag Count,0.6529319,-0.3422315,0.018303892,11
+main_lr_rfe20_2184,DoS Slowhttptest,Flow IAT Min,0.46808818,-0.15236656,0.013122097,16
+main_lr_rfe20_2184,DoS Slowhttptest,Bwd IAT Mean,0.6274317,0.2699868,0.017589035,12
+main_lr_rfe20_2184,DoS Slowhttptest,Bwd Packets/s,0.49099565,-0.28653342,0.013764271,14
+main_lr_rfe20_2184,DoS Slowhttptest,Active Mean,9.354665,8.592265,0.2622429,1
+main_lr_rfe20_2184,DoS Slowhttptest,Packet Length Variance,1.3518034,-1.3518034,0.037895627,9
+main_lr_rfe20_2184,DoS Slowhttptest,URG Flag Count,0.47596562,0.2600258,0.013342927,15
+main_lr_rfe20_2184,DoS Slowhttptest,Init_Win_bytes_forward,0.18480313,-0.13041963,0.0051806574,19
+main_lr_rfe20_2184,DoS Slowhttptest,Fwd IAT Min,0.19889437,-0.107573345,0.0055756825,18
+main_lr_rfe20_2184,DoS Slowhttptest,Fwd IAT Total,4.321875,3.1231506,0.12115679,3
+main_lr_rfe20_2184,DoS Slowhttptest,Init_Win_bytes_backward,1.2812209,0.43561584,0.035916958,10
+main_lr_rfe20_2184,DoS Slowhttptest,Bwd Packet Length Std,4.410913,-4.2105484,0.12365282,2
+main_lr_rfe20_2184,DoS slowloris,Flow Duration,1.0914074,0.7189833,0.03576538,10
+main_lr_rfe20_2184,DoS slowloris,Destination Port,2.1284754,2.128474,0.069750056,6
+main_lr_rfe20_2184,DoS slowloris,Fwd Packet Length Max,0.20630577,-0.09876845,0.006760632,18
+main_lr_rfe20_2184,DoS slowloris,Fwd IAT Std,0.3247842,0.05508872,0.010643166,14
+main_lr_rfe20_2184,DoS slowloris,Bwd Packet Length Max,3.435958,3.4359567,0.112596214,3
+main_lr_rfe20_2184,DoS slowloris,min_seg_size_forward,1.3686732,1.3686728,0.04485137,9
+main_lr_rfe20_2184,DoS slowloris,Bwd Header Length,0.20067093,0.20067093,0.006575979,19
+main_lr_rfe20_2184,DoS slowloris,Total Length of Fwd Packets,0.30140114,0.16300823,0.009876904,15
+main_lr_rfe20_2184,DoS slowloris,PSH Flag Count,1.0690634,0.36371997,0.035033166,11
+main_lr_rfe20_2184,DoS slowloris,Flow IAT Min,0.2979788,-0.29797876,0.009764753,16
+main_lr_rfe20_2184,DoS slowloris,Bwd IAT Mean,5.6430726,5.079158,0.18492328,1
+main_lr_rfe20_2184,DoS slowloris,Bwd Packets/s,0.1721315,-0.16653693,0.0056407424,20
+main_lr_rfe20_2184,DoS slowloris,Active Mean,2.357721,1.5150638,0.07726243,4
+main_lr_rfe20_2184,DoS slowloris,Packet Length Variance,1.6233655,1.6233653,0.053197626,8
+main_lr_rfe20_2184,DoS slowloris,URG Flag Count,0.21070619,-0.07684911,0.006904834,17
+main_lr_rfe20_2184,DoS slowloris,Init_Win_bytes_forward,0.48721585,0.2788223,0.015966045,12
+main_lr_rfe20_2184,DoS slowloris,Fwd IAT Min,2.0694597,1.6021365,0.067816116,7
+main_lr_rfe20_2184,DoS slowloris,Fwd IAT Total,4.820714,3.2359946,0.15797462,2
+main_lr_rfe20_2184,DoS slowloris,Init_Win_bytes_backward,0.39483932,-0.24395189,0.012938869,13
+main_lr_rfe20_2184,DoS slowloris,Bwd Packet Length Std,2.311805,-2.3118043,0.075757764,5
+main_lr_rfe20_2184,FTP-Patator,Flow Duration,2.9512246,-2.9512246,0.106465586,3
+main_lr_rfe20_2184,FTP-Patator,Destination Port,2.479142,2.4791431,0.08943518,4
+main_lr_rfe20_2184,FTP-Patator,Fwd Packet Length Max,2.2490091,2.2490075,0.08113313,5
+main_lr_rfe20_2184,FTP-Patator,Fwd IAT Std,0.3236942,-0.3236942,0.011677286,15
+main_lr_rfe20_2184,FTP-Patator,Bwd Packet Length Max,8.082871,8.082868,0.29159003,1
+main_lr_rfe20_2184,FTP-Patator,min_seg_size_forward,0.08981799,0.08981799,0.003240189,19
+main_lr_rfe20_2184,FTP-Patator,Bwd Header Length,4.176215,3.2143939,0.15065719,2
+main_lr_rfe20_2184,FTP-Patator,Total Length of Fwd Packets,0.39719632,0.39719632,0.014328879,12
+main_lr_rfe20_2184,FTP-Patator,PSH Flag Count,0.96438056,-0.37163404,0.03479008,8
+main_lr_rfe20_2184,FTP-Patator,Flow IAT Min,0.68621355,0.68621385,0.024755191,10
+main_lr_rfe20_2184,FTP-Patator,Bwd IAT Mean,0.049400743,0.049400743,0.0017821345,20
+main_lr_rfe20_2184,FTP-Patator,Bwd Packets/s,0.350278,-0.33041453,0.012636297,13
+main_lr_rfe20_2184,FTP-Patator,Active Mean,0.34487903,0.34487888,0.01244153,14
+main_lr_rfe20_2184,FTP-Patator,Packet Length Variance,0.13427421,-0.13427418,0.00484395,18
+main_lr_rfe20_2184,FTP-Patator,URG Flag Count,0.13743782,0.13743782,0.004958077,17
+main_lr_rfe20_2184,FTP-Patator,Init_Win_bytes_forward,0.94683313,0.57397413,0.034157056,9
+main_lr_rfe20_2184,FTP-Patator,Fwd IAT Min,1.3209993,1.3209996,0.04765512,6
+main_lr_rfe20_2184,FTP-Patator,Fwd IAT Total,1.1699538,1.1699536,0.04220615,7
+main_lr_rfe20_2184,FTP-Patator,Init_Win_bytes_backward,0.2367356,0.23673554,0.008540249,16
+main_lr_rfe20_2184,FTP-Patator,Bwd Packet Length Std,0.62942696,-0.6294262,0.022706611,11
+main_lr_rfe20_2184,PortScan,Flow Duration,6.701919,6.7019215,0.14387515,1
+main_lr_rfe20_2184,PortScan,Destination Port,5.9549103,4.4270434,0.12783855,2
+main_lr_rfe20_2184,PortScan,Fwd Packet Length Max,1.0678931,1.0678934,0.022925269,15
+main_lr_rfe20_2184,PortScan,Fwd IAT Std,4.1138353,4.1138396,0.08831481,4
+main_lr_rfe20_2184,PortScan,Bwd Packet Length Max,1.4967898,-1.4967917,0.032132715,11
+main_lr_rfe20_2184,PortScan,min_seg_size_forward,2.110518,0.99496764,0.045308083,9
+main_lr_rfe20_2184,PortScan,Bwd Header Length,2.6465058,2.6465042,0.05681454,8
+main_lr_rfe20_2184,PortScan,Total Length of Fwd Packets,0.11043719,0.11043718,0.0023708385,20
+main_lr_rfe20_2184,PortScan,PSH Flag Count,3.7880638,3.7880652,0.081321225,5
+main_lr_rfe20_2184,PortScan,Flow IAT Min,1.1158763,1.115876,0.02395536,13
+main_lr_rfe20_2184,PortScan,Bwd IAT Mean,3.1120908,-3.1120899,0.0668096,6
+main_lr_rfe20_2184,PortScan,Bwd Packets/s,2.8328407,2.8154926,0.06081473,7
+main_lr_rfe20_2184,PortScan,Active Mean,0.15554976,0.15554956,0.0033393041,19
+main_lr_rfe20_2184,PortScan,Packet Length Variance,1.5400084,-1.5400082,0.033060525,10
+main_lr_rfe20_2184,PortScan,URG Flag Count,0.28767735,0.2876771,0.0061757867,18
+main_lr_rfe20_2184,PortScan,Init_Win_bytes_forward,1.0916148,-0.2437127,0.02343452,14
+main_lr_rfe20_2184,PortScan,Fwd IAT Min,0.6887172,-0.68871707,0.0147852115,16
+main_lr_rfe20_2184,PortScan,Fwd IAT Total,5.8723054,5.8722997,0.12606521,3
+main_lr_rfe20_2184,PortScan,Init_Win_bytes_backward,0.6869593,-0.26260063,0.014747474,17
+main_lr_rfe20_2184,PortScan,Bwd Packet Length Std,1.2069763,-1.2069759,0.02591107,12
+main_lr_rfe20_2184,SSH-Patator,Flow Duration,1.2231743,-1.2231746,0.02648815,10
+main_lr_rfe20_2184,SSH-Patator,Destination Port,1.5033859,1.5033844,0.032556202,8
+main_lr_rfe20_2184,SSH-Patator,Fwd Packet Length Max,5.169898,4.8814297,0.11195545,4
+main_lr_rfe20_2184,SSH-Patator,Fwd IAT Std,1.7499924,1.749992,0.037896525,7
+main_lr_rfe20_2184,SSH-Patator,Bwd Packet Length Max,4.3588567,-4.358857,0.09439214,5
+main_lr_rfe20_2184,SSH-Patator,min_seg_size_forward,0.69621253,0.69621193,0.015076658,12
+main_lr_rfe20_2184,SSH-Patator,Bwd Header Length,11.287849,11.020588,0.24444123,1
+main_lr_rfe20_2184,SSH-Patator,Total Length of Fwd Packets,0.33199552,0.31886426,0.0071894466,16
+main_lr_rfe20_2184,SSH-Patator,PSH Flag Count,1.2669749,1.0041193,0.027436662,9
+main_lr_rfe20_2184,SSH-Patator,Flow IAT Min,0.29532722,0.295327,0.0063953856,18
+main_lr_rfe20_2184,SSH-Patator,Bwd IAT Mean,2.0332997,2.0332997,0.04403162,6
+main_lr_rfe20_2184,SSH-Patator,Bwd Packets/s,0.46272907,-0.4086243,0.010020515,14
+main_lr_rfe20_2184,SSH-Patator,Active Mean,1.0169884,1.0169878,0.022023141,11
+main_lr_rfe20_2184,SSH-Patator,Packet Length Variance,6.433663,6.433662,0.1393226,3
+main_lr_rfe20_2184,SSH-Patator,URG Flag Count,0.63069135,0.16640909,0.01365778,13
+main_lr_rfe20_2184,SSH-Patator,Init_Win_bytes_forward,0.382653,-0.33674058,0.008286447,15
+main_lr_rfe20_2184,SSH-Patator,Fwd IAT Min,0.31837952,0.3183796,0.006894589,17
+main_lr_rfe20_2184,SSH-Patator,Fwd IAT Total,0.2310748,0.23107477,0.005003983,19
+main_lr_rfe20_2184,SSH-Patator,Init_Win_bytes_backward,0.13708636,0.13708624,0.0029686398,20
+main_lr_rfe20_2184,SSH-Patator,Bwd Packet Length Std,6.6479445,6.647945,0.14396292,2
+main_lr_rfe20_2184,Web Attack,Flow Duration,0.84485865,-0.79281515,0.0267951,11
+main_lr_rfe20_2184,Web Attack,Destination Port,1.0537791,1.053778,0.033421114,8
+main_lr_rfe20_2184,Web Attack,Fwd Packet Length Max,0.6101331,-0.37418908,0.019350667,14
+main_lr_rfe20_2184,Web Attack,Fwd IAT Std,2.1675985,-2.1675982,0.06874643,4
+main_lr_rfe20_2184,Web Attack,Bwd Packet Length Max,2.4833915,-2.4833915,0.078761965,3
+main_lr_rfe20_2184,Web Attack,min_seg_size_forward,0.9632592,0.9632598,0.030550232,10
+main_lr_rfe20_2184,Web Attack,Bwd Header Length,3.6994126,1.107198,0.11732866,2
+main_lr_rfe20_2184,Web Attack,Total Length of Fwd Packets,1.6299893,1.2538216,0.0516959,6
+main_lr_rfe20_2184,Web Attack,PSH Flag Count,0.5746121,0.41226527,0.0182241,15
+main_lr_rfe20_2184,Web Attack,Flow IAT Min,0.18818991,0.1881899,0.005968534,20
+main_lr_rfe20_2184,Web Attack,Bwd IAT Mean,1.0529691,1.052968,0.033395424,9
+main_lr_rfe20_2184,Web Attack,Bwd Packets/s,0.47748375,-0.37003314,0.015143628,16
+main_lr_rfe20_2184,Web Attack,Active Mean,0.41813248,0.41813228,0.013261274,17
+main_lr_rfe20_2184,Web Attack,Packet Length Variance,0.7484319,0.7484317,0.023736881,12
+main_lr_rfe20_2184,Web Attack,URG Flag Count,0.6935381,0.3010868,0.021995898,13
+main_lr_rfe20_2184,Web Attack,Init_Win_bytes_forward,0.39105555,0.3286329,0.012402516,18
+main_lr_rfe20_2184,Web Attack,Fwd IAT Min,0.3103336,0.3103336,0.009842381,19
+main_lr_rfe20_2184,Web Attack,Fwd IAT Total,1.2519022,1.1677356,0.039704684,7
+main_lr_rfe20_2184,Web Attack,Init_Win_bytes_backward,9.898025,9.796199,0.31392065,1
+main_lr_rfe20_2184,Web Attack,Bwd Packet Length Std,2.0732484,2.0732505,0.06575408,5

@@ -1,0 +1,136 @@
+label,port,percent
+BENIGN,21,0.2349657757675981
+DoS Hulk,21,0.0
+PortScan,21,0.1535267098722708
+DDoS,21,0.0
+DoS GoldenEye,21,0.0
+FTP-Patator,21,99.98740236835475
+SSH-Patator,21,0.0
+DoS slowloris,21,0.0
+DoS Slowhttptest,21,0.0
+Bot,21,0.0
+Web Attack - Brute Force,21,0.0
+Web Attack - XSS,21,0.0
+Infiltration,21,0.0
+Web Attack - Sql Injection,21,0.0
+Heartbleed,21,0.0
+BENIGN,22,0.4751666998812633
+DoS Hulk,22,0.0
+PortScan,22,0.15289750204492544
+DDoS,22,0.0
+DoS GoldenEye,22,0.0
+FTP-Patator,22,0.0
+SSH-Patator,22,100.0
+DoS slowloris,22,0.0
+DoS Slowhttptest,22,0.0
+Bot,22,0.0
+Web Attack - Brute Force,22,0.0
+Web Attack - XSS,22,0.0
+Infiltration,22,0.0
+Web Attack - Sql Injection,22,0.0
+Heartbleed,22,0.0
+BENIGN,53,42.13687317347214
+DoS Hulk,53,0.0
+PortScan,53,0.10004404454791418
+DDoS,53,0.0
+DoS GoldenEye,53,0.0
+FTP-Patator,53,0.0
+SSH-Patator,53,0.0
+DoS slowloris,53,0.0
+DoS Slowhttptest,53,0.0
+Bot,53,0.0
+Web Attack - Brute Force,53,0.0
+Web Attack - XSS,53,0.0
+Infiltration,53,0.0
+Web Attack - Sql Injection,53,0.0
+Heartbleed,53,0.0
+BENIGN,80,10.368893188456102
+DoS Hulk,80,100.0
+PortScan,80,0.2346945195998238
+DDoS,80,99.9976567442805
+DoS GoldenEye,80,100.0
+FTP-Patator,80,0.012597631645250695
+SSH-Patator,80,0.0
+DoS slowloris,80,100.0
+DoS Slowhttptest,80,100.0
+Bot,80,0.0
+Web Attack - Brute Force,80,100.0
+Web Attack - XSS,80,100.0
+Infiltration,80,0.0
+Web Attack - Sql Injection,80,100.0
+Heartbleed,80,0.0
+BENIGN,123,1.0505051038297089
+DoS Hulk,123,0.0
+PortScan,123,0.0006292078273453721
+DDoS,123,0.0
+DoS GoldenEye,123,0.0
+FTP-Patator,123,0.0
+SSH-Patator,123,0.0
+DoS slowloris,123,0.0
+DoS Slowhttptest,123,0.0
+Bot,123,0.0
+Web Attack - Brute Force,123,0.0
+Web Attack - XSS,123,0.0
+Infiltration,123,0.0
+Web Attack - Sql Injection,123,0.0
+Heartbleed,123,0.0
+BENIGN,443,22.23706247467662
+DoS Hulk,443,0.0
+PortScan,443,0.15100987856288933
+DDoS,443,0.0
+DoS GoldenEye,443,0.0
+FTP-Patator,443,0.0
+SSH-Patator,443,0.0
+DoS slowloris,443,0.0
+DoS Slowhttptest,443,0.0
+Bot,443,0.0
+Web Attack - Brute Force,443,0.0
+Web Attack - XSS,443,0.0
+Infiltration,443,0.0
+Web Attack - Sql Injection,443,0.0
+Heartbleed,443,0.0
+BENIGN,444,0.004619248540647407
+DoS Hulk,444,0.0
+PortScan,444,0.1315044359151828
+DDoS,444,0.0
+DoS GoldenEye,444,0.0
+FTP-Patator,444,0.0
+SSH-Patator,444,0.0
+DoS slowloris,444,0.0
+DoS Slowhttptest,444,0.0
+Bot,444,0.0
+Web Attack - Brute Force,444,0.0
+Web Attack - XSS,444,0.0
+Infiltration,444,100.0
+Web Attack - Sql Injection,444,0.0
+Heartbleed,444,100.0
+BENIGN,8080,0.05965429543921795
+DoS Hulk,8080,0.0
+PortScan,8080,0.10067325237525955
+DDoS,8080,0.0
+DoS GoldenEye,8080,0.0
+FTP-Patator,8080,0.0
+SSH-Patator,8080,0.0
+DoS slowloris,8080,0.0
+DoS Slowhttptest,8080,0.0
+Bot,8080,64.14038657171923
+Web Attack - Brute Force,8080,0.0
+Web Attack - XSS,8080,0.0
+Infiltration,8080,0.0
+Web Attack - Sql Injection,8080,0.0
+Heartbleed,8080,0.0
+BENIGN,other,23.432260039936704
+DoS Hulk,other,0.0
+PortScan,other,98.97502044925439
+DDoS,other,0.0023432557194966687
+DoS GoldenEye,other,0.0
+FTP-Patator,other,0.0
+SSH-Patator,other,0.0
+DoS slowloris,other,0.0
+DoS Slowhttptest,other,0.0
+Bot,other,35.859613428280774
+Web Attack - Brute Force,other,0.0
+Web Attack - XSS,other,0.0
+Infiltration,other,0.0
+Web Attack - Sql Injection,other,0.0
+Heartbleed,other,0.0

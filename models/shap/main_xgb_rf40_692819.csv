@@ -1,0 +1,441 @@
+run_id,class,feature,mean_abs_shap,signed_mean_shap,share,rank
+main_xgb_rf40_692819,Benign,Destination Port,1.6586903,0.8836286,0.18882386,1
+main_xgb_rf40_692819,Benign,min_seg_size_forward,0.25605327,0.12600315,0.029148882,7
+main_xgb_rf40_692819,Benign,Flow IAT Max,0.17710727,0.076456636,0.020161739,13
+main_xgb_rf40_692819,Benign,Init_Win_bytes_forward,0.6526103,0.6230986,0.07429259,5
+main_xgb_rf40_692819,Benign,Bwd Packets/s,0.20560366,0.17520235,0.023405742,11
+main_xgb_rf40_692819,Benign,Subflow Fwd Bytes,0.04954379,-0.009372535,0.005640022,26
+main_xgb_rf40_692819,Benign,Fwd Packet Length Max,0.2509104,0.20196493,0.028563423,8
+main_xgb_rf40_692819,Benign,Fwd IAT Max,0.025719702,0.018544625,0.0029279087,32
+main_xgb_rf40_692819,Benign,Fwd Packets/s,0.04882237,0.002601288,0.005557896,27
+main_xgb_rf40_692819,Benign,Total Length of Fwd Packets,0.0,0.0,0.0,38
+main_xgb_rf40_692819,Benign,Fwd Packet Length Mean,0.10924435,0.08804073,0.012436282,16
+main_xgb_rf40_692819,Benign,Flow Duration,0.14513804,0.095093444,0.016522389,15
+main_xgb_rf40_692819,Benign,Packet Length Mean,0.22269884,0.19733268,0.025351843,9
+main_xgb_rf40_692819,Benign,Fwd Header Length,0.21302702,0.18822913,0.024250811,10
+main_xgb_rf40_692819,Benign,Subflow Bwd Bytes,0.04841897,0.027450465,0.0055119735,28
+main_xgb_rf40_692819,Benign,Bwd Packet Length Std,0.33119893,0.33119893,0.0377034,6
+main_xgb_rf40_692819,Benign,Packet Length Std,0.1869512,-0.117277905,0.021282364,12
+main_xgb_rf40_692819,Benign,Bwd Packet Length Mean,0.89126146,0.8371986,0.10146043,3
+main_xgb_rf40_692819,Benign,Fwd IAT Std,0.018976428,0.015248086,0.00216026,35
+main_xgb_rf40_692819,Benign,Flow Packets/s,0.014722008,-0.001195544,0.0016759406,36
+main_xgb_rf40_692819,Benign,Total Fwd Packets,0.03937132,0.035920814,0.004481997,30
+main_xgb_rf40_692819,Benign,Average Packet Size,0.04739962,0.043016538,0.0053959317,29
+main_xgb_rf40_692819,Benign,Fwd IAT Mean,0.09412989,0.06856856,0.010715665,19
+main_xgb_rf40_692819,Benign,Max Packet Length,0.005505579,-0.0022265168,0.00062675035,37
+main_xgb_rf40_692819,Benign,Bwd Packet Length Max,0.053287726,0.04226088,0.0060662283,25
+main_xgb_rf40_692819,Benign,Fwd IAT Total,0.0996006,0.016088832,0.011338445,17
+main_xgb_rf40_692819,Benign,Total Length of Bwd Packets,0.0,0.0,0.0,39
+main_xgb_rf40_692819,Benign,Bwd Header Length,0.033157166,0.029123586,0.003774583,31
+main_xgb_rf40_692819,Benign,Flow IAT Mean,0.08172478,-0.017730618,0.009303478,20
+main_xgb_rf40_692819,Benign,Flow IAT Std,0.05829316,0.049946763,0.0066360426,21
+main_xgb_rf40_692819,Benign,act_data_pkt_fwd,0.022998305,0.01978381,0.002618107,34
+main_xgb_rf40_692819,Benign,Fwd Packet Length Std,0.05572387,0.015975073,0.0063435566,22
+main_xgb_rf40_692819,Benign,Packet Length Variance,0.0,0.0,0.0,40
+main_xgb_rf40_692819,Benign,Fwd IAT Min,0.147244,0.0789139,0.01676213,14
+main_xgb_rf40_692819,Benign,Init_Win_bytes_backward,0.67992955,0.6362787,0.07740259,4
+main_xgb_rf40_692819,Benign,Total Backward Packets,0.02515012,0.00083418854,0.002863068,33
+main_xgb_rf40_692819,Benign,Bwd Packet Length Min,1.6285826,1.4054482,0.18539643,2
+main_xgb_rf40_692819,Benign,Bwd IAT Std,0.053606674,0.009238541,0.0061025373,24
+main_xgb_rf40_692819,Benign,Flow Bytes/s,0.055303052,0.012234218,0.0062956517,23
+main_xgb_rf40_692819,Benign,Idle Mean,0.096619174,-0.011076628,0.010999043,18
+main_xgb_rf40_692819,Bot,Destination Port,5.112546,5.112546,0.5379215,1
+main_xgb_rf40_692819,Bot,min_seg_size_forward,0.13052551,0.1305255,0.013733368,10
+main_xgb_rf40_692819,Bot,Flow IAT Max,0.015581685,0.006287377,0.001639442,19
+main_xgb_rf40_692819,Bot,Init_Win_bytes_forward,0.4632425,0.4488378,0.048740506,5
+main_xgb_rf40_692819,Bot,Bwd Packets/s,0.10893679,-0.08690755,0.011461889,12
+main_xgb_rf40_692819,Bot,Subflow Fwd Bytes,0.0025433358,0.0023403335,0.00026759953,26
+main_xgb_rf40_692819,Bot,Fwd Packet Length Max,0.0,0.0,0.0,28
+main_xgb_rf40_692819,Bot,Fwd IAT Max,0.5094434,0.44410253,0.053601578,4
+main_xgb_rf40_692819,Bot,Fwd Packets/s,0.09094387,0.032603245,0.009568747,13
+main_xgb_rf40_692819,Bot,Total Length of Fwd Packets,0.0,0.0,0.0,29
+main_xgb_rf40_692819,Bot,Fwd Packet Length Mean,0.0,0.0,0.0,30
+main_xgb_rf40_692819,Bot,Flow Duration,0.30807936,-0.005321255,0.03241487,8
+main_xgb_rf40_692819,Bot,Packet Length Mean,0.072785035,0.07278502,0.0076581477,16
+main_xgb_rf40_692819,Bot,Fwd Header Length,0.760962,0.58244956,0.080065355,2
+main_xgb_rf40_692819,Bot,Subflow Bwd Bytes,0.0024182028,0.001402526,0.00025443354,27
+main_xgb_rf40_692819,Bot,Bwd Packet Length Std,0.0,0.0,0.0,31
+main_xgb_rf40_692819,Bot,Packet Length Std,0.0037251362,-0.0025953362,0.0003919438,23
+main_xgb_rf40_692819,Bot,Bwd Packet Length Mean,0.0031839355,0.0031839374,0.00033500086,25
+main_xgb_rf40_692819,Bot,Fwd IAT Std,0.2011703,0.08814288,0.021166326,9
+main_xgb_rf40_692819,Bot,Flow Packets/s,0.058458094,0.032694157,0.006150725,17
+main_xgb_rf40_692819,Bot,Total Fwd Packets,0.0,0.0,0.0,32
+main_xgb_rf40_692819,Bot,Average Packet Size,0.078649856,-0.053984042,0.00827522,14
+main_xgb_rf40_692819,Bot,Fwd IAT Mean,0.014289951,0.010762731,0.001503531,20
+main_xgb_rf40_692819,Bot,Max Packet Length,0.0,0.0,0.0,33
+main_xgb_rf40_692819,Bot,Bwd Packet Length Max,0.0,0.0,0.0,34
+main_xgb_rf40_692819,Bot,Fwd IAT Total,0.0046433317,-0.0043479414,0.0004885526,21
+main_xgb_rf40_692819,Bot,Total Length of Bwd Packets,0.0,0.0,0.0,35
+main_xgb_rf40_692819,Bot,Bwd Header Length,0.0034916964,-0.0027712686,0.00036738222,24
+main_xgb_rf40_692819,Bot,Flow IAT Mean,0.336104,0.16932692,0.035363507,7
+main_xgb_rf40_692819,Bot,Flow IAT Std,0.0037622312,-0.0033949637,0.0003958468,22
+main_xgb_rf40_692819,Bot,act_data_pkt_fwd,0.043073103,0.0196887,0.004531978,18
+main_xgb_rf40_692819,Bot,Fwd Packet Length Std,0.0,0.0,0.0,36
+main_xgb_rf40_692819,Bot,Packet Length Variance,0.0,0.0,0.0,37
+main_xgb_rf40_692819,Bot,Fwd IAT Min,0.07542749,-0.011502442,0.007936176,15
+main_xgb_rf40_692819,Bot,Init_Win_bytes_backward,0.38741493,0.38741508,0.040762234,6
+main_xgb_rf40_692819,Bot,Total Backward Packets,0.0,0.0,0.0,38
+main_xgb_rf40_692819,Bot,Bwd Packet Length Min,0.0,0.0,0.0,39
+main_xgb_rf40_692819,Bot,Bwd IAT Std,0.59484214,0.57208884,0.06258689,3
+main_xgb_rf40_692819,Bot,Flow Bytes/s,0.11801665,-0.013527695,0.012417236,11
+main_xgb_rf40_692819,Bot,Idle Mean,0.0,0.0,0.0,40
+main_xgb_rf40_692819,DDoS,Destination Port,0.026185723,0.026185717,0.0031777874,22
+main_xgb_rf40_692819,DDoS,min_seg_size_forward,4.093186,4.0931864,0.49673155,1
+main_xgb_rf40_692819,DDoS,Flow IAT Max,0.04906415,-0.04828935,0.0059542153,17
+main_xgb_rf40_692819,DDoS,Init_Win_bytes_forward,0.3720311,0.36943132,0.045148104,6
+main_xgb_rf40_692819,DDoS,Bwd Packets/s,0.04756921,-0.02025163,0.0057727965,18
+main_xgb_rf40_692819,DDoS,Subflow Fwd Bytes,0.46241093,0.46241102,0.056116216,5
+main_xgb_rf40_692819,DDoS,Fwd Packet Length Max,0.88567114,0.8856714,0.10748126,2
+main_xgb_rf40_692819,DDoS,Fwd IAT Max,0.08741611,0.020722942,0.010608446,11
+main_xgb_rf40_692819,DDoS,Fwd Packets/s,0.052949805,-0.0529498,0.006425762,16
+main_xgb_rf40_692819,DDoS,Total Length of Fwd Packets,0.0,0.0,0.0,31
+main_xgb_rf40_692819,DDoS,Fwd Packet Length Mean,0.06829086,0.06504787,0.008287487,13
+main_xgb_rf40_692819,DDoS,Flow Duration,0.041119136,0.04040238,0.0049900427,21
+main_xgb_rf40_692819,DDoS,Packet Length Mean,0.021137722,0.021137724,0.0025651837,24
+main_xgb_rf40_692819,DDoS,Fwd Header Length,0.08264863,0.08073029,0.010029884,12
+main_xgb_rf40_692819,DDoS,Subflow Bwd Bytes,0.5113598,0.44799057,0.062056445,3
+main_xgb_rf40_692819,DDoS,Bwd Packet Length Std,0.0,0.0,0.0,32
+main_xgb_rf40_692819,DDoS,Packet Length Std,0.0428843,-0.027717238,0.0052042557,20
+main_xgb_rf40_692819,DDoS,Bwd Packet Length Mean,0.17894937,0.16428488,0.021716531,8
+main_xgb_rf40_692819,DDoS,Fwd IAT Std,0.0056999964,0.0049085007,0.0006917272,27
+main_xgb_rf40_692819,DDoS,Flow Packets/s,0.024878666,0.01352054,0.0030191687,23
+main_xgb_rf40_692819,DDoS,Total Fwd Packets,0.0,0.0,0.0,33
+main_xgb_rf40_692819,DDoS,Average Packet Size,0.0027924078,0.000893487,0.00033887467,28
+main_xgb_rf40_692819,DDoS,Fwd IAT Mean,0.017692285,-0.00049626373,0.0021470601,26
+main_xgb_rf40_692819,DDoS,Max Packet Length,0.0,0.0,0.0,34
+main_xgb_rf40_692819,DDoS,Bwd Packet Length Max,0.0,0.0,0.0,35
+main_xgb_rf40_692819,DDoS,Fwd IAT Total,0.047052927,0.044054285,0.005710142,19
+main_xgb_rf40_692819,DDoS,Total Length of Bwd Packets,0.0,0.0,0.0,36
+main_xgb_rf40_692819,DDoS,Bwd Header Length,0.11701791,-0.027612302,0.014200794,9
+main_xgb_rf40_692819,DDoS,Flow IAT Mean,0.066907965,0.054060057,0.008119665,14
+main_xgb_rf40_692819,DDoS,Flow IAT Std,0.020124206,0.020124199,0.0024421876,25
+main_xgb_rf40_692819,DDoS,act_data_pkt_fwd,0.48004708,0.47543293,0.058256462,4
+main_xgb_rf40_692819,DDoS,Fwd Packet Length Std,0.0,0.0,0.0,37
+main_xgb_rf40_692819,DDoS,Packet Length Variance,0.0,0.0,0.0,38
+main_xgb_rf40_692819,DDoS,Fwd IAT Min,0.0998851,0.078051865,0.012121629,10
+main_xgb_rf40_692819,DDoS,Init_Win_bytes_backward,0.2722793,0.27227932,0.03304265,7
+main_xgb_rf40_692819,DDoS,Total Backward Packets,0.0,0.0,0.0,39
+main_xgb_rf40_692819,DDoS,Bwd Packet Length Min,0.00028069122,-0.00028069114,3.4063487e-05,30
+main_xgb_rf40_692819,DDoS,Bwd IAT Std,0.0,0.0,0.0,40
+main_xgb_rf40_692819,DDoS,Flow Bytes/s,0.061604775,-0.05323424,0.0074760923,15
+main_xgb_rf40_692819,DDoS,Idle Mean,0.0010999239,0.0007730883,0.00013348206,29
+main_xgb_rf40_692819,DoS GoldenEye,Destination Port,0.020276956,0.020276954,0.002332974,28
+main_xgb_rf40_692819,DoS GoldenEye,min_seg_size_forward,0.1817135,0.18171357,0.020907126,12
+main_xgb_rf40_692819,DoS GoldenEye,Flow IAT Max,0.52251136,0.52251136,0.060117774,8
+main_xgb_rf40_692819,DoS GoldenEye,Init_Win_bytes_forward,0.73062426,0.7306244,0.08406229,5
+main_xgb_rf40_692819,DoS GoldenEye,Bwd Packets/s,0.3795389,0.37922695,0.043668013,10
+main_xgb_rf40_692819,DoS GoldenEye,Subflow Fwd Bytes,0.014134228,-0.0028349569,0.0016262198,31
+main_xgb_rf40_692819,DoS GoldenEye,Fwd Packet Length Max,0.004604608,0.0030070615,0.0005297852,34
+main_xgb_rf40_692819,DoS GoldenEye,Fwd IAT Max,0.015496221,-0.0076811956,0.0017829245,30
+main_xgb_rf40_692819,DoS GoldenEye,Fwd Packets/s,0.0478074,0.0090477085,0.005500501,25
+main_xgb_rf40_692819,DoS GoldenEye,Total Length of Fwd Packets,0.0,0.0,0.0,38
+main_xgb_rf40_692819,DoS GoldenEye,Fwd Packet Length Mean,0.050379243,-0.0075447964,0.0057964055,24
+main_xgb_rf40_692819,DoS GoldenEye,Flow Duration,0.09249852,-0.088271886,0.010642457,17
+main_xgb_rf40_692819,DoS GoldenEye,Packet Length Mean,0.066495955,0.04498657,0.007650721,22
+main_xgb_rf40_692819,DoS GoldenEye,Fwd Header Length,0.080043554,-0.014513977,0.009209446,20
+main_xgb_rf40_692819,DoS GoldenEye,Subflow Bwd Bytes,0.77404517,0.6680348,0.0890581,4
+main_xgb_rf40_692819,DoS GoldenEye,Bwd Packet Length Std,0.573525,0.48053795,0.06598717,7
+main_xgb_rf40_692819,DoS GoldenEye,Packet Length Std,0.075559475,0.060946293,0.008693528,21
+main_xgb_rf40_692819,DoS GoldenEye,Bwd Packet Length Mean,0.040451393,0.03462882,0.004654153,26
+main_xgb_rf40_692819,DoS GoldenEye,Fwd IAT Std,0.19789599,0.12927166,0.02276901,11
+main_xgb_rf40_692819,DoS GoldenEye,Flow Packets/s,0.1625916,0.069577985,0.018707048,13
+main_xgb_rf40_692819,DoS GoldenEye,Total Fwd Packets,0.001903114,0.0015165103,0.00021896361,36
+main_xgb_rf40_692819,DoS GoldenEye,Average Packet Size,0.055209327,0.027649928,0.006352133,23
+main_xgb_rf40_692819,DoS GoldenEye,Fwd IAT Mean,0.08839445,-0.066472314,0.010170261,18
+main_xgb_rf40_692819,DoS GoldenEye,Max Packet Length,0.11347764,0.099473305,0.01305622,15
+main_xgb_rf40_692819,DoS GoldenEye,Bwd Packet Length Max,0.094590895,0.046273332,0.010883196,16
+main_xgb_rf40_692819,DoS GoldenEye,Fwd IAT Total,0.08562139,0.025935039,0.009851206,19
+main_xgb_rf40_692819,DoS GoldenEye,Total Length of Bwd Packets,0.0,0.0,0.0,39
+main_xgb_rf40_692819,DoS GoldenEye,Bwd Header Length,0.0008608636,0.0005593314,9.9047036e-05,37
+main_xgb_rf40_692819,DoS GoldenEye,Flow IAT Mean,0.0056644143,-0.0042372104,0.00065172167,33
+main_xgb_rf40_692819,DoS GoldenEye,Flow IAT Std,0.6096337,0.46311206,0.070141666,6
+main_xgb_rf40_692819,DoS GoldenEye,act_data_pkt_fwd,0.022128826,0.01561781,0.0025460417,27
+main_xgb_rf40_692819,DoS GoldenEye,Fwd Packet Length Std,0.1469928,0.0726327,0.01691232,14
+main_xgb_rf40_692819,DoS GoldenEye,Packet Length Variance,0.0024422696,-0.00031599274,0.00028099638,35
+main_xgb_rf40_692819,DoS GoldenEye,Fwd IAT Min,0.98064387,0.9507043,0.1128284,2
+main_xgb_rf40_692819,DoS GoldenEye,Init_Win_bytes_backward,0.011120867,0.0013005248,0.0012795161,32
+main_xgb_rf40_692819,DoS GoldenEye,Total Backward Packets,0.015846828,0.011738155,0.0018232637,29
+main_xgb_rf40_692819,DoS GoldenEye,Bwd Packet Length Min,0.0,0.0,0.0,40
+main_xgb_rf40_692819,DoS GoldenEye,Bwd IAT Std,1.0368923,1.0327771,0.1193001,1
+main_xgb_rf40_692819,DoS GoldenEye,Flow Bytes/s,0.5101413,0.42979702,0.05869453,9
+main_xgb_rf40_692819,DoS GoldenEye,Idle Mean,0.87970465,0.7080768,0.101214804,3
+main_xgb_rf40_692819,DoS Hulk,Destination Port,0.1635741,0.16357408,0.017119713,16
+main_xgb_rf40_692819,DoS Hulk,min_seg_size_forward,0.0018070926,-0.0007637279,0.00018913083,34
+main_xgb_rf40_692819,DoS Hulk,Flow IAT Max,0.013584608,0.0093067875,0.0014217691,30
+main_xgb_rf40_692819,DoS Hulk,Init_Win_bytes_forward,1.1431286,1.0017462,0.11964018,2
+main_xgb_rf40_692819,DoS Hulk,Bwd Packets/s,0.054328453,-0.04622001,0.0056860317,24
+main_xgb_rf40_692819,DoS Hulk,Subflow Fwd Bytes,0.059363022,-0.059363037,0.0062129516,20
+main_xgb_rf40_692819,DoS Hulk,Fwd Packet Length Max,0.05767432,-0.026381925,0.0060362113,22
+main_xgb_rf40_692819,DoS Hulk,Fwd IAT Max,0.12925565,0.11804386,0.013527934,18
+main_xgb_rf40_692819,DoS Hulk,Fwd Packets/s,0.15935738,0.15631674,0.016678391,17
+main_xgb_rf40_692819,DoS Hulk,Total Length of Fwd Packets,0.0,0.0,0.0,38
+main_xgb_rf40_692819,DoS Hulk,Fwd Packet Length Mean,0.05757439,-0.0040177503,0.0060257525,23
+main_xgb_rf40_692819,DoS Hulk,Flow Duration,0.018508907,-0.0051016575,0.0019371477,28
+main_xgb_rf40_692819,DoS Hulk,Packet Length Mean,0.16593298,0.12248518,0.017366596,15
+main_xgb_rf40_692819,DoS Hulk,Fwd Header Length,0.4223381,0.3990265,0.04420203,6
+main_xgb_rf40_692819,DoS Hulk,Subflow Bwd Bytes,0.41620663,0.41620666,0.043560307,7
+main_xgb_rf40_692819,DoS Hulk,Bwd Packet Length Std,0.17058367,0.02615134,0.017853336,14
+main_xgb_rf40_692819,DoS Hulk,Packet Length Std,0.012228668,0.010298306,0.001279856,31
+main_xgb_rf40_692819,DoS Hulk,Bwd Packet Length Mean,0.201276,0.18196319,0.021065606,12
+main_xgb_rf40_692819,DoS Hulk,Fwd IAT Std,3.1318424,2.7738638,0.32777953,1
+main_xgb_rf40_692819,DoS Hulk,Flow Packets/s,0.012080477,-0.0013852211,0.0012643463,32
+main_xgb_rf40_692819,DoS Hulk,Total Fwd Packets,0.0014478699,0.0014448337,0.00015153449,35
+main_xgb_rf40_692819,DoS Hulk,Average Packet Size,0.26790038,0.17521948,0.028038532,8
+main_xgb_rf40_692819,DoS Hulk,Fwd IAT Mean,0.21936132,0.20245919,0.02295842,10
+main_xgb_rf40_692819,DoS Hulk,Max Packet Length,0.016648792,-0.0130490605,0.0017424674,29
+main_xgb_rf40_692819,DoS Hulk,Bwd Packet Length Max,0.00030323226,0.0001073935,3.1736377e-05,36
+main_xgb_rf40_692819,DoS Hulk,Fwd IAT Total,0.21707153,-0.032613553,0.02271877,11
+main_xgb_rf40_692819,DoS Hulk,Total Length of Bwd Packets,0.0,0.0,0.0,39
+main_xgb_rf40_692819,DoS Hulk,Bwd Header Length,0.6921164,0.57374144,0.07243711,3
+main_xgb_rf40_692819,DoS Hulk,Flow IAT Mean,0.56309307,-0.28494367,0.058933485,4
+main_xgb_rf40_692819,DoS Hulk,Flow IAT Std,0.091326006,0.08696549,0.009558206,19
+main_xgb_rf40_692819,DoS Hulk,act_data_pkt_fwd,0.042988807,0.031194149,0.004499221,27
+main_xgb_rf40_692819,DoS Hulk,Fwd Packet Length Std,0.22881795,0.22636929,0.023948155,9
+main_xgb_rf40_692819,DoS Hulk,Packet Length Variance,0.0,0.0,0.0,40
+main_xgb_rf40_692819,DoS Hulk,Fwd IAT Min,0.17442314,0.15682286,0.018255178,13
+main_xgb_rf40_692819,DoS Hulk,Init_Win_bytes_backward,0.4846976,0.47290775,0.050728593,5
+main_xgb_rf40_692819,DoS Hulk,Total Backward Packets,5.0707386e-05,5.07074e-05,5.30705e-06,37
+main_xgb_rf40_692819,DoS Hulk,Bwd Packet Length Min,0.0046058306,0.004605831,0.0004820476,33
+main_xgb_rf40_692819,DoS Hulk,Bwd IAT Std,0.048809208,0.029694328,0.0051083863,26
+main_xgb_rf40_692819,DoS Hulk,Flow Bytes/s,0.05935713,0.05903965,0.0062123346,21
+main_xgb_rf40_692819,DoS Hulk,Idle Mean,0.05105721,0.04987527,0.0053436626,25
+main_xgb_rf40_692819,DoS Slowhttptest,Destination Port,0.06069181,0.06069181,0.006833778,28
+main_xgb_rf40_692819,DoS Slowhttptest,min_seg_size_forward,0.17505716,0.14241908,0.01971109,14
+main_xgb_rf40_692819,DoS Slowhttptest,Flow IAT Max,0.20160498,0.049208023,0.022700323,13
+main_xgb_rf40_692819,DoS Slowhttptest,Init_Win_bytes_forward,0.25236142,0.2321274,0.028415399,8
+main_xgb_rf40_692819,DoS Slowhttptest,Bwd Packets/s,0.06207118,0.011527956,0.0069890926,24
+main_xgb_rf40_692819,DoS Slowhttptest,Subflow Fwd Bytes,0.30480483,0.17889696,0.03432042,6
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd Packet Length Max,0.2883604,0.1758696,0.03246881,7
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd IAT Max,0.12160339,-0.11483396,0.013692302,17
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd Packets/s,0.13093373,-0.10184999,0.01474288,16
+main_xgb_rf40_692819,DoS Slowhttptest,Total Length of Fwd Packets,0.0,0.0,0.0,36
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd Packet Length Mean,0.73602647,0.532382,0.082875125,3
+main_xgb_rf40_692819,DoS Slowhttptest,Flow Duration,0.0946827,0.08256872,0.010661085,21
+main_xgb_rf40_692819,DoS Slowhttptest,Packet Length Mean,0.01981512,0.01979701,0.0022311434,31
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd Header Length,0.22221722,0.19966972,0.02502122,12
+main_xgb_rf40_692819,DoS Slowhttptest,Subflow Bwd Bytes,0.11311129,0.087691724,0.012736108,19
+main_xgb_rf40_692819,DoS Slowhttptest,Bwd Packet Length Std,0.012105747,0.0057786577,0.0013630833,33
+main_xgb_rf40_692819,DoS Slowhttptest,Packet Length Std,0.034315698,-0.014591,0.00386388,30
+main_xgb_rf40_692819,DoS Slowhttptest,Bwd Packet Length Mean,0.24370593,0.2386941,0.027440807,10
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd IAT Std,0.13735034,0.11782455,0.015465377,15
+main_xgb_rf40_692819,DoS Slowhttptest,Flow Packets/s,0.47251174,0.3931633,0.05320389,5
+main_xgb_rf40_692819,DoS Slowhttptest,Total Fwd Packets,0.01188211,0.0071664876,0.0013379022,34
+main_xgb_rf40_692819,DoS Slowhttptest,Average Packet Size,0.06570993,0.038139723,0.007398809,23
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd IAT Mean,0.09868626,0.067024805,0.011111879,20
+main_xgb_rf40_692819,DoS Slowhttptest,Max Packet Length,0.50228167,0.33772445,0.056555923,4
+main_xgb_rf40_692819,DoS Slowhttptest,Bwd Packet Length Max,0.0,0.0,0.0,37
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd IAT Total,0.2439013,0.23514107,0.027462805,9
+main_xgb_rf40_692819,DoS Slowhttptest,Total Length of Bwd Packets,0.0,0.0,0.0,38
+main_xgb_rf40_692819,DoS Slowhttptest,Bwd Header Length,0.040848743,0.040848743,0.004599488,29
+main_xgb_rf40_692819,DoS Slowhttptest,Flow IAT Mean,2.7575076,2.6274133,0.31048992,1
+main_xgb_rf40_692819,DoS Slowhttptest,Flow IAT Std,0.07583929,0.073023215,0.008539354,22
+main_xgb_rf40_692819,DoS Slowhttptest,act_data_pkt_fwd,0.008532378,-0.0014618278,0.0009607289,35
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd Packet Length Std,0.061645046,0.046995174,0.0069411104,25
+main_xgb_rf40_692819,DoS Slowhttptest,Packet Length Variance,0.0,0.0,0.0,39
+main_xgb_rf40_692819,DoS Slowhttptest,Fwd IAT Min,0.8497724,0.6478991,0.095682696,2
+main_xgb_rf40_692819,DoS Slowhttptest,Init_Win_bytes_backward,0.22877838,0.109194666,0.025759993,11
+main_xgb_rf40_692819,DoS Slowhttptest,Total Backward Packets,0.114277184,0.06024657,0.0128673855,18
+main_xgb_rf40_692819,DoS Slowhttptest,Bwd Packet Length Min,0.0,0.0,0.0,40
+main_xgb_rf40_692819,DoS Slowhttptest,Bwd IAT Std,0.015677838,0.012106809,0.0017652937,32
+main_xgb_rf40_692819,DoS Slowhttptest,Flow Bytes/s,0.06098733,0.0094172275,0.006867053,27
+main_xgb_rf40_692819,DoS Slowhttptest,Idle Mean,0.061491765,-0.04730878,0.0069238516,26
+main_xgb_rf40_692819,DoS slowloris,Destination Port,0.040027197,0.040027212,0.0045251446,28
+main_xgb_rf40_692819,DoS slowloris,min_seg_size_forward,0.3459441,0.34551322,0.039109588,9
+main_xgb_rf40_692819,DoS slowloris,Flow IAT Max,0.11140558,-0.08535361,0.012594596,23
+main_xgb_rf40_692819,DoS slowloris,Init_Win_bytes_forward,0.043558035,0.017896604,0.0049243122,27
+main_xgb_rf40_692819,DoS slowloris,Bwd Packets/s,0.6785347,0.6484459,0.07670953,2
+main_xgb_rf40_692819,DoS slowloris,Subflow Fwd Bytes,0.21634468,-0.060165096,0.024458146,17
+main_xgb_rf40_692819,DoS slowloris,Fwd Packet Length Max,0.301787,0.26324517,0.034117546,12
+main_xgb_rf40_692819,DoS slowloris,Fwd IAT Max,0.2490073,0.19531378,0.028150711,16
+main_xgb_rf40_692819,DoS slowloris,Fwd Packets/s,0.12394821,0.05474613,0.014012562,22
+main_xgb_rf40_692819,DoS slowloris,Total Length of Fwd Packets,0.0,0.0,0.0,36
+main_xgb_rf40_692819,DoS slowloris,Fwd Packet Length Mean,0.42769012,0.379515,0.048351116,5
+main_xgb_rf40_692819,DoS slowloris,Flow Duration,0.38357362,0.3211015,0.043363668,7
+main_xgb_rf40_692819,DoS slowloris,Packet Length Mean,0.046304382,-0.02699589,0.0052347914,26
+main_xgb_rf40_692819,DoS slowloris,Fwd Header Length,0.10238582,0.10190973,0.011574896,24
+main_xgb_rf40_692819,DoS slowloris,Subflow Bwd Bytes,0.14703676,0.121391594,0.016622763,20
+main_xgb_rf40_692819,DoS slowloris,Bwd Packet Length Std,0.0010090739,0.0010090743,0.00011407757,35
+main_xgb_rf40_692819,DoS slowloris,Packet Length Std,0.46755698,0.4284838,0.052858137,3
+main_xgb_rf40_692819,DoS slowloris,Bwd Packet Length Mean,1.8117111,1.7755643,0.2048171,1
+main_xgb_rf40_692819,DoS slowloris,Fwd IAT Std,0.1548887,0.042035185,0.017510438,19
+main_xgb_rf40_692819,DoS slowloris,Flow Packets/s,0.32103038,0.2625097,0.036293045,10
+main_xgb_rf40_692819,DoS slowloris,Total Fwd Packets,0.001902419,-0.0016120806,0.00021507179,34
+main_xgb_rf40_692819,DoS slowloris,Average Packet Size,0.28974,0.27789393,0.032755613,14
+main_xgb_rf40_692819,DoS slowloris,Fwd IAT Mean,0.44675842,-0.069444485,0.05050682,4
+main_xgb_rf40_692819,DoS slowloris,Max Packet Length,0.3582102,0.3582102,0.04049629,8
+main_xgb_rf40_692819,DoS slowloris,Bwd Packet Length Max,0.0,0.0,0.0,37
+main_xgb_rf40_692819,DoS slowloris,Fwd IAT Total,0.25373912,0.16920212,0.028685652,15
+main_xgb_rf40_692819,DoS slowloris,Total Length of Bwd Packets,0.0,0.0,0.0,38
+main_xgb_rf40_692819,DoS slowloris,Bwd Header Length,0.30389774,0.25713852,0.03435617,11
+main_xgb_rf40_692819,DoS slowloris,Flow IAT Mean,0.18430567,0.14473353,0.020836078,18
+main_xgb_rf40_692819,DoS slowloris,Flow IAT Std,0.4033578,0.33769363,0.045600306,6
+main_xgb_rf40_692819,DoS slowloris,act_data_pkt_fwd,0.021391824,0.020460838,0.002418383,30
+main_xgb_rf40_692819,DoS slowloris,Fwd Packet Length Std,0.09167901,0.09156286,0.010364472,25
+main_xgb_rf40_692819,DoS slowloris,Packet Length Variance,0.015321135,0.012845253,0.0017320811,31
+main_xgb_rf40_692819,DoS slowloris,Fwd IAT Min,0.30166847,0.2637183,0.034104146,13
+main_xgb_rf40_692819,DoS slowloris,Init_Win_bytes_backward,0.13155356,0.03596313,0.01487236,21
+main_xgb_rf40_692819,DoS slowloris,Total Backward Packets,0.0,0.0,0.0,39
+main_xgb_rf40_692819,DoS slowloris,Bwd Packet Length Min,0.0,0.0,0.0,40
+main_xgb_rf40_692819,DoS slowloris,Bwd IAT Std,0.015249472,0.011756825,0.0017239795,32
+main_xgb_rf40_692819,DoS slowloris,Flow Bytes/s,0.014739768,0.0011256009,0.0016663565,33
+main_xgb_rf40_692819,DoS slowloris,Idle Mean,0.038247958,-0.018729398,0.0043239985,29
+main_xgb_rf40_692819,FTP-Patator,Destination Port,7.091975,7.0919785,0.90440893,1
+main_xgb_rf40_692819,FTP-Patator,min_seg_size_forward,0.0061922623,0.00619226,0.0007896724,13
+main_xgb_rf40_692819,FTP-Patator,Flow IAT Max,0.0001228482,7.739928e-05,1.56663e-05,22
+main_xgb_rf40_692819,FTP-Patator,Init_Win_bytes_forward,0.0035129117,-0.0018183199,0.00044798644,16
+main_xgb_rf40_692819,FTP-Patator,Bwd Packets/s,0.023900494,0.011638317,0.0030479268,9
+main_xgb_rf40_692819,FTP-Patator,Subflow Fwd Bytes,0.18850547,0.15581891,0.024039287,3
+main_xgb_rf40_692819,FTP-Patator,Fwd Packet Length Max,0.04050742,0.013844264,0.005165736,7
+main_xgb_rf40_692819,FTP-Patator,Fwd IAT Max,0.0,0.0,0.0,23
+main_xgb_rf40_692819,FTP-Patator,Fwd Packets/s,0.0,0.0,0.0,24
+main_xgb_rf40_692819,FTP-Patator,Total Length of Fwd Packets,0.0,0.0,0.0,25
+main_xgb_rf40_692819,FTP-Patator,Fwd Packet Length Mean,0.0,0.0,0.0,26
+main_xgb_rf40_692819,FTP-Patator,Flow Duration,0.0,0.0,0.0,27
+main_xgb_rf40_692819,FTP-Patator,Packet Length Mean,0.0051648784,0.004779565,0.0006586546,14
+main_xgb_rf40_692819,FTP-Patator,Fwd Header Length,0.0003247285,0.00032472887,4.1411222e-05,19
+main_xgb_rf40_692819,FTP-Patator,Subflow Bwd Bytes,0.0,0.0,0.0,28
+main_xgb_rf40_692819,FTP-Patator,Bwd Packet Length Std,0.00019002138,0.00019002127,2.4232606e-05,21
+main_xgb_rf40_692819,FTP-Patator,Packet Length Std,0.012369064,0.0050924458,0.0015773732,11
+main_xgb_rf40_692819,FTP-Patator,Bwd Packet Length Mean,0.0002328373,0.00023283728,2.9692734e-05,20
+main_xgb_rf40_692819,FTP-Patator,Fwd IAT Std,0.0466811,-0.020139629,0.0059530386,5
+main_xgb_rf40_692819,FTP-Patator,Flow Packets/s,0.0,0.0,0.0,29
+main_xgb_rf40_692819,FTP-Patator,Total Fwd Packets,0.004156069,-0.00043771058,0.0005300055,15
+main_xgb_rf40_692819,FTP-Patator,Average Packet Size,0.012854414,0.0052142586,0.0016392679,10
+main_xgb_rf40_692819,FTP-Patator,Fwd IAT Mean,0.0,0.0,0.0,30
+main_xgb_rf40_692819,FTP-Patator,Max Packet Length,0.0,0.0,0.0,31
+main_xgb_rf40_692819,FTP-Patator,Bwd Packet Length Max,0.0,0.0,0.0,32
+main_xgb_rf40_692819,FTP-Patator,Fwd IAT Total,0.0,0.0,0.0,33
+main_xgb_rf40_692819,FTP-Patator,Total Length of Bwd Packets,0.0,0.0,0.0,34
+main_xgb_rf40_692819,FTP-Patator,Bwd Header Length,0.0,0.0,0.0,35
+main_xgb_rf40_692819,FTP-Patator,Flow IAT Mean,0.0,0.0,0.0,36
+main_xgb_rf40_692819,FTP-Patator,Flow IAT Std,0.031023137,-0.0111727845,0.0039562467,8
+main_xgb_rf40_692819,FTP-Patator,act_data_pkt_fwd,0.0,0.0,0.0,37
+main_xgb_rf40_692819,FTP-Patator,Fwd Packet Length Std,0.2221883,0.2221883,0.028334713,2
+main_xgb_rf40_692819,FTP-Patator,Packet Length Variance,0.0,0.0,0.0,38
+main_xgb_rf40_692819,FTP-Patator,Fwd IAT Min,0.0005961789,-0.00059617846,7.6028125e-05,18
+main_xgb_rf40_692819,FTP-Patator,Init_Win_bytes_backward,0.0015640662,0.0015640653,0.00019945859,17
+main_xgb_rf40_692819,FTP-Patator,Total Backward Packets,0.0,0.0,0.0,39
+main_xgb_rf40_692819,FTP-Patator,Bwd Packet Length Min,0.0077498592,0.0077498634,0.000988306,12
+main_xgb_rf40_692819,FTP-Patator,Bwd IAT Std,0.09527329,0.059788257,0.012149791,4
+main_xgb_rf40_692819,FTP-Patator,Flow Bytes/s,0.046473447,0.016875573,0.005926558,6
+main_xgb_rf40_692819,FTP-Patator,Idle Mean,0.0,0.0,0.0,40
+main_xgb_rf40_692819,PortScan,Destination Port,0.4971241,0.46160766,0.058801726,6
+main_xgb_rf40_692819,PortScan,min_seg_size_forward,0.05247831,0.026889138,0.0062073334,20
+main_xgb_rf40_692819,PortScan,Flow IAT Max,0.25751883,0.2149732,0.030460304,7
+main_xgb_rf40_692819,PortScan,Init_Win_bytes_forward,0.74010587,0.7401057,0.08754253,3
+main_xgb_rf40_692819,PortScan,Bwd Packets/s,1.3649236,1.3649237,0.16144834,2
+main_xgb_rf40_692819,PortScan,Subflow Fwd Bytes,0.114176676,0.11417666,0.01350525,15
+main_xgb_rf40_692819,PortScan,Fwd Packet Length Max,0.005671126,-0.005671126,0.00067080226,31
+main_xgb_rf40_692819,PortScan,Fwd IAT Max,0.0476173,0.047617316,0.005632355,21
+main_xgb_rf40_692819,PortScan,Fwd Packets/s,0.5302866,0.5302865,0.062724315,4
+main_xgb_rf40_692819,PortScan,Total Length of Fwd Packets,0.0,0.0,0.0,37
+main_xgb_rf40_692819,PortScan,Fwd Packet Length Mean,0.23689228,0.23689236,0.028020518,8
+main_xgb_rf40_692819,PortScan,Flow Duration,2.5238142,2.5234785,0.29852632,1
+main_xgb_rf40_692819,PortScan,Packet Length Mean,0.5173856,0.51738566,0.06119833,5
+main_xgb_rf40_692819,PortScan,Fwd Header Length,0.030989816,0.029464131,0.003665593,25
+main_xgb_rf40_692819,PortScan,Subflow Bwd Bytes,0.06273797,0.053115107,0.0074208854,18
+main_xgb_rf40_692819,PortScan,Bwd Packet Length Std,0.022757249,-0.022757256,0.0026918137,28
+main_xgb_rf40_692819,PortScan,Packet Length Std,0.17567077,0.124353215,0.020779004,11
+main_xgb_rf40_692819,PortScan,Bwd Packet Length Mean,0.15094776,0.141907,0.017854674,13
+main_xgb_rf40_692819,PortScan,Fwd IAT Std,0.15808272,-0.15408422,0.018698623,12
+main_xgb_rf40_692819,PortScan,Flow Packets/s,0.024654066,-0.022229465,0.0029161763,27
+main_xgb_rf40_692819,PortScan,Total Fwd Packets,0.046083473,0.04608347,0.005450928,22
+main_xgb_rf40_692819,PortScan,Average Packet Size,0.11128915,0.10512774,0.013163703,16
+main_xgb_rf40_692819,PortScan,Fwd IAT Mean,0.0033723752,0.0011138513,0.00039889733,33
+main_xgb_rf40_692819,PortScan,Max Packet Length,0.002932917,-0.0029329208,0.00034691655,35
+main_xgb_rf40_692819,PortScan,Bwd Packet Length Max,0.0,0.0,0.0,38
+main_xgb_rf40_692819,PortScan,Fwd IAT Total,0.005598381,-0.0055983835,0.00066219777,32
+main_xgb_rf40_692819,PortScan,Total Length of Bwd Packets,0.0,0.0,0.0,39
+main_xgb_rf40_692819,PortScan,Bwd Header Length,0.002457015,0.0010599098,0.00029062506,36
+main_xgb_rf40_692819,PortScan,Flow IAT Mean,0.177233,-0.1293584,0.02096379,10
+main_xgb_rf40_692819,PortScan,Flow IAT Std,0.12513904,-0.11775166,0.01480192,14
+main_xgb_rf40_692819,PortScan,act_data_pkt_fwd,0.030516064,0.030516073,0.0036095558,26
+main_xgb_rf40_692819,PortScan,Fwd Packet Length Std,0.0031381927,0.003091701,0.00037119733,34
+main_xgb_rf40_692819,PortScan,Packet Length Variance,0.0,0.0,0.0,40
+main_xgb_rf40_692819,PortScan,Fwd IAT Min,0.062227644,-0.062227655,0.0073605217,19
+main_xgb_rf40_692819,PortScan,Init_Win_bytes_backward,0.031187586,0.015105266,0.003688986,24
+main_xgb_rf40_692819,PortScan,Total Backward Packets,0.00868161,0.008681618,0.0010268937,29
+main_xgb_rf40_692819,PortScan,Bwd Packet Length Min,0.10313992,0.10140556,0.012199781,17
+main_xgb_rf40_692819,PortScan,Bwd IAT Std,0.039538477,0.039538473,0.004676761,23
+main_xgb_rf40_692819,PortScan,Flow Bytes/s,0.18047012,0.1521369,0.02134669,9
+main_xgb_rf40_692819,PortScan,Idle Mean,0.0074040466,-0.007404048,0.0008757787,30
+main_xgb_rf40_692819,SSH-Patator,Destination Port,5.2312355,5.231234,0.60367084,1
+main_xgb_rf40_692819,SSH-Patator,min_seg_size_forward,0.04119965,0.04119965,0.0047543314,9
+main_xgb_rf40_692819,SSH-Patator,Flow IAT Max,0.002563362,0.0005015588,0.00029580525,18
+main_xgb_rf40_692819,SSH-Patator,Init_Win_bytes_forward,0.16731663,-0.11795566,0.0193079,4
+main_xgb_rf40_692819,SSH-Patator,Bwd Packets/s,0.07788601,0.06635052,0.00898784,7
+main_xgb_rf40_692819,SSH-Patator,Subflow Fwd Bytes,0.0015859395,0.00015600889,0.00018301325,21
+main_xgb_rf40_692819,SSH-Patator,Fwd Packet Length Max,0.011862073,0.009012794,0.0013688521,13
+main_xgb_rf40_692819,SSH-Patator,Fwd IAT Max,0.0,0.0,0.0,22
+main_xgb_rf40_692819,SSH-Patator,Fwd Packets/s,0.008948306,-0.0036124778,0.001032611,15
+main_xgb_rf40_692819,SSH-Patator,Total Length of Fwd Packets,0.0,0.0,0.0,23
+main_xgb_rf40_692819,SSH-Patator,Fwd Packet Length Mean,0.0016733459,-0.0010087406,0.00019309972,20
+main_xgb_rf40_692819,SSH-Patator,Flow Duration,0.0048101433,-0.0042121746,0.0005550779,16
+main_xgb_rf40_692819,SSH-Patator,Packet Length Mean,0.0,0.0,0.0,24
+main_xgb_rf40_692819,SSH-Patator,Fwd Header Length,0.011447604,-0.008260595,0.0013210234,14
+main_xgb_rf40_692819,SSH-Patator,Subflow Bwd Bytes,0.0024220604,-0.00030490296,0.0002794994,19
+main_xgb_rf40_692819,SSH-Patator,Bwd Packet Length Std,0.0,0.0,0.0,25
+main_xgb_rf40_692819,SSH-Patator,Packet Length Std,0.0,0.0,0.0,26
+main_xgb_rf40_692819,SSH-Patator,Bwd Packet Length Mean,0.0,0.0,0.0,27
+main_xgb_rf40_692819,SSH-Patator,Fwd IAT Std,0.01428738,-0.01222329,0.001648726,12
+main_xgb_rf40_692819,SSH-Patator,Flow Packets/s,0.0,0.0,0.0,28
+main_xgb_rf40_692819,SSH-Patator,Total Fwd Packets,0.0,0.0,0.0,29
+main_xgb_rf40_692819,SSH-Patator,Average Packet Size,0.0,0.0,0.0,30
+main_xgb_rf40_692819,SSH-Patator,Fwd IAT Mean,0.0,0.0,0.0,31
+main_xgb_rf40_692819,SSH-Patator,Max Packet Length,0.0,0.0,0.0,32
+main_xgb_rf40_692819,SSH-Patator,Bwd Packet Length Max,0.0,0.0,0.0,33
+main_xgb_rf40_692819,SSH-Patator,Fwd IAT Total,0.0047820793,-0.004227347,0.00055183936,17
+main_xgb_rf40_692819,SSH-Patator,Total Length of Bwd Packets,0.0,0.0,0.0,34
+main_xgb_rf40_692819,SSH-Patator,Bwd Header Length,1.7191596,1.6751773,0.1983865,2
+main_xgb_rf40_692819,SSH-Patator,Flow IAT Mean,0.04497776,-0.037617005,0.0051903157,8
+main_xgb_rf40_692819,SSH-Patator,Flow IAT Std,0.0,0.0,0.0,35
+main_xgb_rf40_692819,SSH-Patator,act_data_pkt_fwd,0.0,0.0,0.0,36
+main_xgb_rf40_692819,SSH-Patator,Fwd Packet Length Std,0.09646869,0.09318846,0.011132233,6
+main_xgb_rf40_692819,SSH-Patator,Packet Length Variance,0.0,0.0,0.0,37
+main_xgb_rf40_692819,SSH-Patator,Fwd IAT Min,0.15053557,0.04995441,0.017371409,5
+main_xgb_rf40_692819,SSH-Patator,Init_Win_bytes_backward,1.0338556,0.9696905,0.11930422,3
+main_xgb_rf40_692819,SSH-Patator,Total Backward Packets,0.020024123,0.01779474,0.0023107312,10
+main_xgb_rf40_692819,SSH-Patator,Bwd Packet Length Min,0.0,0.0,0.0,38
+main_xgb_rf40_692819,SSH-Patator,Bwd IAT Std,0.0,0.0,0.0,39
+main_xgb_rf40_692819,SSH-Patator,Flow Bytes/s,0.01866681,0.011465446,0.0021541007,11
+main_xgb_rf40_692819,SSH-Patator,Idle Mean,0.0,0.0,0.0,40
+main_xgb_rf40_692819,Web Attack,Destination Port,0.17391823,0.1739182,0.018776163,11
+main_xgb_rf40_692819,Web Attack,min_seg_size_forward,0.17474288,0.17474288,0.01886519,10
+main_xgb_rf40_692819,Web Attack,Flow IAT Max,0.5595015,0.52204835,0.060403626,3
+main_xgb_rf40_692819,Web Attack,Init_Win_bytes_forward,0.30222186,0.29300994,0.032627787,6
+main_xgb_rf40_692819,Web Attack,Bwd Packets/s,0.12720501,0.01771369,0.013733017,12
+main_xgb_rf40_692819,Web Attack,Subflow Fwd Bytes,0.048919927,0.039076887,0.0052813813,19
+main_xgb_rf40_692819,Web Attack,Fwd Packet Length Max,0.0033690277,0.0027231842,0.00036371927,29
+main_xgb_rf40_692819,Web Attack,Fwd IAT Max,0.05542893,0.038210116,0.005984091,18
+main_xgb_rf40_692819,Web Attack,Fwd Packets/s,0.106147386,-0.059705213,0.011459641,14
+main_xgb_rf40_692819,Web Attack,Total Length of Fwd Packets,0.0,0.0,0.0,35
+main_xgb_rf40_692819,Web Attack,Fwd Packet Length Mean,0.019695215,-0.01190027,0.0021262898,22
+main_xgb_rf40_692819,Web Attack,Flow Duration,0.37240073,0.28264058,0.040204275,5
+main_xgb_rf40_692819,Web Attack,Packet Length Mean,0.015399064,0.006728479,0.0016624785,24
+main_xgb_rf40_692819,Web Attack,Fwd Header Length,0.26390243,0.22147548,0.02849083,7
+main_xgb_rf40_692819,Web Attack,Subflow Bwd Bytes,0.089329824,0.013015263,0.009644022,15
+main_xgb_rf40_692819,Web Attack,Bwd Packet Length Std,0.015591477,-0.00419269,0.0016832515,23
+main_xgb_rf40_692819,Web Attack,Packet Length Std,0.003134538,0.003134539,0.00033840383,30
+main_xgb_rf40_692819,Web Attack,Bwd Packet Length Mean,0.0004943236,-0.0002470595,5.3367035e-05,33
+main_xgb_rf40_692819,Web Attack,Fwd IAT Std,0.18918876,0.15894493,0.020424765,9
+main_xgb_rf40_692819,Web Attack,Flow Packets/s,0.00263779,0.0010636426,0.00028477507,31
+main_xgb_rf40_692819,Web Attack,Total Fwd Packets,0.08002424,0.0800242,0.008639394,16
+main_xgb_rf40_692819,Web Attack,Average Packet Size,0.00013995754,1.3761982e-05,1.51097765e-05,34
+main_xgb_rf40_692819,Web Attack,Fwd IAT Mean,0.007903617,-0.0030610955,0.0008532722,26
+main_xgb_rf40_692819,Web Attack,Max Packet Length,0.37463805,0.36834404,0.040445816,4
+main_xgb_rf40_692819,Web Attack,Bwd Packet Length Max,0.0,0.0,0.0,36
+main_xgb_rf40_692819,Web Attack,Fwd IAT Total,0.118887186,-0.059990574,0.012835027,13
+main_xgb_rf40_692819,Web Attack,Total Length of Bwd Packets,0.0,0.0,0.0,37
+main_xgb_rf40_692819,Web Attack,Bwd Header Length,0.006732579,-0.0032706165,0.00072684727,27
+main_xgb_rf40_692819,Web Attack,Flow IAT Mean,0.047100116,-0.03578397,0.005084915,20
+main_xgb_rf40_692819,Web Attack,Flow IAT Std,0.014139976,-0.0047097327,0.0015265478,25
+main_xgb_rf40_692819,Web Attack,act_data_pkt_fwd,0.00055097847,0.00049025245,5.948348e-05,32
+main_xgb_rf40_692819,Web Attack,Fwd Packet Length Std,0.2175752,0.089810096,0.023489358,8
+main_xgb_rf40_692819,Web Attack,Packet Length Variance,0.0,0.0,0.0,38
+main_xgb_rf40_692819,Web Attack,Fwd IAT Min,0.7971063,0.7696045,0.08605537,2
+main_xgb_rf40_692819,Web Attack,Init_Win_bytes_backward,4.9717884,4.8645525,0.5367529,1
+main_xgb_rf40_692819,Web Attack,Total Backward Packets,0.0,0.0,0.0,39
+main_xgb_rf40_692819,Web Attack,Bwd Packet Length Min,0.0,0.0,0.0,40
+main_xgb_rf40_692819,Web Attack,Bwd IAT Std,0.0060827183,0.0022641444,0.0006566885,28
+main_xgb_rf40_692819,Web Attack,Flow Bytes/s,0.066138566,0.059766937,0.0071403007,17
+main_xgb_rf40_692819,Web Attack,Idle Mean,0.0306779,0.030677874,0.0033119773,21

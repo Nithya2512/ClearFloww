@@ -1,0 +1,17 @@
+{
+ "run_id": "main_xgb_anova20_2184",
+ "block": "main",
+ "model": "XGBoost",
+ "feature_set": "ANOVA F | top 20",
+ "method": "ANOVA F",
+ "n_features": 20,
+ "seed": 2184,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 22.7058,
+ "memory_increase_mb": 59.11,
+ "model_size_mb": 4.697,
+ "inference_ms_per_flow": 0.027233,
+ "converged": true
+}

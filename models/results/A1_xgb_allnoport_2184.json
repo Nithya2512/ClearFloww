@@ -1,0 +1,17 @@
+{
+ "run_id": "A1_xgb_allnoport_2184",
+ "block": "A1",
+ "model": "XGBoost",
+ "feature_set": "all 63 without Destination Port",
+ "method": "all",
+ "n_features": 62,
+ "seed": 2184,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 46.3279,
+ "memory_increase_mb": 70.98,
+ "model_size_mb": 4.1542,
+ "inference_ms_per_flow": 0.024732,
+ "converged": true
+}

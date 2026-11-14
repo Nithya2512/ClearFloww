@@ -1,0 +1,17 @@
+{
+ "run_id": "main_lr_anova20_692819",
+ "block": "main",
+ "model": "Logistic Regression",
+ "feature_set": "ANOVA F | top 20",
+ "method": "ANOVA F",
+ "n_features": 20,
+ "seed": 692819,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 7.7702,
+ "memory_increase_mb": 17.95,
+ "model_size_mb": 0.0026,
+ "inference_ms_per_flow": 0.000134,
+ "converged": true
+}

@@ -1,0 +1,76 @@
+Label,day,rows
+BENIGN,Monday,529918
+DoS Hulk,Monday,0
+PortScan,Monday,0
+DDoS,Monday,0
+DoS GoldenEye,Monday,0
+FTP-Patator,Monday,0
+SSH-Patator,Monday,0
+DoS slowloris,Monday,0
+DoS Slowhttptest,Monday,0
+Bot,Monday,0
+Web Attack - Brute Force,Monday,0
+Web Attack - XSS,Monday,0
+Infiltration,Monday,0
+Web Attack - Sql Injection,Monday,0
+Heartbleed,Monday,0
+BENIGN,Tuesday,432074
+DoS Hulk,Tuesday,0
+PortScan,Tuesday,0
+DDoS,Tuesday,0
+DoS GoldenEye,Tuesday,0
+FTP-Patator,Tuesday,7938
+SSH-Patator,Tuesday,5897
+DoS slowloris,Tuesday,0
+DoS Slowhttptest,Tuesday,0
+Bot,Tuesday,0
+Web Attack - Brute Force,Tuesday,0
+Web Attack - XSS,Tuesday,0
+Infiltration,Tuesday,0
+Web Attack - Sql Injection,Tuesday,0
+Heartbleed,Tuesday,0
+BENIGN,Wednesday,440031
+DoS Hulk,Wednesday,231073
+PortScan,Wednesday,0
+DDoS,Wednesday,0
+DoS GoldenEye,Wednesday,10293
+FTP-Patator,Wednesday,0
+SSH-Patator,Wednesday,0
+DoS slowloris,Wednesday,5796
+DoS Slowhttptest,Wednesday,5499
+Bot,Wednesday,0
+Web Attack - Brute Force,Wednesday,0
+Web Attack - XSS,Wednesday,0
+Infiltration,Wednesday,0
+Web Attack - Sql Injection,Wednesday,0
+Heartbleed,Wednesday,11
+BENIGN,Thursday,456752
+DoS Hulk,Thursday,0
+PortScan,Thursday,0
+DDoS,Thursday,0
+DoS GoldenEye,Thursday,0
+FTP-Patator,Thursday,0
+SSH-Patator,Thursday,0
+DoS slowloris,Thursday,0
+DoS Slowhttptest,Thursday,0
+Bot,Thursday,0
+Web Attack - Brute Force,Thursday,1507
+Web Attack - XSS,Thursday,652
+Infiltration,Thursday,36
+Web Attack - Sql Injection,Thursday,21
+Heartbleed,Thursday,0
+BENIGN,Friday,414322
+DoS Hulk,Friday,0
+PortScan,Friday,158930
+DDoS,Friday,128027
+DoS GoldenEye,Friday,0
+FTP-Patator,Friday,0
+SSH-Patator,Friday,0
+DoS slowloris,Friday,0
+DoS Slowhttptest,Friday,0
+Bot,Friday,1966
+Web Attack - Brute Force,Friday,0
+Web Attack - XSS,Friday,0
+Infiltration,Friday,0
+Web Attack - Sql Injection,Friday,0
+Heartbleed,Friday,0

@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_dt_anova40_425828_r2",
+ "block": "timing",
+ "model": "Decision Tree",
+ "feature_set": "ANOVA F | top 40",
+ "method": "ANOVA F",
+ "n_features": 40,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 2,
+ "train_rows": 67290,
+ "fit_seconds": 0.9261,
+ "memory_increase_mb": 2.27,
+ "model_size_mb": 0.1187,
+ "inference_ms_per_flow": 0.000117,
+ "converged": true
+}

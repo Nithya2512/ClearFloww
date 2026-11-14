@@ -1,0 +1,17 @@
+{
+ "run_id": "main_dt_rfe40_2184",
+ "block": "main",
+ "model": "Decision Tree",
+ "feature_set": "DT-RFE | top 40",
+ "method": "DT-RFE",
+ "n_features": 40,
+ "seed": 2184,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 1.1964,
+ "memory_increase_mb": 2.35,
+ "model_size_mb": 0.0992,
+ "inference_ms_per_flow": 0.000247,
+ "converged": true
+}

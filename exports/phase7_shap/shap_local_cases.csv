@@ -1,0 +1,21 @@
+case,test_row,feature,value,shap
+"Bot flow, correctly flagged as Bot",36055,Destination Port,3645.0,4.380197048187256
+"Bot flow, correctly flagged as Bot",36055,Init_Win_bytes_backward,256.0,2.1544485092163086
+"Bot flow, correctly flagged as Bot",36055,Init_Win_bytes_forward,237.0,1.109405279159546
+"Bot flow, correctly flagged as Bot",36055,Flow Duration,27.0,0.37083885073661804
+"Bot flow, correctly flagged as Bot",36055,Bwd IAT Mean,0.0,0.1481391340494156
+"Bot flow, correctly flagged as Bot",36055,Fwd IAT Min,0.0,-0.11732982844114304
+"Bot flow, correctly flagged as Bot",36055,min_seg_size_forward,20.0,0.11260589957237244
+"Bot flow, correctly flagged as Bot",36055,Flow IAT Mean,27.0,-0.10954008996486664
+"Bot flow, correctly flagged as Bot",36055,Packet Length Std,0.0,0.10786500573158264
+"Bot flow, correctly flagged as Bot",36055,Bwd IAT Std,0.0,0.10529246181249619
+"Benign flow, wrongly flagged as Bot",396250,Destination Port,52147.0,4.148673057556152
+"Benign flow, wrongly flagged as Bot",396250,Init_Win_bytes_backward,256.0,2.0471954345703125
+"Benign flow, wrongly flagged as Bot",396250,Flow Duration,75.0,-0.4766868054866791
+"Benign flow, wrongly flagged as Bot",396250,Bwd IAT Mean,0.0,0.15580014884471893
+"Benign flow, wrongly flagged as Bot",396250,Flow IAT Mean,75.0,0.15284153819084167
+"Benign flow, wrongly flagged as Bot",396250,Fwd IAT Min,0.0,-0.11732982844114304
+"Benign flow, wrongly flagged as Bot",396250,min_seg_size_forward,20.0,0.10689540207386017
+"Benign flow, wrongly flagged as Bot",396250,Bwd IAT Std,0.0,-0.10140644758939743
+"Benign flow, wrongly flagged as Bot",396250,Packet Length Std,0.0,0.08056002855300903
+"Benign flow, wrongly flagged as Bot",396250,Flow IAT Max,75.0,-0.06927216798067093

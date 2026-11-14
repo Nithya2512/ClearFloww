@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_rf_rfe40_425828_r1",
+ "block": "timing",
+ "model": "Random Forest",
+ "feature_set": "DT-RFE | top 40",
+ "method": "DT-RFE",
+ "n_features": 40,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 1,
+ "train_rows": 67290,
+ "fit_seconds": 6.2625,
+ "memory_increase_mb": 31.52,
+ "model_size_mb": 15.0645,
+ "inference_ms_per_flow": 0.006471,
+ "converged": true
+}

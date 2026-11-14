@@ -1,0 +1,12 @@
+label,before,after,removed_percent,after_percent
+Benign,2273097,2068814,8.99,82.965
+DoS Hulk,231073,172539,25.33,6.919
+DDoS,128027,127992,0.03,5.133
+PortScan,158930,90130,43.29,3.614
+DoS GoldenEye,10293,10277,0.16,0.412
+FTP-Patator,7938,5927,25.33,0.238
+DoS slowloris,5796,5372,7.32,0.215
+DoS Slowhttptest,5499,5228,4.93,0.21
+SSH-Patator,5897,3217,45.45,0.129
+Web Attack,2180,2143,1.7,0.086
+Bot,1966,1948,0.92,0.078

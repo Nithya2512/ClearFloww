@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_rf_rf10_425828_r1",
+ "block": "timing",
+ "model": "Random Forest",
+ "feature_set": "RF importance | top 10",
+ "method": "RF importance",
+ "n_features": 10,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 1,
+ "train_rows": 67290,
+ "fit_seconds": 3.7211,
+ "memory_increase_mb": 34.42,
+ "model_size_mb": 17.3125,
+ "inference_ms_per_flow": 0.006122,
+ "converged": true
+}

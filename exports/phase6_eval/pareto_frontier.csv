@@ -1,0 +1,33 @@
+cost,config,cost_value,f1_mean
+fit_seconds,Decision Tree | DT-RFE | top 10,0.23765999999999998,0.8233770035727541
+fit_seconds,Decision Tree | RF importance | top 10,0.49026,0.8450894430598572
+fit_seconds,Decision Tree | DT-RFE | top 20,0.4925,0.8620376415176372
+fit_seconds,Decision Tree | RF importance | top 40,1.13128,0.8698508640767415
+fit_seconds,Decision Tree | DT-RFE | top 40,1.16778,0.8716777914701547
+fit_seconds,Decision Tree | all 63,1.66096,0.8732497812972386
+fit_seconds,Random Forest | RF importance | top 10,4.25806,0.8774514550021655
+fit_seconds,Random Forest | DT-RFE | top 20,4.447979999999999,0.9497415512622563
+fit_seconds,XGBoost | ANOVA F | top 40,32.81456,0.9498987528795503
+inference_ms_per_flow,Decision Tree | DT-RFE | top 10,0.0001052,0.8233770035727541
+inference_ms_per_flow,Decision Tree | DT-RFE | top 20,0.00013700000000000002,0.8620376415176372
+inference_ms_per_flow,Decision Tree | ANOVA F | top 40,0.0001596,0.8687740601622256
+inference_ms_per_flow,Decision Tree | RF importance | top 40,0.0001944,0.8698508640767415
+inference_ms_per_flow,Decision Tree | DT-RFE | top 40,0.00023920000000000001,0.8716777914701547
+inference_ms_per_flow,Decision Tree | all 63,0.00023959999999999997,0.8732497812972386
+inference_ms_per_flow,Random Forest | RF importance | top 10,0.0065036,0.8774514550021655
+inference_ms_per_flow,Random Forest | DT-RFE | top 40,0.0065715999999999995,0.9341350364559675
+inference_ms_per_flow,Random Forest | DT-RFE | top 20,0.006885,0.9497415512622563
+inference_ms_per_flow,XGBoost | ANOVA F | top 40,0.0245906,0.9498987528795503
+model_size_mb,Logistic Regression | DT-RFE | top 10,0.0019,0.4320392346524823
+model_size_mb,Logistic Regression | DT-RFE | top 20,0.0026,0.48896083894952247
+model_size_mb,Logistic Regression | ANOVA F | top 40,0.004,0.5816513990463659
+model_size_mb,Logistic Regression | all 63,0.0055,0.6184498594247002
+model_size_mb,Decision Tree | all 63,0.10084,0.8732497812972386
+model_size_mb,XGBoost | all 63,3.7678,0.9494186080807385
+model_size_mb,XGBoost | ANOVA F | top 40,3.86174,0.9498987528795503
+memory_increase_mb,Decision Tree | RF importance | top 20,2.322,0.847815232210676
+memory_increase_mb,Decision Tree | RF importance | top 40,2.452,0.8698508640767415
+memory_increase_mb,Decision Tree | DT-RFE | top 40,2.5060000000000002,0.8716777914701547
+memory_increase_mb,Decision Tree | all 63,2.82,0.8732497812972386
+memory_increase_mb,Random Forest | DT-RFE | top 20,30.462,0.9497415512622563
+memory_increase_mb,XGBoost | ANOVA F | top 40,54.06,0.9498987528795503

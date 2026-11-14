@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_dt_rfe20_425828_r2",
+ "block": "timing",
+ "model": "Decision Tree",
+ "feature_set": "DT-RFE | top 20",
+ "method": "DT-RFE",
+ "n_features": 20,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 2,
+ "train_rows": 67290,
+ "fit_seconds": 0.4285,
+ "memory_increase_mb": 2.35,
+ "model_size_mb": 0.1138,
+ "inference_ms_per_flow": 0.000116,
+ "converged": true
+}

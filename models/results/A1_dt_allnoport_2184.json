@@ -1,0 +1,17 @@
+{
+ "run_id": "A1_dt_allnoport_2184",
+ "block": "A1",
+ "model": "Decision Tree",
+ "feature_set": "all 63 without Destination Port",
+ "method": "all",
+ "n_features": 62,
+ "seed": 2184,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 2.3492,
+ "memory_increase_mb": 2.39,
+ "model_size_mb": 0.1242,
+ "inference_ms_per_flow": 0.000267,
+ "converged": true
+}

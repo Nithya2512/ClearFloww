@@ -1,0 +1,11 @@
+,test flows,found (true positives),false alarms from Benign,false alarms from other attacks,precision
+Bot,390,389,339,0,0.534
+DDoS,25599,25589,47,0,0.998
+DoS GoldenEye,2055,2053,36,19,0.974
+DoS Hulk,34508,34482,258,8,0.992
+DoS Slowhttptest,1046,1039,43,3,0.958
+DoS slowloris,1074,1068,15,6,0.981
+FTP-Patator,1185,1184,26,0,0.979
+PortScan,18026,18015,103,7,0.994
+SSH-Patator,643,643,55,0,0.921
+Web Attack,429,428,31,9,0.915

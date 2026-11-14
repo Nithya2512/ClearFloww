@@ -1,0 +1,17 @@
+{
+ "run_id": "main_dt_anova20_2184",
+ "block": "main",
+ "model": "Decision Tree",
+ "feature_set": "ANOVA F | top 20",
+ "method": "ANOVA F",
+ "n_features": 20,
+ "seed": 2184,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 0.4334,
+ "memory_increase_mb": 2.53,
+ "model_size_mb": 0.1999,
+ "inference_ms_per_flow": 9.6e-05,
+ "converged": true
+}

@@ -1,0 +1,17 @@
+{
+ "run_id": "main_lr_anova40_142707",
+ "block": "main",
+ "model": "Logistic Regression",
+ "feature_set": "ANOVA F | top 40",
+ "method": "ANOVA F",
+ "n_features": 40,
+ "seed": 142707,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 14.8046,
+ "memory_increase_mb": 28.48,
+ "model_size_mb": 0.004,
+ "inference_ms_per_flow": 0.000455,
+ "converged": true
+}

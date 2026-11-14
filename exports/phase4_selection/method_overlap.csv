@@ -1,0 +1,10 @@
+size,method_1,method_2,jaccard
+10,ANOVA F,RF importance,0.176
+10,ANOVA F,DT-RFE,0.176
+10,DT-RFE,RF importance,0.25
+20,ANOVA F,RF importance,0.29
+20,ANOVA F,DT-RFE,0.25
+20,DT-RFE,RF importance,0.29
+40,ANOVA F,RF importance,0.455
+40,ANOVA F,DT-RFE,0.481
+40,DT-RFE,RF importance,0.667

@@ -1,0 +1,1481 @@
+comparison,group,a,b,spearman,jaccard_top10
+different seed,Decision Tree,main_dt_anova10_425828,main_dt_anova10_142707,0.8953168044077134,
+different seed,Decision Tree,main_dt_anova10_425828,main_dt_anova10_692819,0.8666666666666667,
+different seed,Decision Tree,main_dt_anova10_425828,main_dt_anova10_2184,0.8424242424242423,
+different seed,Decision Tree,main_dt_anova10_425828,main_dt_anova10_136548,0.8567493112947658,
+different seed,Decision Tree,main_dt_anova10_142707,main_dt_anova10_692819,0.8523415977961434,
+different seed,Decision Tree,main_dt_anova10_142707,main_dt_anova10_2184,0.8556473829201102,
+different seed,Decision Tree,main_dt_anova10_142707,main_dt_anova10_136548,0.8523415977961432,
+different seed,Decision Tree,main_dt_anova10_692819,main_dt_anova10_2184,0.8776859504132232,
+different seed,Decision Tree,main_dt_anova10_692819,main_dt_anova10_136548,0.8876033057851239,
+different seed,Decision Tree,main_dt_anova10_2184,main_dt_anova10_136548,0.8898071625344351,
+different seed,Decision Tree,main_dt_anova20_425828,main_dt_anova20_142707,0.8421380625823633,0.728756092392456
+different seed,Decision Tree,main_dt_anova20_425828,main_dt_anova20_692819,0.8329441638519834,0.7817334180970544
+different seed,Decision Tree,main_dt_anova20_425828,main_dt_anova20_2184,0.7795922680606385,0.7260012714558169
+different seed,Decision Tree,main_dt_anova20_425828,main_dt_anova20_136548,0.8202177421534749,0.7514303877940243
+different seed,Decision Tree,main_dt_anova20_142707,main_dt_anova20_692819,0.882947802595966,0.7355371900826447
+different seed,Decision Tree,main_dt_anova20_142707,main_dt_anova20_2184,0.8066432436062432,0.7404111040474676
+different seed,Decision Tree,main_dt_anova20_142707,main_dt_anova20_136548,0.8192322297731753,0.7376562831108285
+different seed,Decision Tree,main_dt_anova20_692819,main_dt_anova20_2184,0.7978806296430894,0.7541852087306633
+different seed,Decision Tree,main_dt_anova20_692819,main_dt_anova20_136548,0.811152411001196,0.7149819877092605
+different seed,Decision Tree,main_dt_anova20_2184,main_dt_anova20_136548,0.8450207692385646,0.7988980716253443
+different seed,Decision Tree,main_dt_anova40_425828,main_dt_anova40_142707,0.7180833939483668,0.7304210940574577
+different seed,Decision Tree,main_dt_anova40_425828,main_dt_anova40_692819,0.8042615204615959,0.6413889141161868
+different seed,Decision Tree,main_dt_anova40_425828,main_dt_anova40_2184,0.6953494902536893,0.6197438924711652
+different seed,Decision Tree,main_dt_anova40_425828,main_dt_anova40_136548,0.7287291765453499,0.615172706081797
+different seed,Decision Tree,main_dt_anova40_142707,main_dt_anova40_692819,0.7045258919030094,0.6254957164048073
+different seed,Decision Tree,main_dt_anova40_142707,main_dt_anova40_2184,0.6952885949444177,0.6530439257711985
+different seed,Decision Tree,main_dt_anova40_142707,main_dt_anova40_136548,0.7266186867256621,0.6317016317016317
+different seed,Decision Tree,main_dt_anova40_692819,main_dt_anova40_2184,0.7646665616820325,0.7033269760542488
+different seed,Decision Tree,main_dt_anova40_692819,main_dt_anova40_136548,0.7750128042062081,0.7022371567826114
+different seed,Decision Tree,main_dt_anova40_2184,main_dt_anova40_136548,0.7662187836938745,0.7514303877940243
+different seed,Decision Tree,main_dt_rfe10_425828,main_dt_rfe10_142707,0.9425902161080028,
+different seed,Decision Tree,main_dt_rfe10_425828,main_dt_rfe10_692819,0.9296411866080906,
+different seed,Decision Tree,main_dt_rfe10_425828,main_dt_rfe10_2184,0.9661068254652068,
+different seed,Decision Tree,main_dt_rfe10_425828,main_dt_rfe10_136548,0.9605291819296086,
+different seed,Decision Tree,main_dt_rfe10_142707,main_dt_rfe10_692819,0.9405754682767472,
+different seed,Decision Tree,main_dt_rfe10_142707,main_dt_rfe10_2184,0.9561044680154063,
+different seed,Decision Tree,main_dt_rfe10_142707,main_dt_rfe10_136548,0.935150828481369,
+different seed,Decision Tree,main_dt_rfe10_692819,main_dt_rfe10_2184,0.9481824900893637,
+different seed,Decision Tree,main_dt_rfe10_692819,main_dt_rfe10_136548,0.9374000537526036,
+different seed,Decision Tree,main_dt_rfe10_2184,main_dt_rfe10_136548,0.9495414231001814,
+different seed,Decision Tree,main_dt_rfe20_425828,main_dt_rfe20_142707,0.8853971869742232,0.8058910786183514
+different seed,Decision Tree,main_dt_rfe20_425828,main_dt_rfe20_692819,0.8714798471897599,0.7804619622801442
+different seed,Decision Tree,main_dt_rfe20_425828,main_dt_rfe20_2184,0.7842455820304882,0.7474041110404748
+different seed,Decision Tree,main_dt_rfe20_425828,main_dt_rfe20_136548,0.8219819969440956,0.8010171646535283
+different seed,Decision Tree,main_dt_rfe20_142707,main_dt_rfe20_692819,0.8594461356158878,0.8196651833015469
+different seed,Decision Tree,main_dt_rfe20_142707,main_dt_rfe20_2184,0.7914026269504874,0.7823691460055096
+different seed,Decision Tree,main_dt_rfe20_142707,main_dt_rfe20_136548,0.8279847121931375,0.7872430599703327
+different seed,Decision Tree,main_dt_rfe20_692819,main_dt_rfe20_2184,0.7927766122927298,0.7431659249841068
+different seed,Decision Tree,main_dt_rfe20_692819,main_dt_rfe20_136548,0.8010011553241317,0.7569400296673023
+different seed,Decision Tree,main_dt_rfe20_2184,main_dt_rfe20_136548,0.8619687287583954,0.7961432506887053
+different seed,Decision Tree,main_dt_rfe40_425828,main_dt_rfe40_142707,0.714451964019002,0.7087760724124361
+different seed,Decision Tree,main_dt_rfe40_425828,main_dt_rfe40_692819,0.732905003862447,0.767717131353495
+different seed,Decision Tree,main_dt_rfe40_425828,main_dt_rfe40_2184,0.5437638827930379,0.619168710077801
+different seed,Decision Tree,main_dt_rfe40_425828,main_dt_rfe40_136548,0.6231093986073443,0.6424787333878244
+different seed,Decision Tree,main_dt_rfe40_142707,main_dt_rfe40_692819,0.6961349312901581,0.7171010807374443
+different seed,Decision Tree,main_dt_rfe40_142707,main_dt_rfe40_2184,0.5854057878340184,0.6403596403596403
+different seed,Decision Tree,main_dt_rfe40_142707,main_dt_rfe40_136548,0.5990127602409229,0.6524687433778342
+different seed,Decision Tree,main_dt_rfe40_692819,main_dt_rfe40_2184,0.5968293969065325,0.6524687433778342
+different seed,Decision Tree,main_dt_rfe40_692819,main_dt_rfe40_136548,0.568158191395523,0.6386946386946386
+different seed,Decision Tree,main_dt_rfe40_2184,main_dt_rfe40_136548,0.734798492772083,0.7988980716253444
+different seed,Decision Tree,main_dt_rf10_425828,main_dt_rf10_142707,0.8433890553639641,
+different seed,Decision Tree,main_dt_rf10_425828,main_dt_rf10_692819,0.7887756724863489,
+different seed,Decision Tree,main_dt_rf10_425828,main_dt_rf10_2184,0.8262649851337269,
+different seed,Decision Tree,main_dt_rf10_425828,main_dt_rf10_136548,0.7391008420585213,
+different seed,Decision Tree,main_dt_rf10_142707,main_dt_rf10_692819,0.7260647126259774,
+different seed,Decision Tree,main_dt_rf10_142707,main_dt_rf10_2184,0.7612154291249216,
+different seed,Decision Tree,main_dt_rf10_142707,main_dt_rf10_136548,0.6877983676402647,
+different seed,Decision Tree,main_dt_rf10_692819,main_dt_rf10_2184,0.8252381765308718,
+different seed,Decision Tree,main_dt_rf10_692819,main_dt_rf10_136548,0.617411837174683,
+different seed,Decision Tree,main_dt_rf10_2184,main_dt_rf10_136548,0.65577349486485,
+different seed,Decision Tree,main_dt_rf20_425828,main_dt_rf20_142707,0.779555295828485,0.7119849847122575
+different seed,Decision Tree,main_dt_rf20_425828,main_dt_rf20_692819,0.8801554691202811,0.7988980716253443
+different seed,Decision Tree,main_dt_rf20_425828,main_dt_rf20_2184,0.8506743546176346,0.780461962280144
+different seed,Decision Tree,main_dt_rf20_425828,main_dt_rf20_136548,0.8468606807901229,0.775588048315321
+different seed,Decision Tree,main_dt_rf20_142707,main_dt_rf20_692819,0.7544345091231824,0.7352950080222808
+different seed,Decision Tree,main_dt_rf20_142707,main_dt_rf20_2184,0.7454417323232068,0.7325401870856415
+different seed,Decision Tree,main_dt_rf20_142707,main_dt_rf20_136548,0.7447200490777001,0.7304210940574577
+different seed,Decision Tree,main_dt_rf20_692819,main_dt_rf20_2184,0.8627166754569011,0.8147912693367239
+different seed,Decision Tree,main_dt_rf20_692819,main_dt_rf20_136548,0.8722379288793257,0.8126721763085399
+different seed,Decision Tree,main_dt_rf20_2184,main_dt_rf20_136548,0.8509181428820891,0.7959010686283414
+different seed,Decision Tree,main_dt_rf40_425828,main_dt_rf40_142707,0.6668550473988669,0.6043047861229679
+different seed,Decision Tree,main_dt_rf40_425828,main_dt_rf40_692819,0.6706172573731295,0.6716919444192171
+different seed,Decision Tree,main_dt_rf40_425828,main_dt_rf40_2184,0.5464542501443174,0.5610147428329246
+different seed,Decision Tree,main_dt_rf40_425828,main_dt_rf40_136548,0.5341175449026059,0.6005206914297824
+different seed,Decision Tree,main_dt_rf40_142707,main_dt_rf40_692819,0.5965629825867805,0.604304786122968
+different seed,Decision Tree,main_dt_rf40_142707,main_dt_rf40_2184,0.5566380496416874,0.5323767141948961
+different seed,Decision Tree,main_dt_rf40_142707,main_dt_rf40_136548,0.5430730683916939,0.5517815517815519
+different seed,Decision Tree,main_dt_rf40_692819,main_dt_rf40_2184,0.5560960400391676,0.5588956498047408
+different seed,Decision Tree,main_dt_rf40_692819,main_dt_rf40_136548,0.5055466026487837,0.5464535464535464
+different seed,Decision Tree,main_dt_rf40_2184,main_dt_rf40_136548,0.6543327227251852,0.647140738049829
+different seed,Decision Tree,main_dt_all_425828,main_dt_all_142707,0.7184199294710693,0.6530439257711985
+different seed,Decision Tree,main_dt_all_425828,main_dt_all_692819,0.6792826830372553,0.6933369660642388
+different seed,Decision Tree,main_dt_all_425828,main_dt_all_2184,0.6322998251917268,0.6110858838131565
+different seed,Decision Tree,main_dt_all_425828,main_dt_all_136548,0.6145463916729667,0.5696349105440014
+different seed,Decision Tree,main_dt_all_142707,main_dt_all_692819,0.6517523377539979,0.6613689340962069
+different seed,Decision Tree,main_dt_all_142707,main_dt_all_2184,0.6168302240681076,0.6142947961129779
+different seed,Decision Tree,main_dt_all_142707,main_dt_all_136548,0.6408524877996972,0.6287046287046286
+different seed,Decision Tree,main_dt_all_692819,main_dt_all_2184,0.6183592569972266,0.6524687433778342
+different seed,Decision Tree,main_dt_all_692819,main_dt_all_136548,0.5776811328042087,0.6121757030847941
+different seed,Decision Tree,main_dt_all_2184,main_dt_all_136548,0.7030450209838106,0.7441951987406533
+different seed,Logistic Regression,main_lr_anova10_425828,main_lr_anova10_142707,0.9801652892561983,
+different seed,Logistic Regression,main_lr_anova10_425828,main_lr_anova10_692819,0.9724517906336089,
+different seed,Logistic Regression,main_lr_anova10_425828,main_lr_anova10_2184,0.9680440771349862,
+different seed,Logistic Regression,main_lr_anova10_425828,main_lr_anova10_136548,0.9768595041322314,
+different seed,Logistic Regression,main_lr_anova10_142707,main_lr_anova10_692819,0.9636363636363636,
+different seed,Logistic Regression,main_lr_anova10_142707,main_lr_anova10_2184,0.9581267217630853,
+different seed,Logistic Regression,main_lr_anova10_142707,main_lr_anova10_136548,0.9834710743801653,
+different seed,Logistic Regression,main_lr_anova10_692819,main_lr_anova10_2184,0.9691460055096418,
+different seed,Logistic Regression,main_lr_anova10_692819,main_lr_anova10_136548,0.962534435261708,
+different seed,Logistic Regression,main_lr_anova10_2184,main_lr_anova10_136548,0.9669421487603306,
+different seed,Logistic Regression,main_lr_anova20_425828,main_lr_anova20_142707,0.9827751196172247,0.9338842975206613
+different seed,Logistic Regression,main_lr_anova20_425828,main_lr_anova20_692819,0.9788106630211892,0.9366391184573003
+different seed,Logistic Regression,main_lr_anova20_425828,main_lr_anova20_2184,0.9773069036226929,0.9173553719008265
+different seed,Logistic Regression,main_lr_anova20_425828,main_lr_anova20_136548,0.9822282980177715,0.9504132231404959
+different seed,Logistic Regression,main_lr_anova20_142707,main_lr_anova20_692819,0.97593984962406,0.9173553719008265
+different seed,Logistic Regression,main_lr_anova20_142707,main_lr_anova20_2184,0.9745727956254271,0.8842975206611571
+different seed,Logistic Regression,main_lr_anova20_142707,main_lr_anova20_136548,0.9829118250170882,0.9338842975206613
+different seed,Logistic Regression,main_lr_anova20_692819,main_lr_anova20_2184,0.9816814764183185,0.9173553719008265
+different seed,Logistic Regression,main_lr_anova20_692819,main_lr_anova20_136548,0.9792207792207791,0.9173553719008265
+different seed,Logistic Regression,main_lr_anova20_2184,main_lr_anova20_136548,0.9844155844155843,0.9173553719008265
+different seed,Logistic Regression,main_lr_anova40_425828,main_lr_anova40_142707,0.9358348968105067,0.8539944903581268
+different seed,Logistic Regression,main_lr_anova40_425828,main_lr_anova40_692819,0.9407982261640799,0.8567493112947658
+different seed,Logistic Regression,main_lr_anova40_425828,main_lr_anova40_2184,0.9270851100119394,0.8264462809917356
+different seed,Logistic Regression,main_lr_anova40_425828,main_lr_anova40_136548,0.9324236738870885,0.9173553719008265
+different seed,Logistic Regression,main_lr_anova40_142707,main_lr_anova40_692819,0.9067712775029849,0.8402203856749311
+different seed,Logistic Regression,main_lr_anova40_142707,main_lr_anova40_2184,0.8992836431860823,0.793388429752066
+different seed,Logistic Regression,main_lr_anova40_142707,main_lr_anova40_136548,0.9376769571891524,0.8705234159779615
+different seed,Logistic Regression,main_lr_anova40_692819,main_lr_anova40_2184,0.9018079481494117,0.814791269336724
+different seed,Logistic Regression,main_lr_anova40_692819,main_lr_anova40_136548,0.9247825345386324,0.8870523415977961
+different seed,Logistic Regression,main_lr_anova40_2184,main_lr_anova40_136548,0.8971175166297118,0.817546090273363
+different seed,Logistic Regression,main_lr_rfe10_425828,main_lr_rfe10_142707,0.965840220385675,
+different seed,Logistic Regression,main_lr_rfe10_425828,main_lr_rfe10_692819,0.9812672176308539,
+different seed,Logistic Regression,main_lr_rfe10_425828,main_lr_rfe10_2184,0.9305785123966941,
+different seed,Logistic Regression,main_lr_rfe10_425828,main_lr_rfe10_136548,0.9658402203856749,
+different seed,Logistic Regression,main_lr_rfe10_142707,main_lr_rfe10_692819,0.9757575757575757,
+different seed,Logistic Regression,main_lr_rfe10_142707,main_lr_rfe10_2184,0.9206611570247933,
+different seed,Logistic Regression,main_lr_rfe10_142707,main_lr_rfe10_136548,0.9603305785123968,
+different seed,Logistic Regression,main_lr_rfe10_692819,main_lr_rfe10_2184,0.9482093663911844,
+different seed,Logistic Regression,main_lr_rfe10_692819,main_lr_rfe10_136548,0.9702479338842974,
+different seed,Logistic Regression,main_lr_rfe10_2184,main_lr_rfe10_136548,0.9426997245179063,
+different seed,Logistic Regression,main_lr_rfe20_425828,main_lr_rfe20_142707,0.9494190020505809,0.8898071625344351
+different seed,Logistic Regression,main_lr_rfe20_425828,main_lr_rfe20_692819,0.9495557074504443,0.8402203856749311
+different seed,Logistic Regression,main_lr_rfe20_425828,main_lr_rfe20_2184,0.9122351332877648,0.7982623437168891
+different seed,Logistic Regression,main_lr_rfe20_425828,main_lr_rfe20_136548,0.9611756664388245,0.8870523415977961
+different seed,Logistic Regression,main_lr_rfe20_142707,main_lr_rfe20_692819,0.9440874914559122,0.8512396694214878
+different seed,Logistic Regression,main_lr_rfe20_142707,main_lr_rfe20_2184,0.9100478468899521,0.7982623437168891
+different seed,Logistic Regression,main_lr_rfe20_142707,main_lr_rfe20_136548,0.955980861244019,0.8539944903581268
+different seed,Logistic Regression,main_lr_rfe20_692819,main_lr_rfe20_2184,0.9200273410799725,0.8099173553719009
+different seed,Logistic Regression,main_lr_rfe20_692819,main_lr_rfe20_136548,0.9447710184552289,0.8457300275482094
+different seed,Logistic Regression,main_lr_rfe20_2184,main_lr_rfe20_136548,0.9338345864661654,0.8209366391184574
+different seed,Logistic Regression,main_lr_rfe40_425828,main_lr_rfe40_142707,0.9288114775072931,0.8429752066115701
+different seed,Logistic Regression,main_lr_rfe40_425828,main_lr_rfe40_692819,0.9295791466930517,0.7817334180970544
+different seed,Logistic Regression,main_lr_rfe40_425828,main_lr_rfe40_2184,0.8725771587556395,0.7376562831108285
+different seed,Logistic Regression,main_lr_rfe40_425828,main_lr_rfe40_136548,0.9234036745765027,0.7982623437168891
+different seed,Logistic Regression,main_lr_rfe40_142707,main_lr_rfe40_692819,0.9195823879629472,0.768595041322314
+different seed,Logistic Regression,main_lr_rfe40_142707,main_lr_rfe40_2184,0.8605850227178461,0.7043562498107954
+different seed,Logistic Regression,main_lr_rfe40_142707,main_lr_rfe40_136548,0.9155563895665229,0.8010171646535281
+different seed,Logistic Regression,main_lr_rfe40_692819,main_lr_rfe40_2184,0.8985913941150069,0.7425301970756517
+different seed,Logistic Regression,main_lr_rfe40_692819,main_lr_rfe40_136548,0.9353793138743413,0.7793721430085067
+different seed,Logistic Regression,main_lr_rfe40_2184,main_lr_rfe40_136548,0.9167928296090689,0.79550752278025
+different seed,Logistic Regression,main_lr_rf10_425828,main_lr_rf10_142707,0.8991130820399114,
+different seed,Logistic Regression,main_lr_rf10_425828,main_lr_rf10_692819,0.9334811529933482,
+different seed,Logistic Regression,main_lr_rf10_425828,main_lr_rf10_2184,0.9223946784922394,
+different seed,Logistic Regression,main_lr_rf10_425828,main_lr_rf10_136548,0.9778270509977829,
+different seed,Logistic Regression,main_lr_rf10_142707,main_lr_rf10_692819,0.9246119733924613,
+different seed,Logistic Regression,main_lr_rf10_142707,main_lr_rf10_2184,0.9113082039911311,
+different seed,Logistic Regression,main_lr_rf10_142707,main_lr_rf10_136548,0.9124168514412418,
+different seed,Logistic Regression,main_lr_rf10_692819,main_lr_rf10_2184,0.9523281596452329,
+different seed,Logistic Regression,main_lr_rf10_692819,main_lr_rf10_136548,0.9223946784922394,
+different seed,Logistic Regression,main_lr_rf10_2184,main_lr_rf10_136548,0.9223946784922394,
+different seed,Logistic Regression,main_lr_rf20_425828,main_lr_rf20_142707,0.8978042273753334,0.837465564738292
+different seed,Logistic Regression,main_lr_rf20_425828,main_lr_rf20_692819,0.960051987140023,0.837465564738292
+different seed,Logistic Regression,main_lr_rf20_425828,main_lr_rf20_2184,0.898625076954648,0.8071625344352618
+different seed,Logistic Regression,main_lr_rf20_425828,main_lr_rf20_136548,0.9351528832341471,0.8567493112947658
+different seed,Logistic Regression,main_lr_rf20_142707,main_lr_rf20_692819,0.9180518503317597,0.8842975206611571
+different seed,Logistic Regression,main_lr_rf20_142707,main_lr_rf20_2184,0.8885012654764346,0.8567493112947658
+different seed,Logistic Regression,main_lr_rf20_142707,main_lr_rf20_136548,0.8939735960051984,0.8450942996397542
+different seed,Logistic Regression,main_lr_rf20_692819,main_lr_rf20_2184,0.9262603461249057,0.8732782369146005
+different seed,Logistic Regression,main_lr_rf20_692819,main_lr_rf20_136548,0.9398043641835966,0.8567493112947658
+different seed,Logistic Regression,main_lr_rf20_2184,main_lr_rf20_136548,0.9607360284561186,0.9173553719008265
+different seed,Logistic Regression,main_lr_rf40_425828,main_lr_rf40_142707,0.9145498899674166,0.8120364484000848
+different seed,Logistic Regression,main_lr_rf40_425828,main_lr_rf40_692819,0.94324365819956,0.837465564738292
+different seed,Logistic Regression,main_lr_rf40_425828,main_lr_rf40_2184,0.8569003834800604,0.7961432506887053
+different seed,Logistic Regression,main_lr_rf40_425828,main_lr_rf40_136548,0.932172162609393,0.8313201949565585
+different seed,Logistic Regression,main_lr_rf40_142707,main_lr_rf40_692819,0.9106262474624269,0.7541852087306633
+different seed,Logistic Regression,main_lr_rf40_142707,main_lr_rf40_2184,0.8295555839514929,0.7122271667726213
+different seed,Logistic Regression,main_lr_rf40_142707,main_lr_rf40_136548,0.8913833398727374,0.7274240910604547
+different seed,Logistic Regression,main_lr_rf40_692819,main_lr_rf40_2184,0.8950943985421081,0.7452850180122909
+different seed,Logistic Regression,main_lr_rf40_692819,main_lr_rf40_136548,0.9301250447807026,0.7382920110192838
+different seed,Logistic Regression,main_lr_rf40_2184,main_lr_rf40_136548,0.8978919950004273,0.7851239669421488
+different seed,Logistic Regression,main_lr_all_425828,main_lr_all_142707,0.9250923580152357,0.7844882390336935
+different seed,Logistic Regression,main_lr_all_425828,main_lr_all_692819,0.940402076500586,0.79550752278025
+different seed,Logistic Regression,main_lr_all_425828,main_lr_all_2184,0.882136778502293,0.7425301970756517
+different seed,Logistic Regression,main_lr_all_425828,main_lr_all_136548,0.9290332576139448,0.7768595041322314
+different seed,Logistic Regression,main_lr_all_142707,main_lr_all_692819,0.9091105481254543,0.7817334180970544
+different seed,Logistic Regression,main_lr_all_142707,main_lr_all_2184,0.8697115177297176,0.6963339690612418
+different seed,Logistic Regression,main_lr_all_142707,main_lr_all_136548,0.9136362545306163,0.723882178427633
+different seed,Logistic Regression,main_lr_all_692819,main_lr_all_2184,0.888932047565482,0.728756092392456
+different seed,Logistic Regression,main_lr_all_692819,main_lr_all_136548,0.9337073478356696,0.7548209366391184
+different seed,Logistic Regression,main_lr_all_2184,main_lr_all_136548,0.9043599705830636,0.7584233947870312
+different seed,Random Forest,main_rf_anova10_425828,main_rf_anova10_142707,0.8931129476584022,
+different seed,Random Forest,main_rf_anova10_425828,main_rf_anova10_692819,0.9140495867768595,
+different seed,Random Forest,main_rf_anova10_425828,main_rf_anova10_2184,0.8765840220385676,
+different seed,Random Forest,main_rf_anova10_425828,main_rf_anova10_136548,0.8743801652892561,
+different seed,Random Forest,main_rf_anova10_142707,main_rf_anova10_692819,0.921763085399449,
+different seed,Random Forest,main_rf_anova10_142707,main_rf_anova10_2184,0.8986225895316804,
+different seed,Random Forest,main_rf_anova10_142707,main_rf_anova10_136548,0.8986225895316804,
+different seed,Random Forest,main_rf_anova10_692819,main_rf_anova10_2184,0.862258953168044,
+different seed,Random Forest,main_rf_anova10_692819,main_rf_anova10_136548,0.899724517906336,
+different seed,Random Forest,main_rf_anova10_2184,main_rf_anova10_136548,0.9140495867768593,
+different seed,Random Forest,main_rf_anova20_425828,main_rf_anova20_142707,0.9371155160628845,0.7563043017588473
+different seed,Random Forest,main_rf_anova20_425828,main_rf_anova20_692819,0.9133287764866712,0.8092816274634458
+different seed,Random Forest,main_rf_anova20_425828,main_rf_anova20_2184,0.8991114149008884,0.7749523204068659
+different seed,Random Forest,main_rf_anova20_425828,main_rf_anova20_136548,0.9127819548872179,0.7535494808222082
+different seed,Random Forest,main_rf_anova20_142707,main_rf_anova20_692819,0.9182501708817498,0.7679593134138589
+different seed,Random Forest,main_rf_anova20_142707,main_rf_anova20_2184,0.9181134654818865,0.8071625344352618
+different seed,Random Forest,main_rf_anova20_142707,main_rf_anova20_136548,0.9295967190704032,0.8567493112947658
+different seed,Random Forest,main_rf_anova20_692819,main_rf_anova20_2184,0.9390293916609707,0.8071625344352618
+different seed,Random Forest,main_rf_anova20_692819,main_rf_anova20_136548,0.910047846889952,0.7679593134138588
+different seed,Random Forest,main_rf_anova20_2184,main_rf_anova20_136548,0.9194805194805195,0.7679593134138588
+different seed,Random Forest,main_rf_anova40_425828,main_rf_anova40_142707,0.9329865256694526,0.6778978597160417
+different seed,Random Forest,main_rf_anova40_425828,main_rf_anova40_692819,0.9188640627665019,0.6297339024611751
+different seed,Random Forest,main_rf_anova40_425828,main_rf_anova40_2184,0.9159645232815966,0.6475948294130113
+different seed,Random Forest,main_rf_anova40_425828,main_rf_anova40_136548,0.9345386320996077,0.6541337450428361
+different seed,Random Forest,main_rf_anova40_142707,main_rf_anova40_692819,0.921166638239809,0.6397239124511852
+different seed,Random Forest,main_rf_anova40_142707,main_rf_anova40_2184,0.9409005628517825,0.7260012714558169
+different seed,Random Forest,main_rf_anova40_142707,main_rf_anova40_136548,0.9430155210643015,0.6674537583628493
+different seed,Random Forest,main_rf_anova40_692819,main_rf_anova40_2184,0.9077434760361591,0.5907728635001362
+different seed,Random Forest,main_rf_anova40_692819,main_rf_anova40_136548,0.9131502643697768,0.5644035109275752
+different seed,Random Forest,main_rf_anova40_2184,main_rf_anova40_136548,0.9255500596964013,0.6376048194230012
+different seed,Random Forest,main_rf_rfe10_425828,main_rf_rfe10_142707,0.940495867768595,
+different seed,Random Forest,main_rf_rfe10_425828,main_rf_rfe10_692819,0.9614325068870524,
+different seed,Random Forest,main_rf_rfe10_425828,main_rf_rfe10_2184,0.9724517906336089,
+different seed,Random Forest,main_rf_rfe10_425828,main_rf_rfe10_136548,0.9603305785123968,
+different seed,Random Forest,main_rf_rfe10_142707,main_rf_rfe10_692819,0.9603305785123966,
+different seed,Random Forest,main_rf_rfe10_142707,main_rf_rfe10_2184,0.9515151515151515,
+different seed,Random Forest,main_rf_rfe10_142707,main_rf_rfe10_136548,0.9438016528925619,
+different seed,Random Forest,main_rf_rfe10_692819,main_rf_rfe10_2184,0.9581267217630853,
+different seed,Random Forest,main_rf_rfe10_692819,main_rf_rfe10_136548,0.9570247933884299,
+different seed,Random Forest,main_rf_rfe10_2184,main_rf_rfe10_136548,0.9537190082644629,
+different seed,Random Forest,main_rf_rfe20_425828,main_rf_rfe20_142707,0.9241285030758715,0.8037719855901674
+different seed,Random Forest,main_rf_rfe20_425828,main_rf_rfe20_692819,0.9029391660970607,0.7921169739351558
+different seed,Random Forest,main_rf_rfe20_425828,main_rf_rfe20_2184,0.9420369104579631,0.8429752066115703
+different seed,Random Forest,main_rf_rfe20_425828,main_rf_rfe20_136548,0.9444976076555025,0.8099173553719008
+different seed,Random Forest,main_rf_rfe20_142707,main_rf_rfe20_692819,0.916473000683527,0.8292011019283746
+different seed,Random Forest,main_rf_rfe20_142707,main_rf_rfe20_2184,0.9301435406698563,0.7872430599703327
+different seed,Random Forest,main_rf_rfe20_142707,main_rf_rfe20_136548,0.9208475734791524,0.7541852087306633
+different seed,Random Forest,main_rf_rfe20_692819,main_rf_rfe20_2184,0.9127819548872179,0.775588048315321
+different seed,Random Forest,main_rf_rfe20_692819,main_rf_rfe20_136548,0.9271360218728639,0.7266369993642722
+different seed,Random Forest,main_rf_rfe20_2184,main_rf_rfe20_136548,0.9375256322624744,0.7535494808222082
+different seed,Random Forest,main_rf_rfe40_425828,main_rf_rfe40_142707,0.8823810336005459,0.5572306481397391
+different seed,Random Forest,main_rf_rfe40_425828,main_rf_rfe40_692819,0.8705782022855196,0.5540217358399177
+different seed,Random Forest,main_rf_rfe40_425828,main_rf_rfe40_2184,0.8779464438001024,0.6005206914297823
+different seed,Random Forest,main_rf_rfe40_425828,main_rf_rfe40_136548,0.903018932287225,0.5784215784215785
+different seed,Random Forest,main_rf_rfe40_142707,main_rf_rfe40_692819,0.9089715162885897,0.6651530287893924
+different seed,Random Forest,main_rf_rfe40_142707,main_rf_rfe40_2184,0.8698106771277504,0.5888656797747707
+different seed,Random Forest,main_rf_rfe40_142707,main_rf_rfe40_136548,0.8990448575814433,0.5464535464535465
+different seed,Random Forest,main_rf_rfe40_692819,main_rf_rfe40_2184,0.9039058502473138,0.639269821088003
+different seed,Random Forest,main_rf_rfe40_692819,main_rf_rfe40_136548,0.8986184547160158,0.6059697877879695
+different seed,Random Forest,main_rf_rfe40_2184,main_rf_rfe40_136548,0.8727102166126557,0.5788756697847607
+different seed,Random Forest,main_rf_rf10_425828,main_rf_rf10_142707,0.9129476584022039,
+different seed,Random Forest,main_rf_rf10_425828,main_rf_rf10_692819,0.8754820936639117,
+different seed,Random Forest,main_rf_rf10_425828,main_rf_rf10_2184,0.918457300275482,
+different seed,Random Forest,main_rf_rf10_425828,main_rf_rf10_136548,0.8898071625344351,
+different seed,Random Forest,main_rf_rf10_142707,main_rf_rf10_692819,0.9129476584022037,
+different seed,Random Forest,main_rf_rf10_142707,main_rf_rf10_2184,0.9074380165289255,
+different seed,Random Forest,main_rf_rf10_142707,main_rf_rf10_136548,0.9041322314049587,
+different seed,Random Forest,main_rf_rf10_692819,main_rf_rf10_2184,0.8887052341597795,
+different seed,Random Forest,main_rf_rf10_692819,main_rf_rf10_136548,0.884297520661157,
+different seed,Random Forest,main_rf_rf10_2184,main_rf_rf10_136548,0.8831955922865012,
+different seed,Random Forest,main_rf_rf20_425828,main_rf_rf20_142707,0.8591934381408065,0.728756092392456
+different seed,Random Forest,main_rf_rf20_425828,main_rf_rf20_692819,0.8151742993848256,0.688917143462598
+different seed,Random Forest,main_rf_rf20_425828,main_rf_rf20_2184,0.8669856459330144,0.7514303877940243
+different seed,Random Forest,main_rf_rf20_425828,main_rf_rf20_136548,0.8660287081339714,0.7217630853994491
+different seed,Random Forest,main_rf_rf20_142707,main_rf_rf20_692819,0.7751196172248803,0.6534980171343808
+different seed,Random Forest,main_rf_rf20_142707,main_rf_rf20_2184,0.7699248120300751,0.6276148094329913
+different seed,Random Forest,main_rf_rf20_142707,main_rf_rf20_136548,0.8380041011619958,0.6795628613810432
+different seed,Random Forest,main_rf_rf20_692819,main_rf_rf20_2184,0.7785372522214629,0.6806526806526806
+different seed,Random Forest,main_rf_rf20_692819,main_rf_rf20_136548,0.8430622009569376,0.7376562831108285
+different seed,Random Forest,main_rf_rf20_2184,main_rf_rf20_136548,0.8419685577580314,0.7658402203856749
+different seed,Random Forest,main_rf_rf40_425828,main_rf_rf40_142707,0.8076411393484565,0.644143735052826
+different seed,Random Forest,main_rf_rf40_425828,main_rf_rf40_692819,0.8167491045539826,0.6021856930947841
+different seed,Random Forest,main_rf_rf40_425828,main_rf_rf40_2184,0.8181477059525842,0.5369176278267187
+different seed,Random Forest,main_rf_rf40_425828,main_rf_rf40_136548,0.8153163909261472,0.5464535464535465
+different seed,Random Forest,main_rf_rf40_142707,main_rf_rf40_692819,0.8199044857581445,0.6038506947597857
+different seed,Random Forest,main_rf_rf40_142707,main_rf_rf40_2184,0.7937062937062938,0.6709048527230346
+different seed,Random Forest,main_rf_rf40_142707,main_rf_rf40_136548,0.7764625618284157,0.6059697877879696
+different seed,Random Forest,main_rf_rf40_692819,main_rf_rf40_2184,0.8178748081187106,0.5867465867465866
+different seed,Random Forest,main_rf_rf40_692819,main_rf_rf40_136548,0.816970834044005,0.6513789241061968
+different seed,Random Forest,main_rf_rf40_2184,main_rf_rf40_136548,0.7871396895787139,0.5417915417915418
+different seed,Random Forest,main_rf_all_425828,main_rf_all_142707,0.9232430046613316,0.5455756364847274
+different seed,Random Forest,main_rf_all_425828,main_rf_all_692819,0.9263824030026622,0.6475948294130112
+different seed,Random Forest,main_rf_all_425828,main_rf_all_2184,0.9266049840701786,0.5818726727817637
+different seed,Random Forest,main_rf_all_425828,main_rf_all_136548,0.9142230917702752,0.592195683104774
+different seed,Random Forest,main_rf_all_142707,main_rf_all_692819,0.9261976525202275,0.592195683104774
+different seed,Random Forest,main_rf_all_142707,main_rf_all_2184,0.9234612510395016,0.5839917658099476
+different seed,Random Forest,main_rf_all_142707,main_rf_all_136548,0.92725218815946,0.6005206914297824
+different seed,Random Forest,main_rf_all_692819,main_rf_all_2184,0.9310173264085889,0.6259498077679896
+different seed,Random Forest,main_rf_all_692819,main_rf_all_136548,0.9254741962976243,0.6270396270396269
+different seed,Random Forest,main_rf_all_2184,main_rf_all_136548,0.926395106893679,0.4931734931734931
+different seed,XGBoost,main_xgb_anova10_425828,main_xgb_anova10_142707,0.8060606060606061,
+different seed,XGBoost,main_xgb_anova10_425828,main_xgb_anova10_692819,0.8820936639118456,
+different seed,XGBoost,main_xgb_anova10_425828,main_xgb_anova10_2184,0.8137741046831954,
+different seed,XGBoost,main_xgb_anova10_425828,main_xgb_anova10_136548,0.884297520661157,
+different seed,XGBoost,main_xgb_anova10_142707,main_xgb_anova10_692819,0.768595041322314,
+different seed,XGBoost,main_xgb_anova10_142707,main_xgb_anova10_2184,0.877685950413223,
+different seed,XGBoost,main_xgb_anova10_142707,main_xgb_anova10_136548,0.7597796143250687,
+different seed,XGBoost,main_xgb_anova10_692819,main_xgb_anova10_2184,0.7807162534435261,
+different seed,XGBoost,main_xgb_anova10_692819,main_xgb_anova10_136548,0.8236914600550964,
+different seed,XGBoost,main_xgb_anova10_2184,main_xgb_anova10_136548,0.7862258953168044,
+different seed,XGBoost,main_xgb_anova20_425828,main_xgb_anova20_142707,0.9111821041115391,0.7611782157236703
+different seed,XGBoost,main_xgb_anova20_425828,main_xgb_anova20_692819,0.9075901834815882,0.7679593134138588
+different seed,XGBoost,main_xgb_anova20_425828,main_xgb_anova20_2184,0.9199709176199405,0.7844882390336937
+different seed,XGBoost,main_xgb_anova20_425828,main_xgb_anova20_136548,0.9163843531395846,0.8126721763085399
+different seed,XGBoost,main_xgb_anova20_142707,main_xgb_anova20_692819,0.9169376867961284,0.7796143250688705
+different seed,XGBoost,main_xgb_anova20_142707,main_xgb_anova20_2184,0.9128305944775996,0.8126721763085399
+different seed,XGBoost,main_xgb_anova20_142707,main_xgb_anova20_136548,0.922445951997257,0.8031362576817123
+different seed,XGBoost,main_xgb_anova20_692819,main_xgb_anova20_2184,0.9076129822460536,0.8120364484000848
+different seed,XGBoost,main_xgb_anova20_692819,main_xgb_anova20_136548,0.9305057503895882,0.8264462809917356
+different seed,XGBoost,main_xgb_anova20_2184,main_xgb_anova20_136548,0.9353630826018232,0.8870523415977961
+different seed,XGBoost,main_xgb_anova40_425828,main_xgb_anova40_142707,0.8673367821902236,0.6238307147398057
+different seed,XGBoost,main_xgb_anova40_425828,main_xgb_anova40_692819,0.8799520783981489,0.6592498410680229
+different seed,XGBoost,main_xgb_anova40_425828,main_xgb_anova40_2184,0.8405964834409687,0.6142947961129779
+different seed,XGBoost,main_xgb_anova40_425828,main_xgb_anova40_136548,0.8971121175835886,0.7149819877092605
+different seed,XGBoost,main_xgb_anova40_142707,main_xgb_anova40_692819,0.8711277259392003,0.6543759271031999
+different seed,XGBoost,main_xgb_anova40_142707,main_xgb_anova40_2184,0.8790660676920794,0.6609148427330246
+different seed,XGBoost,main_xgb_anova40_142707,main_xgb_anova40_136548,0.8654885927384153,0.6238307147398056
+different seed,XGBoost,main_xgb_anova40_692819,main_xgb_anova40_2184,0.8580260710841293,0.6776859504132232
+different seed,XGBoost,main_xgb_anova40_692819,main_xgb_anova40_136548,0.8907845650218404,0.6800169527442255
+different seed,XGBoost,main_xgb_anova40_2184,main_xgb_anova40_136548,0.8444339213398688,0.6838010474374111
+different seed,XGBoost,main_xgb_rfe10_425828,main_xgb_rfe10_142707,0.8820936639118456,
+different seed,XGBoost,main_xgb_rfe10_425828,main_xgb_rfe10_692819,0.8699724517906336,
+different seed,XGBoost,main_xgb_rfe10_425828,main_xgb_rfe10_2184,0.9041322314049587,
+different seed,XGBoost,main_xgb_rfe10_425828,main_xgb_rfe10_136548,0.9008264462809916,
+different seed,XGBoost,main_xgb_rfe10_142707,main_xgb_rfe10_692819,0.8534435261707988,
+different seed,XGBoost,main_xgb_rfe10_142707,main_xgb_rfe10_2184,0.8765840220385673,
+different seed,XGBoost,main_xgb_rfe10_142707,main_xgb_rfe10_136548,0.8567493112947658,
+different seed,XGBoost,main_xgb_rfe10_692819,main_xgb_rfe10_2184,0.890909090909091,
+different seed,XGBoost,main_xgb_rfe10_692819,main_xgb_rfe10_136548,0.9206611570247933,
+different seed,XGBoost,main_xgb_rfe10_2184,main_xgb_rfe10_136548,0.9030303030303028,
+different seed,XGBoost,main_xgb_rfe20_425828,main_xgb_rfe20_142707,0.9100820791180303,0.8071625344352618
+different seed,XGBoost,main_xgb_rfe20_425828,main_xgb_rfe20_692819,0.8944359009755094,0.7382920110192838
+different seed,XGBoost,main_xgb_rfe20_425828,main_xgb_rfe20_2184,0.8870043421689174,0.7872430599703328
+different seed,XGBoost,main_xgb_rfe20_425828,main_xgb_rfe20_136548,0.8815801893487218,0.7514303877940243
+different seed,XGBoost,main_xgb_rfe20_142707,main_xgb_rfe20_692819,0.8687375536712193,0.7679593134138588
+different seed,XGBoost,main_xgb_rfe20_142707,main_xgb_rfe20_2184,0.8876757206199468,0.7768595041322314
+different seed,XGBoost,main_xgb_rfe20_142707,main_xgb_rfe20_136548,0.8808454855190099,0.765840220385675
+different seed,XGBoost,main_xgb_rfe20_692819,main_xgb_rfe20_2184,0.8828488861882353,0.7961432506887053
+different seed,XGBoost,main_xgb_rfe20_692819,main_xgb_rfe20_136548,0.8990811306122541,0.7768595041322314
+different seed,XGBoost,main_xgb_rfe20_2184,main_xgb_rfe20_136548,0.8978740790505587,0.793388429752066
+different seed,XGBoost,main_xgb_rfe40_425828,main_xgb_rfe40_142707,0.8761228617812205,0.6617019344292072
+different seed,XGBoost,main_xgb_rfe40_425828,main_xgb_rfe40_692819,0.8363012820160253,0.6681500317863954
+different seed,XGBoost,main_xgb_rfe40_425828,main_xgb_rfe40_2184,0.8567338217251826,0.7071110707474345
+different seed,XGBoost,main_xgb_rfe40_425828,main_xgb_rfe40_136548,0.8537277091231595,0.6465050101413738
+different seed,XGBoost,main_xgb_rfe40_142707,main_xgb_rfe40_692819,0.8452284724730716,0.6430539157811886
+different seed,XGBoost,main_xgb_rfe40_142707,main_xgb_rfe40_2184,0.8893620958322185,0.6895528713710533
+different seed,XGBoost,main_xgb_rfe40_142707,main_xgb_rfe40_136548,0.8374275570014085,0.6148699785063422
+different seed,XGBoost,main_xgb_rfe40_692819,main_xgb_rfe40_2184,0.8409507617638987,0.6402990948445495
+different seed,XGBoost,main_xgb_rfe40_692819,main_xgb_rfe40_136548,0.8499138080854994,0.7019949747222474
+different seed,XGBoost,main_xgb_rfe40_2184,main_xgb_rfe40_136548,0.8484706069810902,0.6132049768413406
+different seed,XGBoost,main_xgb_rf10_425828,main_xgb_rf10_142707,0.8765840220385673,
+different seed,XGBoost,main_xgb_rf10_425828,main_xgb_rf10_692819,0.8597557146340583,
+different seed,XGBoost,main_xgb_rf10_425828,main_xgb_rf10_2184,0.9063360881542697,
+different seed,XGBoost,main_xgb_rf10_425828,main_xgb_rf10_136548,0.8413223140495867,
+different seed,XGBoost,main_xgb_rf10_142707,main_xgb_rf10_692819,0.8746300704758919,
+different seed,XGBoost,main_xgb_rf10_142707,main_xgb_rf10_2184,0.921763085399449,
+different seed,XGBoost,main_xgb_rf10_142707,main_xgb_rf10_136548,0.8523415977961432,
+different seed,XGBoost,main_xgb_rf10_692819,main_xgb_rf10_2184,0.9176153403835682,
+different seed,XGBoost,main_xgb_rf10_692819,main_xgb_rf10_136548,0.8546880179069581,
+different seed,XGBoost,main_xgb_rf10_2184,main_xgb_rf10_136548,0.9019283746556472,
+different seed,XGBoost,main_xgb_rf20_425828,main_xgb_rf20_142707,0.8586562630227106,0.7071110707474344
+different seed,XGBoost,main_xgb_rf20_425828,main_xgb_rf20_692819,0.8226753899685495,0.7098658916840734
+different seed,XGBoost,main_xgb_rf20_425828,main_xgb_rf20_2184,0.8316107550343254,0.6798050434414071
+different seed,XGBoost,main_xgb_rf20_425828,main_xgb_rf20_136548,0.8389740923969851,0.6744467653558563
+different seed,XGBoost,main_xgb_rf20_142707,main_xgb_rf20_692819,0.8516991929004442,0.7452850180122907
+different seed,XGBoost,main_xgb_rf20_142707,main_xgb_rf20_2184,0.8724486973108501,0.7376562831108285
+different seed,XGBoost,main_xgb_rf20_142707,main_xgb_rf20_136548,0.8612431392153712,0.735749099385463
+different seed,XGBoost,main_xgb_rf20_692819,main_xgb_rf20_2184,0.8507749826322368,0.7260012714558169
+different seed,XGBoost,main_xgb_rf20_692819,main_xgb_rf20_136548,0.8564444959064392,0.7404111040474678
+different seed,XGBoost,main_xgb_rf20_2184,main_xgb_rf20_136548,0.8416372852368789,0.6709048527230346
+different seed,XGBoost,main_xgb_rf40_425828,main_xgb_rf40_142707,0.8298727382712088,0.6716919444192172
+different seed,XGBoost,main_xgb_rf40_425828,main_xgb_rf40_692819,0.825386493386674,0.6475948294130113
+different seed,XGBoost,main_xgb_rf40_425828,main_xgb_rf40_2184,0.7926027130950111,0.6329428147609965
+different seed,XGBoost,main_xgb_rf40_425828,main_xgb_rf40_136548,0.8121931010616514,0.6590076590076591
+different seed,XGBoost,main_xgb_rf40_142707,main_xgb_rf40_692819,0.8239772976085735,0.6376048194230013
+different seed,XGBoost,main_xgb_rf40_142707,main_xgb_rf40_2184,0.8559310974132228,0.6778978597160416
+different seed,XGBoost,main_xgb_rf40_142707,main_xgb_rf40_136548,0.8364945883449022,0.6641237550328459
+different seed,XGBoost,main_xgb_rf40_692819,main_xgb_rf40_2184,0.8125866039858457,0.6351451578724306
+different seed,XGBoost,main_xgb_rf40_692819,main_xgb_rf40_136548,0.8500307326934057,0.6524687433778342
+different seed,XGBoost,main_xgb_rf40_2184,main_xgb_rf40_136548,0.8103811670331108,0.595192686101777
+different seed,XGBoost,main_xgb_all_425828,main_xgb_all_142707,0.8755721489111334,0.6958478241900702
+different seed,XGBoost,main_xgb_all_425828,main_xgb_all_692819,0.8744322817312298,0.6838842975206613
+different seed,XGBoost,main_xgb_all_425828,main_xgb_all_2184,0.8533508864859112,0.6416840735022554
+different seed,XGBoost,main_xgb_all_425828,main_xgb_all_136548,0.8709843695981369,0.7208851754306299
+different seed,XGBoost,main_xgb_all_142707,main_xgb_all_692819,0.8532494306333969,0.6698150334513971
+different seed,XGBoost,main_xgb_all_142707,main_xgb_all_2184,0.8630870666624539,0.6933369660642389
+different seed,XGBoost,main_xgb_all_142707,main_xgb_all_136548,0.8521990949612779,0.6562528380710199
+different seed,XGBoost,main_xgb_all_692819,main_xgb_all_2184,0.8352164045246419,0.6808872945236583
+different seed,XGBoost,main_xgb_all_692819,main_xgb_all_136548,0.8850682645083615,0.7171010807374444
+different seed,XGBoost,main_xgb_all_2184,main_xgb_all_136548,0.8472421871613162,0.6700269427542155
+different family,DT vs RF,main_dt_anova10_2184,main_rf_anova10_2184,0.35867768595041316,
+different family,DT vs XGB,main_dt_anova10_2184,main_xgb_anova10_2184,0.4082644628099173,
+different family,DT vs LR,main_dt_anova10_2184,main_lr_anova10_2184,-0.12066115702479335,
+different family,RF vs XGB,main_rf_anova10_2184,main_xgb_anova10_2184,0.49421487603305797,
+different family,LR vs RF,main_rf_anova10_2184,main_lr_anova10_2184,0.1636363636363636,
+different family,LR vs XGB,main_xgb_anova10_2184,main_lr_anova10_2184,0.05454545454545456,
+different family,DT vs RF,main_dt_anova10_136548,main_rf_anova10_136548,0.5041322314049586,
+different family,DT vs XGB,main_dt_anova10_136548,main_xgb_anova10_136548,0.31349862258953165,
+different family,DT vs LR,main_dt_anova10_136548,main_lr_anova10_136548,-0.04903581267217631,
+different family,RF vs XGB,main_rf_anova10_136548,main_xgb_anova10_136548,0.4082644628099174,
+different family,LR vs RF,main_rf_anova10_136548,main_lr_anova10_136548,0.10633608815426993,
+different family,LR vs XGB,main_xgb_anova10_136548,main_lr_anova10_136548,0.12837465564738293,
+different family,DT vs RF,main_dt_anova10_142707,main_rf_anova10_142707,0.5537190082644629,
+different family,DT vs XGB,main_dt_anova10_142707,main_xgb_anova10_142707,0.2473829201101928,
+different family,DT vs LR,main_dt_anova10_142707,main_lr_anova10_142707,-0.08760330578512396,
+different family,RF vs XGB,main_rf_anova10_142707,main_xgb_anova10_142707,0.40165289256198344,
+different family,LR vs RF,main_rf_anova10_142707,main_lr_anova10_142707,0.09090909090909088,
+different family,LR vs XGB,main_xgb_anova10_142707,main_lr_anova10_142707,0.04242424242424241,
+different family,DT vs RF,main_dt_anova10_425828,main_rf_anova10_425828,0.5504132231404958,
+different family,DT vs XGB,main_dt_anova10_425828,main_xgb_anova10_425828,0.3399449035812672,
+different family,DT vs LR,main_dt_anova10_425828,main_lr_anova10_425828,-0.058953168044077124,
+different family,RF vs XGB,main_rf_anova10_425828,main_xgb_anova10_425828,0.4258953168044076,
+different family,LR vs RF,main_rf_anova10_425828,main_lr_anova10_425828,0.07988980716253441,
+different family,LR vs XGB,main_xgb_anova10_425828,main_lr_anova10_425828,0.10964187327823689,
+different family,DT vs RF,main_dt_anova10_692819,main_rf_anova10_692819,0.518457300275482,
+different family,DT vs XGB,main_dt_anova10_692819,main_xgb_anova10_692819,0.3851239669421487,
+different family,DT vs LR,main_dt_anova10_692819,main_lr_anova10_692819,0.002754820936639113,
+different family,RF vs XGB,main_rf_anova10_692819,main_xgb_anova10_692819,0.4457300275482093,
+different family,LR vs RF,main_rf_anova10_692819,main_lr_anova10_692819,0.05895316804407715,
+different family,LR vs XGB,main_xgb_anova10_692819,main_lr_anova10_692819,0.07548209366391183,
+different family,DT vs RF,main_dt_anova20_2184,main_rf_anova20_2184,0.5344819895012783,0.5214785214785214
+different family,DT vs XGB,main_dt_anova20_2184,main_xgb_anova20_2184,0.5473664871037472,0.5069475978566887
+different family,DT vs LR,main_dt_anova20_2184,main_lr_anova20_2184,0.14885242292582068,0.3376623376623376
+different family,RF vs XGB,main_rf_anova20_2184,main_xgb_anova20_2184,0.6381203562453024,0.5485726394817303
+different family,LR vs RF,main_rf_anova20_2184,main_lr_anova20_2184,0.31414900888585096,0.41416916416916416
+different family,LR vs XGB,main_xgb_anova20_2184,main_lr_anova20_2184,0.17255829155318445,0.3987678987678988
+different family,DT vs RF,main_dt_anova20_136548,main_rf_anova20_136548,0.6621873940357648,0.5634365634365635
+different family,DT vs XGB,main_dt_anova20_136548,main_xgb_anova20_136548,0.5658184747542665,0.5455756364847274
+different family,DT vs LR,main_dt_anova20_136548,main_lr_anova20_136548,0.20805352795008095,0.36413586413586413
+different family,RF vs XGB,main_rf_anova20_136548,main_xgb_anova20_136548,0.6545514503452726,0.5788756697847607
+different family,LR vs RF,main_rf_anova20_136548,main_lr_anova20_136548,0.32658920027341076,0.41913968384556616
+different family,LR vs XGB,main_xgb_anova20_136548,main_lr_anova20_136548,0.23365987783700823,0.3925241425241425
+different family,DT vs RF,main_dt_anova20_142707,main_rf_anova20_142707,0.6227146304584424,0.5788756697847606
+different family,DT vs XGB,main_dt_anova20_142707,main_xgb_anova20_142707,0.5117812358032995,0.5602276511367421
+different family,DT vs LR,main_dt_anova20_142707,main_lr_anova20_142707,0.24450744896369603,0.38877788877788877
+different family,RF vs XGB,main_rf_anova20_142707,main_xgb_anova20_142707,0.6420689636367611,0.6142947961129779
+different family,LR vs RF,main_rf_anova20_142707,main_lr_anova20_142707,0.32604237867395763,0.41633366633366625
+different family,LR vs XGB,main_xgb_anova20_142707,main_lr_anova20_142707,0.17544014653883985,0.3596158743217566
+different family,DT vs RF,main_dt_anova20_425828,main_rf_anova20_425828,0.6417667466739446,0.6238307147398057
+different family,DT vs XGB,main_dt_anova20_425828,main_xgb_anova20_425828,0.5063539872330076,0.5337087155268974
+different family,DT vs LR,main_dt_anova20_425828,main_lr_anova20_425828,0.2512168926343801,0.4017649017649017
+different family,RF vs XGB,main_rf_anova20_425828,main_xgb_anova20_425828,0.6200217700676456,0.557230648139739
+different family,LR vs RF,main_rf_anova20_425828,main_lr_anova20_425828,0.3062200956937799,0.383116883116883
+different family,LR vs XGB,main_xgb_anova20_425828,main_lr_anova20_425828,0.20882081726735724,0.3914418914418914
+different family,DT vs RF,main_dt_anova20_692819,main_rf_anova20_692819,0.5854235819161953,0.5218115218115217
+different family,DT vs XGB,main_dt_anova20_692819,main_xgb_anova20_692819,0.5403465717766704,0.49828958919868016
+different family,DT vs LR,main_dt_anova20_692819,main_lr_anova20_692819,0.26779168866318553,0.3906926406926407
+different family,RF vs XGB,main_rf_anova20_692819,main_xgb_anova20_692819,0.6858872178836154,0.5788756697847607
+different family,LR vs RF,main_rf_anova20_692819,main_lr_anova20_692819,0.34477101845522895,0.41963918434506664
+different family,LR vs XGB,main_xgb_anova20_692819,main_lr_anova20_692819,0.2210453539458839,0.3955211455211455
+different family,DT vs RF,main_dt_anova40_2184,main_rf_anova40_2184,0.4807388976380835,0.3323098470157294
+different family,DT vs XGB,main_dt_anova40_2184,main_xgb_anova40_2184,0.3618913128303577,0.26898754839931305
+different family,DT vs LR,main_dt_anova40_2184,main_lr_anova40_2184,0.13600196196977735,0.17431613793842896
+different family,RF vs XGB,main_rf_anova40_2184,main_xgb_anova40_2184,0.5266109768143463,0.34467029358670226
+different family,LR vs RF,main_rf_anova40_2184,main_lr_anova40_2184,0.3231963158792428,0.20045992878810212
+different family,LR vs XGB,main_xgb_anova40_2184,main_lr_anova40_2184,0.19948193433452674,0.2152719141883228
+different family,DT vs RF,main_dt_anova40_136548,main_rf_anova40_136548,0.5206463125945805,0.35478736949325185
+different family,DT vs XGB,main_dt_anova40_136548,main_xgb_anova40_136548,0.39660510177072195,0.26459977930566164
+different family,DT vs LR,main_dt_anova40_136548,main_lr_anova40_136548,0.11768825722611935,0.18155236576289208
+different family,RF vs XGB,main_rf_anova40_136548,main_xgb_anova40_136548,0.5494813468302966,0.3566711066711067
+different family,LR vs RF,main_rf_anova40_136548,main_lr_anova40_136548,0.2844107112399796,0.19774369077774653
+different family,LR vs XGB,main_xgb_anova40_136548,main_lr_anova40_136548,0.19049452445099965,0.24365503777268485
+different family,DT vs RF,main_dt_anova40_142707,main_rf_anova40_142707,0.45720130361452843,0.31455309396485864
+different family,DT vs XGB,main_dt_anova40_142707,main_xgb_anova40_142707,0.3844319398760131,0.26820728291316526
+different family,DT vs LR,main_dt_anova40_142707,main_lr_anova40_142707,0.15689304489384395,0.1936268925433012
+different family,RF vs XGB,main_rf_anova40_142707,main_xgb_anova40_142707,0.5754303510426767,0.36591839533016
+different family,LR vs RF,main_rf_anova40_142707,main_lr_anova40_142707,0.3040764113934846,0.22167048637636874
+different family,LR vs XGB,main_xgb_anova40_142707,main_lr_anova40_142707,0.22767437318941483,0.24168152109328578
+different family,DT vs RF,main_dt_anova40_425828,main_rf_anova40_425828,0.4844603698661308,0.3203463203463203
+different family,DT vs XGB,main_dt_anova40_425828,main_xgb_anova40_425828,0.3606584379328735,0.2802818096935744
+different family,DT vs LR,main_dt_anova40_425828,main_lr_anova40_425828,0.15569836415019642,0.19001938893579762
+different family,RF vs XGB,main_rf_anova40_425828,main_xgb_anova40_425828,0.5891688148902102,0.39990891461479694
+different family,LR vs RF,main_rf_anova40_425828,main_lr_anova40_425828,0.298106771277503,0.216768525592055
+different family,LR vs XGB,main_xgb_anova40_425828,main_lr_anova40_425828,0.1992125081007722,0.22181903064256003
+different family,DT vs RF,main_dt_anova40_692819,main_rf_anova40_692819,0.49162540010309724,0.29940157881334356
+different family,DT vs XGB,main_dt_anova40_692819,main_xgb_anova40_692819,0.3616206117171013,0.236365199987491
+different family,DT vs LR,main_dt_anova40_692819,main_lr_anova40_692819,0.22117261584069928,0.25142178083354555
+different family,RF vs XGB,main_rf_anova40_692819,main_xgb_anova40_692819,0.5556078893112816,0.34548784548784545
+different family,LR vs RF,main_rf_anova40_692819,main_lr_anova40_692819,0.3311444652908068,0.23916142337194968
+different family,LR vs XGB,main_xgb_anova40_692819,main_lr_anova40_692819,0.22033015856601565,0.21226975638740345
+different family,DT vs RF,main_dt_rfe10_2184,main_rf_rfe10_2184,0.5950916387945803,
+different family,DT vs XGB,main_dt_rfe10_2184,main_xgb_rfe10_2184,0.36139896256669846,
+different family,DT vs LR,main_dt_rfe10_2184,main_lr_rfe10_2184,0.26220528225547796,
+different family,RF vs XGB,main_rf_rfe10_2184,main_xgb_rfe10_2184,0.4898071625344352,
+different family,LR vs RF,main_rf_rfe10_2184,main_lr_rfe10_2184,0.4457300275482093,
+different family,LR vs XGB,main_xgb_rfe10_2184,main_lr_rfe10_2184,0.2815426997245179,
+different family,DT vs RF,main_dt_rfe10_136548,main_rf_rfe10_136548,0.5085885841680942,
+different family,DT vs XGB,main_dt_rfe10_136548,main_xgb_rfe10_136548,0.40775710623904937,
+different family,DT vs LR,main_dt_rfe10_136548,main_lr_rfe10_136548,0.27044123239309464,
+different family,RF vs XGB,main_rf_rfe10_136548,main_xgb_rfe10_136548,0.4953168044077134,
+different family,LR vs RF,main_rf_rfe10_136548,main_lr_rfe10_136548,0.3785123966942148,
+different family,LR vs XGB,main_xgb_rfe10_136548,main_lr_rfe10_136548,0.29696969696969694,
+different family,DT vs RF,main_dt_rfe10_142707,main_rf_rfe10_142707,0.6269564523380474,
+different family,DT vs XGB,main_dt_rfe10_142707,main_xgb_rfe10_142707,0.3015066538760519,
+different family,DT vs LR,main_dt_rfe10_142707,main_lr_rfe10_142707,0.25827296044901693,
+different family,RF vs XGB,main_rf_rfe10_142707,main_xgb_rfe10_142707,0.443526170798898,
+different family,LR vs RF,main_rf_rfe10_142707,main_lr_rfe10_142707,0.3696969696969696,
+different family,LR vs XGB,main_xgb_rfe10_142707,main_lr_rfe10_142707,0.3575757575757575,
+different family,DT vs RF,main_dt_rfe10_425828,main_rf_rfe10_425828,0.579192604289275,
+different family,DT vs XGB,main_dt_rfe10_425828,main_xgb_rfe10_425828,0.33407474062326176,
+different family,DT vs LR,main_dt_rfe10_425828,main_lr_rfe10_425828,0.22930991761556543,
+different family,RF vs XGB,main_rf_rfe10_425828,main_xgb_rfe10_425828,0.5349862258953166,
+different family,LR vs RF,main_rf_rfe10_425828,main_lr_rfe10_425828,0.41157024793388425,
+different family,LR vs XGB,main_xgb_rfe10_425828,main_lr_rfe10_425828,0.3575757575757575,
+different family,DT vs RF,main_dt_rfe10_692819,main_rf_rfe10_692819,0.5692181257984025,
+different family,DT vs XGB,main_dt_rfe10_692819,main_xgb_rfe10_692819,0.35210804610292157,
+different family,DT vs LR,main_dt_rfe10_692819,main_lr_rfe10_692819,0.278754334467525,
+different family,RF vs XGB,main_rf_rfe10_692819,main_xgb_rfe10_692819,0.4732782369146005,
+different family,LR vs RF,main_rf_rfe10_692819,main_lr_rfe10_692819,0.4082644628099173,
+different family,LR vs XGB,main_xgb_rfe10_692819,main_lr_rfe10_692819,0.2584022038567493,
+different family,DT vs RF,main_dt_rfe20_2184,main_rf_rfe20_2184,0.4429371056181475,0.4715284715284715
+different family,DT vs XGB,main_dt_rfe20_2184,main_xgb_rfe20_2184,0.26707088600295437,0.43071144541732775
+different family,DT vs LR,main_dt_rfe20_2184,main_lr_rfe20_2184,0.2337018967373572,0.4276556776556776
+different family,RF vs XGB,main_rf_rfe20_2184,main_xgb_rfe20_2184,0.4325433837337234,0.4711954711954712
+different family,LR vs RF,main_rf_rfe20_2184,main_lr_rfe20_2184,0.30704032809295967,0.39635364635364634
+different family,LR vs XGB,main_xgb_rfe20_2184,main_lr_rfe20_2184,0.19727233801538768,0.3939393939393939
+different family,DT vs RF,main_dt_rfe20_136548,main_rf_rfe20_136548,0.5165467163691178,0.5567765567765568
+different family,DT vs XGB,main_dt_rfe20_136548,main_xgb_rfe20_136548,0.2420935118539689,0.3987678987678987
+different family,DT vs LR,main_dt_rfe20_136548,main_lr_rfe20_136548,0.24351491666514893,0.4566267066267066
+different family,RF vs XGB,main_rf_rfe20_136548,main_xgb_rfe20_136548,0.4490994815782374,0.47152847152847155
+different family,LR vs RF,main_rf_rfe20_136548,main_lr_rfe20_136548,0.28325358851674637,0.38145188145188147
+different family,LR vs XGB,main_xgb_rfe20_136548,main_lr_rfe20_136548,0.16522319698006893,0.4193306693306693
+different family,DT vs RF,main_dt_rfe20_142707,main_rf_rfe20_142707,0.46338659297887913,0.5148185148185148
+different family,DT vs XGB,main_dt_rfe20_142707,main_xgb_rfe20_142707,0.30915707076623655,0.42557442557442554
+different family,DT vs LR,main_dt_rfe20_142707,main_lr_rfe20_142707,0.23580543856093428,0.4852647352647352
+different family,RF vs XGB,main_rf_rfe20_142707,main_xgb_rfe20_142707,0.48868472819605346,0.5044955044955045
+different family,LR vs RF,main_rf_rfe20_142707,main_lr_rfe20_142707,0.29610389610389604,0.43177277268186354
+different family,LR vs XGB,main_xgb_rfe20_142707,main_lr_rfe20_142707,0.16302916986876037,0.3723531370590194
+different family,DT vs RF,main_dt_rfe20_425828,main_rf_rfe20_425828,0.43450095730511734,0.4715284715284715
+different family,DT vs XGB,main_dt_rfe20_425828,main_xgb_rfe20_425828,0.3439356670310216,0.4163336663336663
+different family,DT vs LR,main_dt_rfe20_425828,main_lr_rfe20_425828,0.24224048144580798,0.4566267066267066
+different family,RF vs XGB,main_rf_rfe20_425828,main_xgb_rfe20_425828,0.4964973644312481,0.5169376078466988
+different family,LR vs RF,main_rf_rfe20_425828,main_lr_rfe20_425828,0.27204374572795625,0.3963536463536464
+different family,LR vs XGB,main_xgb_rfe20_425828,main_lr_rfe20_425828,0.14006812901468615,0.3810111457170281
+different family,DT vs RF,main_dt_rfe20_692819,main_rf_rfe20_692819,0.4142207833065095,0.4612054612054612
+different family,DT vs XGB,main_dt_rfe20_692819,main_xgb_rfe20_692819,0.287622898600862,0.40259740259740256
+different family,DT vs LR,main_dt_rfe20_692819,main_lr_rfe20_692819,0.2064607664685803,0.4174159174159174
+different family,RF vs XGB,main_rf_rfe20_692819,main_xgb_rfe20_692819,0.4339096057891366,0.4485514485514485
+different family,LR vs RF,main_rf_rfe20_692819,main_lr_rfe20_692819,0.3312371838687628,0.42257742257742253
+different family,LR vs XGB,main_xgb_rfe20_692819,main_lr_rfe20_692819,0.16525773868100097,0.4082584082584082
+different family,DT vs RF,main_dt_rfe40_2184,main_rf_rfe40_2184,0.2554262619531053,0.26024955436720143
+different family,DT vs XGB,main_dt_rfe40_2184,main_xgb_rfe40_2184,0.1899439232829187,0.19685242518059853
+different family,DT vs LR,main_dt_rfe40_2184,main_lr_rfe40_2184,0.09807701149545656,0.20387644691050263
+different family,RF vs XGB,main_rf_rfe40_2184,main_xgb_rfe40_2184,0.3200285068022644,0.3210155857214681
+different family,LR vs RF,main_rf_rfe40_2184,main_lr_rfe40_2184,0.267802088913812,0.2341057635175282
+different family,LR vs XGB,main_xgb_rfe40_2184,main_lr_rfe40_2184,0.15573936149366455,0.22018504371445546
+different family,DT vs RF,main_dt_rfe40_136548,main_rf_rfe40_136548,0.2868615169597219,0.3116883116883117
+different family,DT vs XGB,main_dt_rfe40_136548,main_xgb_rfe40_136548,0.19183714078758074,0.21452919285736624
+different family,DT vs LR,main_dt_rfe40_136548,main_lr_rfe40_136548,0.1137613159006236,0.2184226162554336
+different family,RF vs XGB,main_rf_rfe40_136548,main_xgb_rfe40_136548,0.2984035955128862,0.26277480689245397
+different family,LR vs RF,main_rf_rfe40_136548,main_lr_rfe40_136548,0.2831410088452746,0.25375604787369493
+different family,LR vs XGB,main_xgb_rfe40_136548,main_lr_rfe40_136548,0.20959520978031315,0.19726678550207966
+different family,DT vs RF,main_dt_rfe40_142707,main_rf_rfe40_142707,0.2826281089000294,0.2775655716832187
+different family,DT vs XGB,main_dt_rfe40_142707,main_xgb_rfe40_142707,0.29485304273574475,0.20784470087875653
+different family,DT vs LR,main_dt_rfe40_142707,main_lr_rfe40_142707,0.19328547238767124,0.2573635514811985
+different family,RF vs XGB,main_rf_rfe40_142707,main_xgb_rfe40_142707,0.2972928356110243,0.2931578225695873
+different family,LR vs RF,main_rf_rfe40_142707,main_lr_rfe40_142707,0.21767349923938484,0.2296807080088814
+different family,LR vs XGB,main_xgb_rfe40_142707,main_lr_rfe40_142707,0.148088138489684,0.2191027926322044
+different family,DT vs RF,main_dt_rfe40_425828,main_rf_rfe40_425828,0.2900477593140916,0.3187923187923188
+different family,DT vs XGB,main_dt_rfe40_425828,main_xgb_rfe40_425828,0.27338991033776,0.24075296908114244
+different family,DT vs LR,main_dt_rfe40_425828,main_lr_rfe40_425828,0.13992580015054204,0.2280467210807768
+different family,RF vs XGB,main_rf_rfe40_425828,main_xgb_rfe40_425828,0.35115819052959696,0.30073358014534485
+different family,LR vs RF,main_rf_rfe40_425828,main_lr_rfe40_425828,0.29007496993302706,0.24781427722604193
+different family,LR vs XGB,main_xgb_rfe40_425828,main_lr_rfe40_425828,0.12535785655585,0.21241830065359474
+different family,DT vs RF,main_dt_rfe40_692819,main_rf_rfe40_692819,0.19697465960881064,0.267825311942959
+different family,DT vs XGB,main_dt_rfe40_692819,main_xgb_rfe40_692819,0.23083910651396,0.19952622197204237
+different family,DT vs LR,main_dt_rfe40_692819,main_lr_rfe40_692819,0.22362936589447233,0.26024955436720143
+different family,RF vs XGB,main_rf_rfe40_692819,main_xgb_rfe40_692819,0.3427015661407155,0.26538004479180954
+different family,LR vs RF,main_rf_rfe40_692819,main_lr_rfe40_692819,0.26349905019202235,0.1823263595709416
+different family,LR vs XGB,main_xgb_rfe40_692819,main_lr_rfe40_692819,0.1538432831325525,0.2064765300059417
+different family,DT vs RF,main_dt_rf10_2184,main_rf_rf10_2184,0.40841330929241193,
+different family,DT vs XGB,main_dt_rf10_2184,main_xgb_rf10_2184,0.37874038202253646,
+different family,DT vs LR,main_dt_rf10_2184,main_lr_rf10_2184,0.19527113058942433,
+different family,RF vs XGB,main_rf_rf10_2184,main_xgb_rf10_2184,0.4831955922865012,
+different family,LR vs RF,main_rf_rf10_2184,main_lr_rf10_2184,0.24260957606868036,
+different family,LR vs XGB,main_xgb_rf10_2184,main_lr_rf10_2184,0.20281939502780338,
+different family,DT vs RF,main_dt_rf10_136548,main_rf_rf10_136548,0.5111451364453246,
+different family,DT vs XGB,main_dt_rf10_136548,main_xgb_rf10_136548,0.38453220991380516,
+different family,DT vs LR,main_dt_rf10_136548,main_lr_rf10_136548,0.18797995303874204,
+different family,RF vs XGB,main_rf_rf10_136548,main_xgb_rf10_136548,0.4699724517906336,
+different family,LR vs RF,main_rf_rf10_136548,main_lr_rf10_136548,0.2343199550184976,
+different family,LR vs XGB,main_xgb_rf10_136548,main_lr_rf10_136548,0.19287184976758412,
+different family,DT vs RF,main_dt_rf10_142707,main_rf_rf10_142707,0.5268306205059684,
+different family,DT vs XGB,main_dt_rf10_142707,main_xgb_rf10_142707,0.34629122646249716,
+different family,DT vs LR,main_dt_rf10_142707,main_lr_rf10_142707,0.1472004800513031,
+different family,RF vs XGB,main_rf_rf10_142707,main_xgb_rf10_142707,0.4192837465564738,
+different family,LR vs RF,main_rf_rf10_142707,main_lr_rf10_142707,0.21774071291813224,
+different family,LR vs XGB,main_xgb_rf10_142707,main_lr_rf10_142707,0.18845071854082002,
+different family,DT vs RF,main_dt_rf10_425828,main_rf_rf10_425828,0.34431703393747437,
+different family,DT vs XGB,main_dt_rf10_425828,main_xgb_rf10_425828,0.3238975569381809,
+different family,DT vs LR,main_dt_rf10_425828,main_lr_rf10_425828,0.17242411784380016,
+different family,RF vs XGB,main_rf_rf10_425828,main_xgb_rf10_425828,0.45234159779614325,
+different family,LR vs RF,main_rf_rf10_425828,main_lr_rf10_425828,0.3282689935872349,
+different family,LR vs XGB,main_xgb_rf10_425828,main_lr_rf10_425828,0.17795053187725526,
+different family,DT vs RF,main_dt_rf10_692819,main_rf_rf10_692819,0.2563684042228754,
+different family,DT vs XGB,main_dt_rf10_692819,main_xgb_rf10_692819,0.33712517962035066,
+different family,DT vs LR,main_dt_rf10_692819,main_lr_rf10_692819,0.16917649934145004,
+different family,RF vs XGB,main_rf_rf10_692819,main_xgb_rf10_692819,0.3896474083459918,
+different family,LR vs RF,main_rf_rf10_692819,main_lr_rf10_692819,0.1619239311802354,
+different family,LR vs XGB,main_xgb_rf10_692819,main_lr_rf10_692819,0.10259825524523372,
+different family,DT vs RF,main_dt_rf20_2184,main_rf_rf20_2184,0.25395980597484863,0.33791208791208793
+different family,DT vs XGB,main_dt_rf20_2184,main_xgb_rf20_2184,0.21530367237920733,0.3844488844488845
+different family,DT vs LR,main_dt_rf20_2184,main_lr_rf20_2184,0.06404240017706332,0.3738761238761239
+different family,RF vs XGB,main_rf_rf20_2184,main_xgb_rf20_2184,0.3573562253847761,0.4572094572094572
+different family,LR vs RF,main_rf_rf20_2184,main_lr_rf20_2184,0.24486308955814853,0.39965916436504667
+different family,LR vs XGB,main_xgb_rf20_2184,main_lr_rf20_2184,0.13002122410117745,0.3365800865800866
+different family,DT vs RF,main_dt_rf20_136548,main_rf_rf20_136548,0.347705431011051,0.45121545121545115
+different family,DT vs XGB,main_dt_rf20_136548,main_xgb_rf20_136548,0.2492767002667664,0.43551902642811735
+different family,DT vs LR,main_dt_rf20_136548,main_lr_rf20_136548,0.1688678619880328,0.40009990009990015
+different family,RF vs XGB,main_rf_rf20_136548,main_xgb_rf20_136548,0.3646385151148266,0.4485514485514485
+different family,LR vs RF,main_rf_rf20_136548,main_lr_rf20_136548,0.19788712124582017,0.364968364968365
+different family,LR vs XGB,main_xgb_rf20_136548,main_lr_rf20_136548,0.1132164607799999,0.3574513721572545
+different family,DT vs RF,main_dt_rf20_142707,main_rf_rf20_142707,0.2000209408455587,0.36719163189751425
+different family,DT vs XGB,main_dt_rf20_142707,main_xgb_rf20_142707,0.19148940360510022,0.3888366535425359
+different family,DT vs LR,main_dt_rf20_142707,main_lr_rf20_142707,0.024726229646065648,0.38145188145188147
+different family,RF vs XGB,main_rf_rf20_142707,main_xgb_rf20_142707,0.40864223206581074,0.47152847152847155
+different family,LR vs RF,main_rf_rf20_142707,main_lr_rf20_142707,0.2129303716515148,0.4349816849816849
+different family,LR vs XGB,main_xgb_rf20_142707,main_lr_rf20_142707,0.193633074122926,0.4003496503496503
+different family,DT vs RF,main_dt_rf20_425828,main_rf_rf20_425828,0.2674560992592576,0.38145188145188147
+different family,DT vs XGB,main_dt_rf20_425828,main_xgb_rf20_425828,0.2246685910403051,0.38120213120213114
+different family,DT vs LR,main_dt_rf20_425828,main_lr_rf20_425828,0.1436340804819494,0.3987678987678987
+different family,RF vs XGB,main_rf_rf20_425828,main_xgb_rf20_425828,0.3340572402403661,0.4338994338994339
+different family,LR vs RF,main_rf_rf20_425828,main_lr_rf20_425828,0.2481452532830274,0.4223864370923195
+different family,LR vs XGB,main_xgb_rf20_425828,main_lr_rf20_425828,0.11007870062746061,0.37279387279387277
+different family,DT vs RF,main_dt_rf20_692819,main_rf_rf20_692819,0.3218887774931323,0.4412254412254413
+different family,DT vs XGB,main_dt_rf20_692819,main_xgb_rf20_692819,0.3129370964563976,0.4658674658674659
+different family,DT vs LR,main_dt_rf20_692819,main_lr_rf20_692819,0.15869427833133862,0.4130869130869131
+different family,RF vs XGB,main_rf_rf20_692819,main_xgb_rf20_692819,0.3590597859264992,0.4412254412254412
+different family,LR vs RF,main_rf_rf20_692819,main_lr_rf20_692819,0.18106603215581607,0.3917748917748918
+different family,LR vs XGB,main_xgb_rf20_692819,main_lr_rf20_692819,0.15548989997098495,0.3658596305655129
+different family,DT vs RF,main_dt_rf40_2184,main_rf_rf40_2184,0.29444029080702033,0.26965028435616667
+different family,DT vs XGB,main_dt_rf40_2184,main_xgb_rf40_2184,0.27633661142851734,0.20621071395065202
+different family,DT vs LR,main_dt_rf40_2184,main_lr_rf40_2184,0.11912320506235817,0.17739312630953497
+different family,RF vs XGB,main_rf_rf40_2184,main_xgb_rf40_2184,0.29392565544731364,0.3267076061193708
+different family,LR vs RF,main_rf_rf40_2184,main_lr_rf40_2184,0.2609707945849702,0.2488540870893812
+different family,LR vs XGB,main_xgb_rf40_2184,main_lr_rf40_2184,0.12587104635114982,0.16013071895424835
+different family,DT vs RF,main_dt_rf40_136548,main_rf_rf40_136548,0.33964340116722025,0.3412698412698413
+different family,DT vs XGB,main_dt_rf40_136548,main_xgb_rf40_136548,0.26928112348618805,0.21676852559205495
+different family,DT vs LR,main_dt_rf40_136548,main_lr_rf40_136548,0.13590263353889417,0.18973346914523387
+different family,RF vs XGB,main_rf_rf40_136548,main_xgb_rf40_136548,0.22865412226999704,0.2855820649938297
+different family,LR vs RF,main_rf_rf40_136548,main_lr_rf40_136548,0.16230415682648275,0.21561144393961731
+different family,LR vs XGB,main_xgb_rf40_136548,main_lr_rf40_136548,0.061847145356078596,0.172756981580511
+different family,DT vs RF,main_dt_rf40_142707,main_rf_rf40_142707,0.30155941919173884,0.28514132925897634
+different family,DT vs XGB,main_dt_rf40_142707,main_xgb_rf40_142707,0.263667164686718,0.24743746105975203
+different family,DT vs LR,main_dt_rf40_142707,main_lr_rf40_142707,0.15308346608905896,0.15707383431841634
+different family,RF vs XGB,main_rf_rf40_142707,main_xgb_rf40_142707,0.28467046081321595,0.3336206277382748
+different family,LR vs RF,main_rf_rf40_142707,main_lr_rf40_142707,0.1603595773332385,0.20524461778331748
+different family,LR vs XGB,main_xgb_rf40_142707,main_lr_rf40_142707,0.09303028130830354,0.16770647653000592
+different family,DT vs RF,main_dt_rf40_425828,main_rf_rf40_425828,0.37025472766565026,0.2745098039215686
+different family,DT vs XGB,main_dt_rf40_425828,main_xgb_rf40_425828,0.2204470706253418,0.20469399881164588
+different family,DT vs LR,main_dt_rf40_425828,main_lr_rf40_425828,0.1816832212874438,0.1803327391562686
+different family,RF vs XGB,main_rf_rf40_425828,main_xgb_rf40_425828,0.2602058555001102,0.2501536990701077
+different family,LR vs RF,main_rf_rf40_425828,main_lr_rf40_425828,0.19489292105317696,0.18170091002908342
+different family,LR vs XGB,main_xgb_rf40_425828,main_lr_rf40_425828,0.06952417322401921,0.14949807674265878
+different family,DT vs RF,main_dt_rf40_692819,main_rf_rf40_692819,0.24676128614404,0.2785942128047391
+different family,DT vs XGB,main_dt_rf40_692819,main_xgb_rf40_692819,0.18163310768621865,0.23655618547259413
+different family,DT vs LR,main_dt_rf40_692819,main_lr_rf40_692819,0.1649731645509009,0.1990493166963755
+different family,RF vs XGB,main_rf_rf40_692819,main_xgb_rf40_692819,0.34785187094956477,0.34185912127088597
+different family,LR vs RF,main_rf_rf40_692819,main_lr_rf40_692819,0.21047514357141053,0.2369705457940752
+different family,LR vs XGB,main_xgb_rf40_692819,main_lr_rf40_692819,0.08510006874115246,0.19284172999343277
+different family,DT vs RF,main_dt_all_2184,main_rf_all_2184,0.4630665699958113,0.2547272988449459
+different family,DT vs XGB,main_dt_all_2184,main_xgb_all_2184,0.4066353069137376,0.18621978296900898
+different family,DT vs LR,main_dt_all_2184,main_lr_all_2184,0.1639157887534712,0.1479813616036526
+different family,RF vs XGB,main_rf_all_2184,main_xgb_all_2184,0.46907071386048876,0.31804959746136213
+different family,LR vs RF,main_rf_all_2184,main_lr_all_2184,0.39729888089066906,0.20072574484339187
+different family,LR vs XGB,main_xgb_all_2184,main_lr_all_2184,0.2713540983073499,0.17427369671951717
+different family,DT vs RF,main_dt_all_136548,main_rf_all_136548,0.3874715353214045,0.2478142772260419
+different family,DT vs XGB,main_dt_all_136548,main_xgb_all_136548,0.3724475987029477,0.18259217562623134
+different family,DT vs LR,main_dt_all_136548,main_lr_all_136548,0.12511182867644952,0.12867060699878038
+different family,RF vs XGB,main_rf_all_136548,main_xgb_all_136548,0.473009855389893,0.2701647337870248
+different family,LR vs RF,main_rf_all_136548,main_lr_all_136548,0.4052788643427084,0.18278316111133447
+different family,LR vs XGB,main_xgb_all_136548,main_lr_all_136548,0.2592810507564241,0.1607561684961066
+different family,DT vs RF,main_dt_all_142707,main_rf_all_142707,0.3902326292419469,0.26296579237755713
+different family,DT vs XGB,main_dt_all_142707,main_xgb_all_142707,0.3815122714726886,0.14554992650967885
+different family,DT vs LR,main_dt_all_142707,main_lr_all_142707,0.19427943244698948,0.15175751321262157
+different family,RF vs XGB,main_rf_all_142707,main_xgb_all_142707,0.5023001842250211,0.30270709682474395
+different family,LR vs RF,main_rf_all_142707,main_lr_all_142707,0.366303015039365,0.1513230491558665
+different family,LR vs XGB,main_xgb_all_142707,main_lr_all_142707,0.27530141327735813,0.16669793914375958
+different family,DT vs RF,main_dt_all_425828,main_rf_all_425828,0.41352584945735366,0.27325778796367034
+different family,DT vs XGB,main_dt_all_425828,main_xgb_all_425828,0.36823423976539876,0.21248084560778058
+different family,DT vs LR,main_dt_all_425828,main_lr_all_425828,0.20016103983720504,0.16770647653000595
+different family,RF vs XGB,main_rf_all_425828,main_xgb_all_425828,0.47007004805701613,0.2665732959850607
+different family,LR vs RF,main_rf_all_425828,main_lr_all_425828,0.41052621245446014,0.15800754113447613
+different family,LR vs XGB,main_xgb_all_425828,main_lr_all_425828,0.278712068481189,0.13612909278543953
+different family,DT vs RF,main_dt_all_692819,main_rf_all_692819,0.409615468928026,0.24908751379339614
+different family,DT vs XGB,main_dt_all_692819,main_xgb_all_692819,0.3439096527539445,0.18532851737186104
+different family,DT vs LR,main_dt_all_692819,main_lr_all_692819,0.1654543887238868,0.16895737561372237
+different family,RF vs XGB,main_rf_all_692819,main_xgb_all_692819,0.4795505046469683,0.284992784992785
+different family,LR vs RF,main_rf_all_692819,main_lr_all_692819,0.4379819122636453,0.16654939487756826
+different family,LR vs XGB,main_xgb_all_692819,main_lr_all_692819,0.2872807295862692,0.17439096850861557
+different feature set,Decision Tree,main_dt_anova10_2184,main_dt_anova20_2184,0.7079889807162534,
+different feature set,Decision Tree,main_dt_anova10_2184,main_dt_anova40_2184,0.45565677231908097,
+different feature set,Decision Tree,main_dt_anova10_2184,main_dt_rfe40_2184,0.3635493770550408,
+different feature set,Decision Tree,main_dt_anova10_2184,main_dt_rf20_2184,0.25520803415428184,
+different feature set,Decision Tree,main_dt_anova10_2184,main_dt_rf40_2184,0.32979069137209416,
+different feature set,Decision Tree,main_dt_anova10_2184,main_dt_all_2184,0.3699954503071776,
+different feature set,Decision Tree,main_dt_anova20_2184,main_dt_anova40_2184,0.5846372364220248,
+different feature set,Decision Tree,main_dt_anova20_2184,main_dt_rfe20_2184,0.45134663765782024,
+different feature set,Decision Tree,main_dt_anova20_2184,main_dt_rfe40_2184,0.3971261207481197,
+different feature set,Decision Tree,main_dt_anova20_2184,main_dt_rf20_2184,0.31542046326931295,
+different feature set,Decision Tree,main_dt_anova20_2184,main_dt_rf40_2184,0.29288974273525675,
+different feature set,Decision Tree,main_dt_anova20_2184,main_dt_all_2184,0.45429046750235835,
+different feature set,Decision Tree,main_dt_anova40_2184,main_dt_rfe10_2184,0.5784803545654595,
+different feature set,Decision Tree,main_dt_anova40_2184,main_dt_rfe20_2184,0.7977370976951312,
+different feature set,Decision Tree,main_dt_anova40_2184,main_dt_rfe40_2184,0.6223472473417054,
+different feature set,Decision Tree,main_dt_anova40_2184,main_dt_rf10_2184,0.5655256983334657,
+different feature set,Decision Tree,main_dt_anova40_2184,main_dt_rf20_2184,0.5921075458043515,
+different feature set,Decision Tree,main_dt_anova40_2184,main_dt_rf40_2184,0.41025324460162516,
+different feature set,Decision Tree,main_dt_anova40_2184,main_dt_all_2184,0.6424562228222581,
+different feature set,Decision Tree,main_dt_rfe10_2184,main_dt_rfe20_2184,0.7269876486992167,
+different feature set,Decision Tree,main_dt_rfe10_2184,main_dt_rfe40_2184,0.5360900198193753,
+different feature set,Decision Tree,main_dt_rfe10_2184,main_dt_rf20_2184,0.8012892899255083,
+different feature set,Decision Tree,main_dt_rfe10_2184,main_dt_rf40_2184,0.45467954350437617,
+different feature set,Decision Tree,main_dt_rfe10_2184,main_dt_all_2184,0.5069593400970546,
+different feature set,Decision Tree,main_dt_rfe20_2184,main_dt_rfe40_2184,0.7945680433092623,
+different feature set,Decision Tree,main_dt_rfe20_2184,main_dt_rf10_2184,0.3324675324675324,
+different feature set,Decision Tree,main_dt_rfe20_2184,main_dt_rf20_2184,0.7515180451843828,
+different feature set,Decision Tree,main_dt_rfe20_2184,main_dt_rf40_2184,0.6782546743722876,
+different feature set,Decision Tree,main_dt_rfe20_2184,main_dt_all_2184,0.7651390627792766,
+different feature set,Decision Tree,main_dt_rfe40_2184,main_dt_rf10_2184,0.5334666733320691,
+different feature set,Decision Tree,main_dt_rfe40_2184,main_dt_rf20_2184,0.6590105060182985,
+different feature set,Decision Tree,main_dt_rfe40_2184,main_dt_rf40_2184,0.6336806764056934,
+different feature set,Decision Tree,main_dt_rfe40_2184,main_dt_all_2184,0.8012932036263904,
+different feature set,Decision Tree,main_dt_rf10_2184,main_dt_rf20_2184,0.5847759612727295,
+different feature set,Decision Tree,main_dt_rf10_2184,main_dt_rf40_2184,0.6135227106744614,
+different feature set,Decision Tree,main_dt_rf10_2184,main_dt_all_2184,0.5179435998048372,
+different feature set,Decision Tree,main_dt_rf20_2184,main_dt_rf40_2184,0.6774202943079427,
+different feature set,Decision Tree,main_dt_rf20_2184,main_dt_all_2184,0.5351853129970823,
+different feature set,Decision Tree,main_dt_rf40_2184,main_dt_all_2184,0.5515855757139767,
+different feature set,Decision Tree,main_dt_anova10_136548,main_dt_anova20_136548,0.7090909090909091,
+different feature set,Decision Tree,main_dt_anova10_136548,main_dt_anova40_136548,0.3148143832297064,
+different feature set,Decision Tree,main_dt_anova10_136548,main_dt_rfe40_136548,0.3972224013711026,
+different feature set,Decision Tree,main_dt_anova10_136548,main_dt_rf20_136548,0.2817307817628211,
+different feature set,Decision Tree,main_dt_anova10_136548,main_dt_rf40_136548,0.13732265698259513,
+different feature set,Decision Tree,main_dt_anova10_136548,main_dt_all_136548,0.3845246730109213,
+different feature set,Decision Tree,main_dt_anova20_136548,main_dt_anova40_136548,0.5585422025149298,
+different feature set,Decision Tree,main_dt_anova20_136548,main_dt_rfe20_136548,0.3246126847990561,
+different feature set,Decision Tree,main_dt_anova20_136548,main_dt_rfe40_136548,0.4841307814520899,
+different feature set,Decision Tree,main_dt_anova20_136548,main_dt_rf20_136548,0.3597959644939824,
+different feature set,Decision Tree,main_dt_anova20_136548,main_dt_rf40_136548,0.2488095284803643,
+different feature set,Decision Tree,main_dt_anova20_136548,main_dt_all_136548,0.4299320342160203,
+different feature set,Decision Tree,main_dt_anova40_136548,main_dt_rfe10_136548,0.5714285714285717,
+different feature set,Decision Tree,main_dt_anova40_136548,main_dt_rfe20_136548,0.8230127870450331,
+different feature set,Decision Tree,main_dt_anova40_136548,main_dt_rfe40_136548,0.6546727813370224,
+different feature set,Decision Tree,main_dt_anova40_136548,main_dt_rf10_136548,0.5511751487356892,
+different feature set,Decision Tree,main_dt_anova40_136548,main_dt_rf20_136548,0.6059883202802173,
+different feature set,Decision Tree,main_dt_anova40_136548,main_dt_rf40_136548,0.49001622208722284,
+different feature set,Decision Tree,main_dt_anova40_136548,main_dt_all_136548,0.6342483166797954,
+different feature set,Decision Tree,main_dt_rfe10_136548,main_dt_rfe20_136548,0.7578423626552894,
+different feature set,Decision Tree,main_dt_rfe10_136548,main_dt_rfe40_136548,0.5731994064582777,
+different feature set,Decision Tree,main_dt_rfe10_136548,main_dt_rf20_136548,0.8025974025974026,
+different feature set,Decision Tree,main_dt_rfe10_136548,main_dt_rf40_136548,0.4845308290246059,
+different feature set,Decision Tree,main_dt_rfe10_136548,main_dt_all_136548,0.5917870517677044,
+different feature set,Decision Tree,main_dt_rfe20_136548,main_dt_rfe40_136548,0.7522606863105274,
+different feature set,Decision Tree,main_dt_rfe20_136548,main_dt_rf10_136548,0.34790026688424125,
+different feature set,Decision Tree,main_dt_rfe20_136548,main_dt_rf20_136548,0.725705329153605,
+different feature set,Decision Tree,main_dt_rfe20_136548,main_dt_rf40_136548,0.6801662074591603,
+different feature set,Decision Tree,main_dt_rfe20_136548,main_dt_all_136548,0.7980517953589069,
+different feature set,Decision Tree,main_dt_rfe40_136548,main_dt_rf10_136548,0.5147734105669053,
+different feature set,Decision Tree,main_dt_rfe40_136548,main_dt_rf20_136548,0.6099878380186438,
+different feature set,Decision Tree,main_dt_rfe40_136548,main_dt_rf40_136548,0.5844491676840124,
+different feature set,Decision Tree,main_dt_rfe40_136548,main_dt_all_136548,0.7854388199266066,
+different feature set,Decision Tree,main_dt_rf10_136548,main_dt_rf20_136548,0.5149447982365517,
+different feature set,Decision Tree,main_dt_rf10_136548,main_dt_rf40_136548,0.5310079012715353,
+different feature set,Decision Tree,main_dt_rf10_136548,main_dt_all_136548,0.549308786459331,
+different feature set,Decision Tree,main_dt_rf20_136548,main_dt_rf40_136548,0.6966292037185075,
+different feature set,Decision Tree,main_dt_rf20_136548,main_dt_all_136548,0.5567223683628394,
+different feature set,Decision Tree,main_dt_rf40_136548,main_dt_all_136548,0.5190193350861223,
+different feature set,Decision Tree,main_dt_anova10_142707,main_dt_anova20_142707,0.7366391184573001,
+different feature set,Decision Tree,main_dt_anova10_142707,main_dt_anova40_142707,0.21980972983699737,
+different feature set,Decision Tree,main_dt_anova10_142707,main_dt_rfe40_142707,0.5273659124511018,
+different feature set,Decision Tree,main_dt_anova10_142707,main_dt_rf20_142707,0.37727957037469917,
+different feature set,Decision Tree,main_dt_anova10_142707,main_dt_rf40_142707,0.3306338108269427,
+different feature set,Decision Tree,main_dt_anova10_142707,main_dt_all_142707,0.45575695287671464,
+different feature set,Decision Tree,main_dt_anova20_142707,main_dt_anova40_142707,0.5770136871510991,
+different feature set,Decision Tree,main_dt_anova20_142707,main_dt_rfe20_142707,0.6004190220230405,
+different feature set,Decision Tree,main_dt_anova20_142707,main_dt_rfe40_142707,0.6011647255096229,
+different feature set,Decision Tree,main_dt_anova20_142707,main_dt_rf20_142707,0.3565917048167667,
+different feature set,Decision Tree,main_dt_anova20_142707,main_dt_rf40_142707,0.4677554862629258,
+different feature set,Decision Tree,main_dt_anova20_142707,main_dt_all_142707,0.6145878567967318,
+different feature set,Decision Tree,main_dt_anova40_142707,main_dt_rfe10_142707,0.7207792207792209,
+different feature set,Decision Tree,main_dt_anova40_142707,main_dt_rfe20_142707,0.8086463562397094,
+different feature set,Decision Tree,main_dt_anova40_142707,main_dt_rfe40_142707,0.7501093413932011,
+different feature set,Decision Tree,main_dt_anova40_142707,main_dt_rf10_142707,0.5859545297937121,
+different feature set,Decision Tree,main_dt_anova40_142707,main_dt_rf20_142707,0.5613217343623501,
+different feature set,Decision Tree,main_dt_anova40_142707,main_dt_rf40_142707,0.5756196965681523,
+different feature set,Decision Tree,main_dt_anova40_142707,main_dt_all_142707,0.7077928738263921,
+different feature set,Decision Tree,main_dt_rfe10_142707,main_dt_rfe20_142707,0.7622500761539122,
+different feature set,Decision Tree,main_dt_rfe10_142707,main_dt_rfe40_142707,0.7909785987249586,
+different feature set,Decision Tree,main_dt_rfe10_142707,main_dt_rf20_142707,0.672727272727273,
+different feature set,Decision Tree,main_dt_rfe10_142707,main_dt_rf40_142707,0.7134646718757566,
+different feature set,Decision Tree,main_dt_rfe10_142707,main_dt_all_142707,0.7930038687434219,
+different feature set,Decision Tree,main_dt_rfe20_142707,main_dt_rfe40_142707,0.8796752024959964,
+different feature set,Decision Tree,main_dt_rfe20_142707,main_dt_rf10_142707,0.42906439236647587,
+different feature set,Decision Tree,main_dt_rfe20_142707,main_dt_rf20_142707,0.5481191222570534,
+different feature set,Decision Tree,main_dt_rfe20_142707,main_dt_rf40_142707,0.7487657249906853,
+different feature set,Decision Tree,main_dt_rfe20_142707,main_dt_all_142707,0.8678254292477948,
+different feature set,Decision Tree,main_dt_rfe40_142707,main_dt_rf10_142707,0.5423894639435587,
+different feature set,Decision Tree,main_dt_rfe40_142707,main_dt_rf20_142707,0.43501301027796657,
+different feature set,Decision Tree,main_dt_rfe40_142707,main_dt_rf40_142707,0.6220945195726557,
+different feature set,Decision Tree,main_dt_rfe40_142707,main_dt_all_142707,0.863770612625234,
+different feature set,Decision Tree,main_dt_rf10_142707,main_dt_rf20_142707,0.4788547909640853,
+different feature set,Decision Tree,main_dt_rf10_142707,main_dt_rf40_142707,0.5354493392991472,
+different feature set,Decision Tree,main_dt_rf10_142707,main_dt_all_142707,0.6011894498342598,
+different feature set,Decision Tree,main_dt_rf20_142707,main_dt_rf40_142707,0.5323824622438148,
+different feature set,Decision Tree,main_dt_rf20_142707,main_dt_all_142707,0.44761785707604607,
+different feature set,Decision Tree,main_dt_rf40_142707,main_dt_all_142707,0.5042067238794558,
+different feature set,Decision Tree,main_dt_anova10_425828,main_dt_anova20_425828,0.6486743738948474,
+different feature set,Decision Tree,main_dt_anova10_425828,main_dt_anova40_425828,0.35502813958470214,
+different feature set,Decision Tree,main_dt_anova10_425828,main_dt_rfe40_425828,0.45609735393636175,
+different feature set,Decision Tree,main_dt_anova10_425828,main_dt_rf20_425828,0.240950638540214,
+different feature set,Decision Tree,main_dt_anova10_425828,main_dt_rf40_425828,0.32268750938285684,
+different feature set,Decision Tree,main_dt_anova10_425828,main_dt_all_425828,0.45481443889204765,
+different feature set,Decision Tree,main_dt_anova20_425828,main_dt_anova40_425828,0.595892216895172,
+different feature set,Decision Tree,main_dt_anova20_425828,main_dt_rfe20_425828,0.5901483618230189,
+different feature set,Decision Tree,main_dt_anova20_425828,main_dt_rfe40_425828,0.6131537505711532,
+different feature set,Decision Tree,main_dt_anova20_425828,main_dt_rf20_425828,0.3949367694554862,
+different feature set,Decision Tree,main_dt_anova20_425828,main_dt_rf40_425828,0.4839304404648257,
+different feature set,Decision Tree,main_dt_anova20_425828,main_dt_all_425828,0.5670264971317648,
+different feature set,Decision Tree,main_dt_anova40_425828,main_dt_rfe10_425828,0.7232106293864391,
+different feature set,Decision Tree,main_dt_anova40_425828,main_dt_rfe20_425828,0.7994072027196931,
+different feature set,Decision Tree,main_dt_anova40_425828,main_dt_rfe40_425828,0.6739318300248379,
+different feature set,Decision Tree,main_dt_anova40_425828,main_dt_rf10_425828,0.618181818181818,
+different feature set,Decision Tree,main_dt_anova40_425828,main_dt_rf20_425828,0.7120936904680185,
+different feature set,Decision Tree,main_dt_anova40_425828,main_dt_rf40_425828,0.5825002465999503,
+different feature set,Decision Tree,main_dt_anova40_425828,main_dt_all_425828,0.6828951619933594,
+different feature set,Decision Tree,main_dt_rfe10_425828,main_dt_rfe20_425828,0.8294337061767467,
+different feature set,Decision Tree,main_dt_rfe10_425828,main_dt_rfe40_425828,0.7980314284747428,
+different feature set,Decision Tree,main_dt_rfe10_425828,main_dt_rf20_425828,0.8337662337662338,
+different feature set,Decision Tree,main_dt_rfe10_425828,main_dt_rf40_425828,0.7210307322832047,
+different feature set,Decision Tree,main_dt_rfe10_425828,main_dt_all_425828,0.7686636274974223,
+different feature set,Decision Tree,main_dt_rfe20_425828,main_dt_rfe40_425828,0.8364348712341285,
+different feature set,Decision Tree,main_dt_rfe20_425828,main_dt_rf10_425828,0.2699781889621633,
+different feature set,Decision Tree,main_dt_rfe20_425828,main_dt_rf20_425828,0.644236591167346,
+different feature set,Decision Tree,main_dt_rfe20_425828,main_dt_rf40_425828,0.8119553795358144,
+different feature set,Decision Tree,main_dt_rfe20_425828,main_dt_all_425828,0.8305197428199675,
+different feature set,Decision Tree,main_dt_rfe40_425828,main_dt_rf10_425828,0.5391940043869207,
+different feature set,Decision Tree,main_dt_rfe40_425828,main_dt_rf20_425828,0.49556224631120893,
+different feature set,Decision Tree,main_dt_rfe40_425828,main_dt_rf40_425828,0.6070812965077691,
+different feature set,Decision Tree,main_dt_rfe40_425828,main_dt_all_425828,0.7248839206533486,
+different feature set,Decision Tree,main_dt_rf10_425828,main_dt_rf20_425828,0.6278769112730447,
+different feature set,Decision Tree,main_dt_rf10_425828,main_dt_rf40_425828,0.5908491566637589,
+different feature set,Decision Tree,main_dt_rf10_425828,main_dt_all_425828,0.5848898398137075,
+different feature set,Decision Tree,main_dt_rf20_425828,main_dt_rf40_425828,0.5768576733737762,
+different feature set,Decision Tree,main_dt_rf20_425828,main_dt_all_425828,0.5483344576167786,
+different feature set,Decision Tree,main_dt_rf40_425828,main_dt_all_425828,0.4552682996782028,
+different feature set,Decision Tree,main_dt_anova10_692819,main_dt_anova20_692819,0.7318749978294018,
+different feature set,Decision Tree,main_dt_anova10_692819,main_dt_anova40_692819,0.4996826569016907,
+different feature set,Decision Tree,main_dt_anova10_692819,main_dt_rfe40_692819,0.44774530039194327,
+different feature set,Decision Tree,main_dt_anova10_692819,main_dt_rf20_692819,0.25045080452657237,
+different feature set,Decision Tree,main_dt_anova10_692819,main_dt_rf40_692819,0.29788115165807943,
+different feature set,Decision Tree,main_dt_anova10_692819,main_dt_all_692819,0.5433066882434348,
+different feature set,Decision Tree,main_dt_anova20_692819,main_dt_anova40_692819,0.683184161958227,
+different feature set,Decision Tree,main_dt_anova20_692819,main_dt_rfe20_692819,0.6807497828405922,
+different feature set,Decision Tree,main_dt_anova20_692819,main_dt_rfe40_692819,0.6635904668570446,
+different feature set,Decision Tree,main_dt_anova20_692819,main_dt_rf20_692819,0.42742022780120137,
+different feature set,Decision Tree,main_dt_anova20_692819,main_dt_rf40_692819,0.4978842851702973,
+different feature set,Decision Tree,main_dt_anova20_692819,main_dt_all_692819,0.6374997311437658,
+different feature set,Decision Tree,main_dt_anova40_692819,main_dt_rfe10_692819,0.6680158241916339,
+different feature set,Decision Tree,main_dt_anova40_692819,main_dt_rfe20_692819,0.8348026320761556,
+different feature set,Decision Tree,main_dt_anova40_692819,main_dt_rfe40_692819,0.6639822527809375,
+different feature set,Decision Tree,main_dt_anova40_692819,main_dt_rf10_692819,0.5606259935323045,
+different feature set,Decision Tree,main_dt_anova40_692819,main_dt_rf20_692819,0.5307677800584726,
+different feature set,Decision Tree,main_dt_anova40_692819,main_dt_rf40_692819,0.5618780144041686,
+different feature set,Decision Tree,main_dt_anova40_692819,main_dt_all_692819,0.7047103985603244,
+different feature set,Decision Tree,main_dt_rfe10_692819,main_dt_rfe20_692819,0.8326884900539736,
+different feature set,Decision Tree,main_dt_rfe10_692819,main_dt_rfe40_692819,0.7324530045331137,
+different feature set,Decision Tree,main_dt_rfe10_692819,main_dt_rf20_692819,0.7922077922077925,
+different feature set,Decision Tree,main_dt_rfe10_692819,main_dt_rf40_692819,0.6145853093304037,
+different feature set,Decision Tree,main_dt_rfe10_692819,main_dt_all_692819,0.7241692436948717,
+different feature set,Decision Tree,main_dt_rfe20_692819,main_dt_rfe40_692819,0.8478596364090397,
+different feature set,Decision Tree,main_dt_rfe20_692819,main_dt_rf10_692819,0.3997820254106484,
+different feature set,Decision Tree,main_dt_rfe20_692819,main_dt_rf20_692819,0.6048602353859629,
+different feature set,Decision Tree,main_dt_rfe20_692819,main_dt_rf40_692819,0.7872145355829475,
+different feature set,Decision Tree,main_dt_rfe20_692819,main_dt_all_692819,0.8624707572841959,
+different feature set,Decision Tree,main_dt_rfe40_692819,main_dt_rf10_692819,0.4950690113300144,
+different feature set,Decision Tree,main_dt_rfe40_692819,main_dt_rf20_692819,0.5335609284803324,
+different feature set,Decision Tree,main_dt_rfe40_692819,main_dt_rf40_692819,0.5580475697244618,
+different feature set,Decision Tree,main_dt_rfe40_692819,main_dt_all_692819,0.7351894048017699,
+different feature set,Decision Tree,main_dt_rf10_692819,main_dt_rf20_692819,0.6640276085347913,
+different feature set,Decision Tree,main_dt_rf10_692819,main_dt_rf40_692819,0.5896352468363065,
+different feature set,Decision Tree,main_dt_rf10_692819,main_dt_all_692819,0.5653205784463363,
+different feature set,Decision Tree,main_dt_rf20_692819,main_dt_rf40_692819,0.6075661839715458,
+different feature set,Decision Tree,main_dt_rf20_692819,main_dt_all_692819,0.49586057436272724,
+different feature set,Decision Tree,main_dt_rf40_692819,main_dt_all_692819,0.43006936177850297,
+different feature set,Logistic Regression,main_lr_anova10_2184,main_lr_anova20_2184,0.5647382920110191,
+different feature set,Logistic Regression,main_lr_anova10_2184,main_lr_anova40_2184,0.2121212121212121,
+different feature set,Logistic Regression,main_lr_anova10_2184,main_lr_rfe40_2184,0.2857142857142858,
+different feature set,Logistic Regression,main_lr_anova10_2184,main_lr_rf20_2184,0.45129870129870137,
+different feature set,Logistic Regression,main_lr_anova10_2184,main_lr_rf40_2184,0.21542699724517905,
+different feature set,Logistic Regression,main_lr_anova10_2184,main_lr_all_2184,0.2947658402203856,
+different feature set,Logistic Regression,main_lr_anova20_2184,main_lr_anova40_2184,0.47218045112781953,
+different feature set,Logistic Regression,main_lr_anova20_2184,main_lr_rfe20_2184,0.6233766233766235,
+different feature set,Logistic Regression,main_lr_anova20_2184,main_lr_rfe40_2184,0.3371628371628371,
+different feature set,Logistic Regression,main_lr_anova20_2184,main_lr_rf20_2184,0.3878787878787879,
+different feature set,Logistic Regression,main_lr_anova20_2184,main_lr_rf40_2184,0.24610389610389607,
+different feature set,Logistic Regression,main_lr_anova20_2184,main_lr_all_2184,0.44128503075871495,
+different feature set,Logistic Regression,main_lr_anova40_2184,main_lr_rfe10_2184,0.5779220779220781,
+different feature set,Logistic Regression,main_lr_anova40_2184,main_lr_rfe20_2184,0.6165584415584414,
+different feature set,Logistic Regression,main_lr_anova40_2184,main_lr_rfe40_2184,0.5945920745920745,
+different feature set,Logistic Regression,main_lr_anova40_2184,main_lr_rf10_2184,0.41818181818181815,
+different feature set,Logistic Regression,main_lr_anova40_2184,main_lr_rf20_2184,0.30082644628099175,
+different feature set,Logistic Regression,main_lr_anova40_2184,main_lr_rf40_2184,0.5543356643356643,
+different feature set,Logistic Regression,main_lr_anova40_2184,main_lr_all_2184,0.762561828415487,
+different feature set,Logistic Regression,main_lr_rfe10_2184,main_lr_rfe20_2184,0.6539944903581266,
+different feature set,Logistic Regression,main_lr_rfe10_2184,main_lr_rfe40_2184,0.6231404958677685,
+different feature set,Logistic Regression,main_lr_rfe10_2184,main_lr_rf20_2184,0.7506493506493507,
+different feature set,Logistic Regression,main_lr_rfe10_2184,main_lr_rf40_2184,0.5952380952380953,
+different feature set,Logistic Regression,main_lr_rfe10_2184,main_lr_all_2184,0.5625344352617079,
+different feature set,Logistic Regression,main_lr_rfe20_2184,main_lr_rfe40_2184,0.7026657552973341,
+different feature set,Logistic Regression,main_lr_rfe20_2184,main_lr_rf10_2184,0.6623376623376624,
+different feature set,Logistic Regression,main_lr_rfe20_2184,main_lr_rf20_2184,0.553030303030303,
+different feature set,Logistic Regression,main_lr_rfe20_2184,main_lr_rf40_2184,0.583116883116883,
+different feature set,Logistic Regression,main_lr_rfe20_2184,main_lr_all_2184,0.6248803827751196,
+different feature set,Logistic Regression,main_lr_rfe40_2184,main_lr_rf10_2184,0.5022172949002218,
+different feature set,Logistic Regression,main_lr_rfe40_2184,main_lr_rf20_2184,0.5734523145566092,
+different feature set,Logistic Regression,main_lr_rfe40_2184,main_lr_rf40_2184,0.7358886759436715,
+different feature set,Logistic Regression,main_lr_rfe40_2184,main_lr_all_2184,0.8164078158449114,
+different feature set,Logistic Regression,main_lr_rf10_2184,main_lr_rf20_2184,0.7084257206208427,
+different feature set,Logistic Regression,main_lr_rf10_2184,main_lr_rf40_2184,0.49223946784922396,
+different feature set,Logistic Regression,main_lr_rf10_2184,main_lr_all_2184,0.5277161862527717,
+different feature set,Logistic Regression,main_lr_rf20_2184,main_lr_rf40_2184,0.6136534646692658,
+different feature set,Logistic Regression,main_lr_rf20_2184,main_lr_all_2184,0.6259662083589848,
+different feature set,Logistic Regression,main_lr_rf40_2184,main_lr_all_2184,0.736134210099873,
+different feature set,Logistic Regression,main_lr_anova10_136548,main_lr_anova20_136548,0.5085399449035811,
+different feature set,Logistic Regression,main_lr_anova10_136548,main_lr_anova40_136548,0.2121212121212121,
+different feature set,Logistic Regression,main_lr_anova10_136548,main_lr_rfe40_136548,0.3603896103896105,
+different feature set,Logistic Regression,main_lr_anova10_136548,main_lr_rf20_136548,0.4675324675324676,
+different feature set,Logistic Regression,main_lr_anova10_136548,main_lr_rf40_136548,0.16473829201101928,
+different feature set,Logistic Regression,main_lr_anova10_136548,main_lr_all_136548,0.3234159779614325,
+different feature set,Logistic Regression,main_lr_anova20_136548,main_lr_anova40_136548,0.4337662337662337,
+different feature set,Logistic Regression,main_lr_anova20_136548,main_lr_rfe20_136548,0.5865800865800866,
+different feature set,Logistic Regression,main_lr_anova20_136548,main_lr_rfe40_136548,0.33266733266733267,
+different feature set,Logistic Regression,main_lr_anova20_136548,main_lr_rf20_136548,0.38484848484848483,
+different feature set,Logistic Regression,main_lr_anova20_136548,main_lr_rf40_136548,0.20616883116883117,
+different feature set,Logistic Regression,main_lr_anova20_136548,main_lr_all_136548,0.46288448393711545,
+different feature set,Logistic Regression,main_lr_anova40_136548,main_lr_rfe10_136548,0.6266233766233767,
+different feature set,Logistic Regression,main_lr_anova40_136548,main_lr_rfe20_136548,0.6136363636363634,
+different feature set,Logistic Regression,main_lr_anova40_136548,main_lr_rfe40_136548,0.6539549339549339,
+different feature set,Logistic Regression,main_lr_anova40_136548,main_lr_rf10_136548,0.2636363636363636,
+different feature set,Logistic Regression,main_lr_anova40_136548,main_lr_rf20_136548,0.35702479338842974,
+different feature set,Logistic Regression,main_lr_anova40_136548,main_lr_rf40_136548,0.5827272727272726,
+different feature set,Logistic Regression,main_lr_anova40_136548,main_lr_all_136548,0.7274603445335154,
+different feature set,Logistic Regression,main_lr_rfe10_136548,main_lr_rfe20_136548,0.6418732782369145,
+different feature set,Logistic Regression,main_lr_rfe10_136548,main_lr_rfe40_136548,0.6573002754820936,
+different feature set,Logistic Regression,main_lr_rfe10_136548,main_lr_rf20_136548,0.7142857142857143,
+different feature set,Logistic Regression,main_lr_rfe10_136548,main_lr_rf40_136548,0.6277056277056278,
+different feature set,Logistic Regression,main_lr_rfe10_136548,main_lr_all_136548,0.5096418732782368,
+different feature set,Logistic Regression,main_lr_rfe20_136548,main_lr_rfe40_136548,0.6478468899521531,
+different feature set,Logistic Regression,main_lr_rfe20_136548,main_lr_rf10_136548,0.6155844155844156,
+different feature set,Logistic Regression,main_lr_rfe20_136548,main_lr_rf20_136548,0.5242424242424243,
+different feature set,Logistic Regression,main_lr_rfe20_136548,main_lr_rf40_136548,0.5123376623376622,
+different feature set,Logistic Regression,main_lr_rfe20_136548,main_lr_all_136548,0.5660970608339029,
+different feature set,Logistic Regression,main_lr_rfe40_136548,main_lr_rf10_136548,0.4678492239467849,
+different feature set,Logistic Regression,main_lr_rfe40_136548,main_lr_rf20_136548,0.5482431678750697,
+different feature set,Logistic Regression,main_lr_rfe40_136548,main_lr_rf40_136548,0.7176384305097178,
+different feature set,Logistic Regression,main_lr_rfe40_136548,main_lr_all_136548,0.7967382589262868,
+different feature set,Logistic Regression,main_lr_rf10_136548,main_lr_rf20_136548,0.6529933481152995,
+different feature set,Logistic Regression,main_lr_rf10_136548,main_lr_rf40_136548,0.4700665188470067,
+different feature set,Logistic Regression,main_lr_rf10_136548,main_lr_all_136548,0.44678492239467854,
+different feature set,Logistic Regression,main_lr_rf20_136548,main_lr_rf40_136548,0.5934058417128394,
+different feature set,Logistic Regression,main_lr_rf20_136548,main_lr_all_136548,0.5683699295437443,
+different feature set,Logistic Regression,main_lr_rf40_136548,main_lr_all_136548,0.6909875637591908,
+different feature set,Logistic Regression,main_lr_anova10_142707,main_lr_anova20_142707,0.5250688705234159,
+different feature set,Logistic Regression,main_lr_anova10_142707,main_lr_anova40_142707,0.20991735537190082,
+different feature set,Logistic Regression,main_lr_anova10_142707,main_lr_rfe40_142707,0.3344155844155845,
+different feature set,Logistic Regression,main_lr_anova10_142707,main_lr_rf20_142707,0.5000000000000001,
+different feature set,Logistic Regression,main_lr_anova10_142707,main_lr_rf40_142707,0.2352617079889807,
+different feature set,Logistic Regression,main_lr_anova10_142707,main_lr_all_142707,0.30578512396694213,
+different feature set,Logistic Regression,main_lr_anova20_142707,main_lr_anova40_142707,0.44210526315789467,
+different feature set,Logistic Regression,main_lr_anova20_142707,main_lr_rfe20_142707,0.5800865800865801,
+different feature set,Logistic Regression,main_lr_anova20_142707,main_lr_rfe40_142707,0.2787212787212787,
+different feature set,Logistic Regression,main_lr_anova20_142707,main_lr_rf20_142707,0.35151515151515156,
+different feature set,Logistic Regression,main_lr_anova20_142707,main_lr_rf40_142707,0.18668831168831168,
+different feature set,Logistic Regression,main_lr_anova20_142707,main_lr_all_142707,0.4192754613807244,
+different feature set,Logistic Regression,main_lr_anova40_142707,main_lr_rfe10_142707,0.5649350649350651,
+different feature set,Logistic Regression,main_lr_anova40_142707,main_lr_rfe20_142707,0.5597402597402596,
+different feature set,Logistic Regression,main_lr_anova40_142707,main_lr_rfe40_142707,0.6057187257187256,
+different feature set,Logistic Regression,main_lr_anova40_142707,main_lr_rf10_142707,0.41818181818181804,
+different feature set,Logistic Regression,main_lr_anova40_142707,main_lr_rf20_142707,0.3297520661157025,
+different feature set,Logistic Regression,main_lr_anova40_142707,main_lr_rf40_142707,0.5734965034965035,
+different feature set,Logistic Regression,main_lr_anova40_142707,main_lr_all_142707,0.7428620160327479,
+different feature set,Logistic Regression,main_lr_rfe10_142707,main_lr_rfe20_142707,0.7157024793388429,
+different feature set,Logistic Regression,main_lr_rfe10_142707,main_lr_rfe40_142707,0.6694214876033057,
+different feature set,Logistic Regression,main_lr_rfe10_142707,main_lr_rf20_142707,0.7922077922077922,
+different feature set,Logistic Regression,main_lr_rfe10_142707,main_lr_rf40_142707,0.5194805194805194,
+different feature set,Logistic Regression,main_lr_rfe10_142707,main_lr_all_142707,0.5482093663911847,
+different feature set,Logistic Regression,main_lr_rfe20_142707,main_lr_rfe40_142707,0.6247436773752563,
+different feature set,Logistic Regression,main_lr_rfe20_142707,main_lr_rf10_142707,0.6467532467532467,
+different feature set,Logistic Regression,main_lr_rfe20_142707,main_lr_rf20_142707,0.5681818181818181,
+different feature set,Logistic Regression,main_lr_rfe20_142707,main_lr_rf40_142707,0.5003246753246753,
+different feature set,Logistic Regression,main_lr_rfe20_142707,main_lr_all_142707,0.5685577580314423,
+different feature set,Logistic Regression,main_lr_rfe40_142707,main_lr_rf10_142707,0.5254988913525499,
+different feature set,Logistic Regression,main_lr_rfe40_142707,main_lr_rf20_142707,0.5596207473508087,
+different feature set,Logistic Regression,main_lr_rfe40_142707,main_lr_rf40_142707,0.7161049438277162,
+different feature set,Logistic Regression,main_lr_rfe40_142707,main_lr_all_142707,0.8132516760777222,
+different feature set,Logistic Regression,main_lr_rf10_142707,main_lr_rf20_142707,0.6873614190687362,
+different feature set,Logistic Regression,main_lr_rf10_142707,main_lr_rf40_142707,0.45454545454545464,
+different feature set,Logistic Regression,main_lr_rf10_142707,main_lr_all_142707,0.5376940133037693,
+different feature set,Logistic Regression,main_lr_rf20_142707,main_lr_rf40_142707,0.5477118817976605,
+different feature set,Logistic Regression,main_lr_rf20_142707,main_lr_all_142707,0.5165195977837059,
+different feature set,Logistic Regression,main_lr_rf40_142707,main_lr_all_142707,0.6747812142820588,
+different feature set,Logistic Regression,main_lr_anova10_425828,main_lr_anova20_425828,0.5515151515151515,
+different feature set,Logistic Regression,main_lr_anova10_425828,main_lr_anova40_425828,0.22644628099173547,
+different feature set,Logistic Regression,main_lr_anova10_425828,main_lr_rfe40_425828,0.3701298701298702,
+different feature set,Logistic Regression,main_lr_anova10_425828,main_lr_rf20_425828,0.47402597402597413,
+different feature set,Logistic Regression,main_lr_anova10_425828,main_lr_rf40_425828,0.19779614325068862,
+different feature set,Logistic Regression,main_lr_anova10_425828,main_lr_all_425828,0.29696969696969694,
+different feature set,Logistic Regression,main_lr_anova20_425828,main_lr_anova40_425828,0.47559808612440174,
+different feature set,Logistic Regression,main_lr_anova20_425828,main_lr_rfe20_425828,0.6341991341991343,
+different feature set,Logistic Regression,main_lr_anova20_425828,main_lr_rfe40_425828,0.2547452547452547,
+different feature set,Logistic Regression,main_lr_anova20_425828,main_lr_rf20_425828,0.4287878787878788,
+different feature set,Logistic Regression,main_lr_anova20_425828,main_lr_rf40_425828,0.1967532467532467,
+different feature set,Logistic Regression,main_lr_anova20_425828,main_lr_all_425828,0.40191387559808606,
+different feature set,Logistic Regression,main_lr_anova40_425828,main_lr_rfe10_425828,0.6233766233766236,
+different feature set,Logistic Regression,main_lr_anova40_425828,main_lr_rfe20_425828,0.6334415584415584,
+different feature set,Logistic Regression,main_lr_anova40_425828,main_lr_rfe40_425828,0.5927894327894326,
+different feature set,Logistic Regression,main_lr_anova40_425828,main_lr_rf10_425828,0.34545454545454546,
+different feature set,Logistic Regression,main_lr_anova40_425828,main_lr_rf20_425828,0.3479338842975207,
+different feature set,Logistic Regression,main_lr_anova40_425828,main_lr_rf40_425828,0.5755944055944056,
+different feature set,Logistic Regression,main_lr_anova40_425828,main_lr_all_425828,0.7422991642503839,
+different feature set,Logistic Regression,main_lr_rfe10_425828,main_lr_rfe20_425828,0.7101928374655646,
+different feature set,Logistic Regression,main_lr_rfe10_425828,main_lr_rfe40_425828,0.7112947658402202,
+different feature set,Logistic Regression,main_lr_rfe10_425828,main_lr_rf20_425828,0.7350649350649352,
+different feature set,Logistic Regression,main_lr_rfe10_425828,main_lr_rf40_425828,0.6515151515151516,
+different feature set,Logistic Regression,main_lr_rfe10_425828,main_lr_all_425828,0.5999999999999999,
+different feature set,Logistic Regression,main_lr_rfe20_425828,main_lr_rfe40_425828,0.6773752563226246,
+different feature set,Logistic Regression,main_lr_rfe20_425828,main_lr_rf10_425828,0.6155844155844156,
+different feature set,Logistic Regression,main_lr_rfe20_425828,main_lr_rf20_425828,0.6272727272727272,
+different feature set,Logistic Regression,main_lr_rfe20_425828,main_lr_rf40_425828,0.5610389610389609,
+different feature set,Logistic Regression,main_lr_rfe20_425828,main_lr_all_425828,0.6421052631578946,
+different feature set,Logistic Regression,main_lr_rfe40_425828,main_lr_rf10_425828,0.49334811529933487,
+different feature set,Logistic Regression,main_lr_rfe40_425828,main_lr_rf20_425828,0.5839375348577803,
+different feature set,Logistic Regression,main_lr_rfe40_425828,main_lr_rf40_425828,0.7201386805347203,
+different feature set,Logistic Regression,main_lr_rfe40_425828,main_lr_all_425828,0.8051143827086782,
+different feature set,Logistic Regression,main_lr_rf10_425828,main_lr_rf20_425828,0.6906873614190687,
+different feature set,Logistic Regression,main_lr_rf10_425828,main_lr_rf40_425828,0.4944567627494458,
+different feature set,Logistic Regression,main_lr_rf10_425828,main_lr_all_425828,0.5277161862527717,
+different feature set,Logistic Regression,main_lr_rf20_425828,main_lr_rf40_425828,0.6574321088993774,
+different feature set,Logistic Regression,main_lr_rf20_425828,main_lr_all_425828,0.620767494356659,
+different feature set,Logistic Regression,main_lr_rf40_425828,main_lr_all_425828,0.674610621129668,
+different feature set,Logistic Regression,main_lr_anova10_692819,main_lr_anova20_692819,0.5581267217630853,
+different feature set,Logistic Regression,main_lr_anova10_692819,main_lr_anova40_692819,0.27713498622589533,
+different feature set,Logistic Regression,main_lr_anova10_692819,main_lr_rfe40_692819,0.32792207792207806,
+different feature set,Logistic Regression,main_lr_anova10_692819,main_lr_rf20_692819,0.5129870129870131,
+different feature set,Logistic Regression,main_lr_anova10_692819,main_lr_rf40_692819,0.21101928374655643,
+different feature set,Logistic Regression,main_lr_anova10_692819,main_lr_all_692819,0.24958677685950406,
+different feature set,Logistic Regression,main_lr_anova20_692819,main_lr_anova40_692819,0.46630211893369783,
+different feature set,Logistic Regression,main_lr_anova20_692819,main_lr_rfe20_692819,0.5606060606060607,
+different feature set,Logistic Regression,main_lr_anova20_692819,main_lr_rfe40_692819,0.24975024975024976,
+different feature set,Logistic Regression,main_lr_anova20_692819,main_lr_rf20_692819,0.45,
+different feature set,Logistic Regression,main_lr_anova20_692819,main_lr_rf40_692819,0.24675324675324672,
+different feature set,Logistic Regression,main_lr_anova20_692819,main_lr_all_692819,0.3902939166097061,
+different feature set,Logistic Regression,main_lr_anova40_692819,main_lr_rfe10_692819,0.5941558441558444,
+different feature set,Logistic Regression,main_lr_anova40_692819,main_lr_rfe20_692819,0.6159090909090907,
+different feature set,Logistic Regression,main_lr_anova40_692819,main_lr_rfe40_692819,0.6895726495726495,
+different feature set,Logistic Regression,main_lr_anova40_692819,main_lr_rf10_692819,0.3181818181818181,
+different feature set,Logistic Regression,main_lr_anova40_692819,main_lr_rf20_692819,0.3917355371900827,
+different feature set,Logistic Regression,main_lr_anova40_692819,main_lr_rf40_692819,0.6063636363636364,
+different feature set,Logistic Regression,main_lr_anova40_692819,main_lr_all_692819,0.744243561316732,
+different feature set,Logistic Regression,main_lr_rfe10_692819,main_lr_rfe20_692819,0.7333333333333333,
+different feature set,Logistic Regression,main_lr_rfe10_692819,main_lr_rfe40_692819,0.7112947658402203,
+different feature set,Logistic Regression,main_lr_rfe10_692819,main_lr_rf20_692819,0.7870129870129872,
+different feature set,Logistic Regression,main_lr_rfe10_692819,main_lr_rf40_692819,0.6017316017316018,
+different feature set,Logistic Regression,main_lr_rfe10_692819,main_lr_all_692819,0.5526170798898071,
+different feature set,Logistic Regression,main_lr_rfe20_692819,main_lr_rfe40_692819,0.7032125768967873,
+different feature set,Logistic Regression,main_lr_rfe20_692819,main_lr_rf10_692819,0.683116883116883,
+different feature set,Logistic Regression,main_lr_rfe20_692819,main_lr_rf20_692819,0.5787878787878789,
+different feature set,Logistic Regression,main_lr_rfe20_692819,main_lr_rf40_692819,0.5558441558441557,
+different feature set,Logistic Regression,main_lr_rfe20_692819,main_lr_all_692819,0.6051948051948052,
+different feature set,Logistic Regression,main_lr_rfe40_692819,main_lr_rf10_692819,0.452328159645233,
+different feature set,Logistic Regression,main_lr_rfe40_692819,main_lr_rf20_692819,0.5725599553820414,
+different feature set,Logistic Regression,main_lr_rfe40_692819,main_lr_rf40_692819,0.7463746374637465,
+different feature set,Logistic Regression,main_lr_rfe40_692819,main_lr_all_692819,0.7937869973899248,
+different feature set,Logistic Regression,main_lr_rf10_692819,main_lr_rf20_692819,0.6241685144124169,
+different feature set,Logistic Regression,main_lr_rf10_692819,main_lr_rf40_692819,0.42128603104212864,
+different feature set,Logistic Regression,main_lr_rf10_692819,main_lr_all_692819,0.5310421286031043,
+different feature set,Logistic Regression,main_lr_rf20_692819,main_lr_rf40_692819,0.6291127984130241,
+different feature set,Logistic Regression,main_lr_rf20_692819,main_lr_all_692819,0.5949107326082494,
+different feature set,Logistic Regression,main_lr_rf40_692819,main_lr_all_692819,0.6795237039185249,
+different feature set,Random Forest,main_rf_anova10_2184,main_rf_anova20_2184,0.7520661157024793,
+different feature set,Random Forest,main_rf_anova10_2184,main_rf_anova40_2184,0.6473829201101928,
+different feature set,Random Forest,main_rf_anova10_2184,main_rf_rfe40_2184,0.6266233766233766,
+different feature set,Random Forest,main_rf_anova10_2184,main_rf_rf20_2184,0.5616883116883119,
+different feature set,Random Forest,main_rf_anova10_2184,main_rf_rf40_2184,0.7079889807162534,
+different feature set,Random Forest,main_rf_anova10_2184,main_rf_all_2184,0.7090909090909089,
+different feature set,Random Forest,main_rf_anova20_2184,main_rf_anova40_2184,0.8471633629528363,
+different feature set,Random Forest,main_rf_anova20_2184,main_rf_rfe20_2184,0.8506493506493507,
+different feature set,Random Forest,main_rf_anova20_2184,main_rf_rfe40_2184,0.6598401598401599,
+different feature set,Random Forest,main_rf_anova20_2184,main_rf_rf20_2184,0.7393939393939394,
+different feature set,Random Forest,main_rf_anova20_2184,main_rf_rf40_2184,0.6418831168831168,
+different feature set,Random Forest,main_rf_anova20_2184,main_rf_all_2184,0.869583048530417,
+different feature set,Random Forest,main_rf_anova40_2184,main_rf_rfe10_2184,0.6428571428571431,
+different feature set,Random Forest,main_rf_anova40_2184,main_rf_rfe20_2184,0.8548701298701299,
+different feature set,Random Forest,main_rf_anova40_2184,main_rf_rfe40_2184,0.8467754467754468,
+different feature set,Random Forest,main_rf_anova40_2184,main_rf_rf10_2184,0.6454545454545454,
+different feature set,Random Forest,main_rf_anova40_2184,main_rf_rf20_2184,0.6760330578512398,
+different feature set,Random Forest,main_rf_anova40_2184,main_rf_rf40_2184,0.7171328671328672,
+different feature set,Random Forest,main_rf_anova40_2184,main_rf_all_2184,0.8693160498038549,
+different feature set,Random Forest,main_rf_rfe10_2184,main_rf_rfe20_2184,0.8391184573002753,
+different feature set,Random Forest,main_rf_rfe10_2184,main_rf_rfe40_2184,0.7267217630853993,
+different feature set,Random Forest,main_rf_rfe10_2184,main_rf_rf20_2184,0.7610389610389613,
+different feature set,Random Forest,main_rf_rfe10_2184,main_rf_rf40_2184,0.7467532467532468,
+different feature set,Random Forest,main_rf_rfe10_2184,main_rf_all_2184,0.7928374655647382,
+different feature set,Random Forest,main_rf_rfe20_2184,main_rf_rfe40_2184,0.8833902939166097,
+different feature set,Random Forest,main_rf_rfe20_2184,main_rf_rf10_2184,0.7714285714285715,
+different feature set,Random Forest,main_rf_rfe20_2184,main_rf_rf20_2184,0.8424242424242423,
+different feature set,Random Forest,main_rf_rfe20_2184,main_rf_rf40_2184,0.7146103896103895,
+different feature set,Random Forest,main_rf_rfe20_2184,main_rf_all_2184,0.8676691729323308,
+different feature set,Random Forest,main_rf_rfe40_2184,main_rf_rf10_2184,0.7719008264462809,
+different feature set,Random Forest,main_rf_rfe40_2184,main_rf_rf20_2184,0.7678253119429591,
+different feature set,Random Forest,main_rf_rfe40_2184,main_rf_rf40_2184,0.8326113036523594,
+different feature set,Random Forest,main_rf_rfe40_2184,main_rf_all_2184,0.8763602251407132,
+different feature set,Random Forest,main_rf_rf10_2184,main_rf_rf20_2184,0.8203856749311295,
+different feature set,Random Forest,main_rf_rf10_2184,main_rf_rf40_2184,0.8148760330578512,
+different feature set,Random Forest,main_rf_rf10_2184,main_rf_all_2184,0.8049586776859505,
+different feature set,Random Forest,main_rf_rf20_2184,main_rf_rf40_2184,0.7870129870129869,
+different feature set,Random Forest,main_rf_rf20_2184,main_rf_all_2184,0.744360902255639,
+different feature set,Random Forest,main_rf_rf40_2184,main_rf_all_2184,0.8415145829779977,
+different feature set,Random Forest,main_rf_anova10_136548,main_rf_anova20_136548,0.7862258953168044,
+different feature set,Random Forest,main_rf_anova10_136548,main_rf_anova40_136548,0.7421487603305784,
+different feature set,Random Forest,main_rf_anova10_136548,main_rf_rfe40_136548,0.6655844155844157,
+different feature set,Random Forest,main_rf_anova10_136548,main_rf_rf20_136548,0.6623376623376624,
+different feature set,Random Forest,main_rf_anova10_136548,main_rf_rf40_136548,0.7630853994490358,
+different feature set,Random Forest,main_rf_anova10_136548,main_rf_all_136548,0.7818181818181816,
+different feature set,Random Forest,main_rf_anova20_136548,main_rf_anova40_136548,0.9045796308954202,
+different feature set,Random Forest,main_rf_anova20_136548,main_rf_rfe20_136548,0.8419913419913421,
+different feature set,Random Forest,main_rf_anova20_136548,main_rf_rfe40_136548,0.8076923076923079,
+different feature set,Random Forest,main_rf_anova20_136548,main_rf_rf20_136548,0.6878787878787879,
+different feature set,Random Forest,main_rf_anova20_136548,main_rf_rf40_136548,0.6948051948051946,
+different feature set,Random Forest,main_rf_anova20_136548,main_rf_all_136548,0.855228981544771,
+different feature set,Random Forest,main_rf_anova40_136548,main_rf_rfe10_136548,0.7500000000000001,
+different feature set,Random Forest,main_rf_anova40_136548,main_rf_rfe20_136548,0.8564935064935063,
+different feature set,Random Forest,main_rf_anova40_136548,main_rf_rfe40_136548,0.8976845376845376,
+different feature set,Random Forest,main_rf_anova40_136548,main_rf_rf10_136548,0.618181818181818,
+different feature set,Random Forest,main_rf_anova40_136548,main_rf_rf20_136548,0.750413223140496,
+different feature set,Random Forest,main_rf_anova40_136548,main_rf_rf40_136548,0.806923076923077,
+different feature set,Random Forest,main_rf_anova40_136548,main_rf_all_136548,0.921900051168344,
+different feature set,Random Forest,main_rf_rfe10_136548,main_rf_rfe20_136548,0.9008264462809916,
+different feature set,Random Forest,main_rf_rfe10_136548,main_rf_rfe40_136548,0.7994490358126721,
+different feature set,Random Forest,main_rf_rfe10_136548,main_rf_rf20_136548,0.7350649350649352,
+different feature set,Random Forest,main_rf_rfe10_136548,main_rf_rf40_136548,0.7619047619047621,
+different feature set,Random Forest,main_rf_rfe10_136548,main_rf_all_136548,0.8314049586776857,
+different feature set,Random Forest,main_rf_rfe20_136548,main_rf_rfe40_136548,0.8980177717019822,
+different feature set,Random Forest,main_rf_rfe20_136548,main_rf_rf10_136548,0.7454545454545456,
+different feature set,Random Forest,main_rf_rfe20_136548,main_rf_rf20_136548,0.8439393939393939,
+different feature set,Random Forest,main_rf_rfe20_136548,main_rf_rf40_136548,0.8185064935064935,
+different feature set,Random Forest,main_rf_rfe20_136548,main_rf_all_136548,0.8754613807245385,
+different feature set,Random Forest,main_rf_rfe40_136548,main_rf_rf10_136548,0.8082644628099172,
+different feature set,Random Forest,main_rf_rfe40_136548,main_rf_rf20_136548,0.8618538324420679,
+different feature set,Random Forest,main_rf_rfe40_136548,main_rf_rf40_136548,0.8121167688616368,
+different feature set,Random Forest,main_rf_rfe40_136548,main_rf_all_136548,0.8835237932798911,
+different feature set,Random Forest,main_rf_rf10_136548,main_rf_rf20_136548,0.8038567493112947,
+different feature set,Random Forest,main_rf_rf10_136548,main_rf_rf40_136548,0.7101928374655647,
+different feature set,Random Forest,main_rf_rf10_136548,main_rf_all_136548,0.7101928374655646,
+different feature set,Random Forest,main_rf_rf20_136548,main_rf_rf40_136548,0.7599453178400547,
+different feature set,Random Forest,main_rf_rf20_136548,main_rf_all_136548,0.8101161995898838,
+different feature set,Random Forest,main_rf_rf40_136548,main_rf_all_136548,0.8020979020979021,
+different feature set,Random Forest,main_rf_anova10_142707,main_rf_anova20_142707,0.8314049586776857,
+different feature set,Random Forest,main_rf_anova10_142707,main_rf_anova40_142707,0.6264462809917354,
+different feature set,Random Forest,main_rf_anova10_142707,main_rf_rfe40_142707,0.4902597402597404,
+different feature set,Random Forest,main_rf_anova10_142707,main_rf_rf20_142707,0.6233766233766235,
+different feature set,Random Forest,main_rf_anova10_142707,main_rf_rf40_142707,0.6363636363636362,
+different feature set,Random Forest,main_rf_anova10_142707,main_rf_all_142707,0.6760330578512396,
+different feature set,Random Forest,main_rf_anova20_142707,main_rf_anova40_142707,0.8842105263157894,
+different feature set,Random Forest,main_rf_anova20_142707,main_rf_rfe20_142707,0.8116883116883117,
+different feature set,Random Forest,main_rf_anova20_142707,main_rf_rfe40_142707,0.7867132867132867,
+different feature set,Random Forest,main_rf_anova20_142707,main_rf_rf20_142707,0.7545454545454546,
+different feature set,Random Forest,main_rf_anova20_142707,main_rf_rf40_142707,0.7344155844155843,
+different feature set,Random Forest,main_rf_anova20_142707,main_rf_all_142707,0.8534518113465481,
+different feature set,Random Forest,main_rf_anova40_142707,main_rf_rfe10_142707,0.7207792207792209,
+different feature set,Random Forest,main_rf_anova40_142707,main_rf_rfe20_142707,0.8295454545454544,
+different feature set,Random Forest,main_rf_anova40_142707,main_rf_rfe40_142707,0.859145299145299,
+different feature set,Random Forest,main_rf_anova40_142707,main_rf_rf10_142707,0.7272727272727271,
+different feature set,Random Forest,main_rf_anova40_142707,main_rf_rf20_142707,0.6165289256198349,
+different feature set,Random Forest,main_rf_anova40_142707,main_rf_rf40_142707,0.7890209790209789,
+different feature set,Random Forest,main_rf_anova40_142707,main_rf_all_142707,0.9107965205526182,
+different feature set,Random Forest,main_rf_rfe10_142707,main_rf_rfe20_142707,0.868870523415978,
+different feature set,Random Forest,main_rf_rfe10_142707,main_rf_rfe40_142707,0.753168044077135,
+different feature set,Random Forest,main_rf_rfe10_142707,main_rf_rf20_142707,0.781818181818182,
+different feature set,Random Forest,main_rf_rfe10_142707,main_rf_rf40_142707,0.6731601731601733,
+different feature set,Random Forest,main_rf_rfe10_142707,main_rf_all_142707,0.802754820936639,
+different feature set,Random Forest,main_rf_rfe20_142707,main_rf_rfe40_142707,0.8583732057416268,
+different feature set,Random Forest,main_rf_rfe20_142707,main_rf_rf10_142707,0.7766233766233768,
+different feature set,Random Forest,main_rf_rfe20_142707,main_rf_rf20_142707,0.8393939393939395,
+different feature set,Random Forest,main_rf_rfe20_142707,main_rf_rf40_142707,0.7029220779220778,
+different feature set,Random Forest,main_rf_rfe20_142707,main_rf_all_142707,0.8646616541353382,
+different feature set,Random Forest,main_rf_rfe40_142707,main_rf_rf10_142707,0.8347107438016529,
+different feature set,Random Forest,main_rf_rfe40_142707,main_rf_rf20_142707,0.8130570409982176,
+different feature set,Random Forest,main_rf_rfe40_142707,main_rf_rf40_142707,0.8210143961610236,
+different feature set,Random Forest,main_rf_rfe40_142707,main_rf_all_142707,0.8804195804195806,
+different feature set,Random Forest,main_rf_rf10_142707,main_rf_rf20_142707,0.8909090909090908,
+different feature set,Random Forest,main_rf_rf10_142707,main_rf_rf40_142707,0.7950413223140494,
+different feature set,Random Forest,main_rf_rf10_142707,main_rf_all_142707,0.7807162534435261,
+different feature set,Random Forest,main_rf_rf20_142707,main_rf_rf40_142707,0.7409432672590566,
+different feature set,Random Forest,main_rf_rf20_142707,main_rf_all_142707,0.714695830485304,
+different feature set,Random Forest,main_rf_rf40_142707,main_rf_all_142707,0.7741429302404914,
+different feature set,Random Forest,main_rf_anova10_425828,main_rf_anova20_425828,0.7531680440771349,
+different feature set,Random Forest,main_rf_anova10_425828,main_rf_anova40_425828,0.7719008264462809,
+different feature set,Random Forest,main_rf_anova10_425828,main_rf_rfe40_425828,0.5844155844155844,
+different feature set,Random Forest,main_rf_anova10_425828,main_rf_rf20_425828,0.6363636363636365,
+different feature set,Random Forest,main_rf_anova10_425828,main_rf_rf40_425828,0.618732782369146,
+different feature set,Random Forest,main_rf_anova10_425828,main_rf_all_425828,0.6760330578512396,
+different feature set,Random Forest,main_rf_anova20_425828,main_rf_anova40_425828,0.8981544771018453,
+different feature set,Random Forest,main_rf_anova20_425828,main_rf_rfe20_425828,0.7900432900432901,
+different feature set,Random Forest,main_rf_anova20_425828,main_rf_rfe40_425828,0.7947052947052946,
+different feature set,Random Forest,main_rf_anova20_425828,main_rf_rf20_425828,0.7242424242424242,
+different feature set,Random Forest,main_rf_anova20_425828,main_rf_rf40_425828,0.6886363636363635,
+different feature set,Random Forest,main_rf_anova20_425828,main_rf_all_425828,0.8575529733424468,
+different feature set,Random Forest,main_rf_anova40_425828,main_rf_rfe10_425828,0.7629870129870131,
+different feature set,Random Forest,main_rf_anova40_425828,main_rf_rfe20_425828,0.7870129870129868,
+different feature set,Random Forest,main_rf_anova40_425828,main_rf_rfe40_425828,0.8954467754467754,
+different feature set,Random Forest,main_rf_anova40_425828,main_rf_rf10_425828,0.7,
+different feature set,Random Forest,main_rf_anova40_425828,main_rf_rf20_425828,0.7727272727272727,
+different feature set,Random Forest,main_rf_anova40_425828,main_rf_rf40_425828,0.7737062937062937,
+different feature set,Random Forest,main_rf_anova40_425828,main_rf_all_425828,0.9074364659730514,
+different feature set,Random Forest,main_rf_rfe10_425828,main_rf_rfe20_425828,0.8931129476584023,
+different feature set,Random Forest,main_rf_rfe10_425828,main_rf_rfe40_425828,0.8358126721763085,
+different feature set,Random Forest,main_rf_rfe10_425828,main_rf_rf20_425828,0.7922077922077921,
+different feature set,Random Forest,main_rf_rfe10_425828,main_rf_rf40_425828,0.6515151515151516,
+different feature set,Random Forest,main_rf_rfe10_425828,main_rf_all_425828,0.7454545454545454,
+different feature set,Random Forest,main_rf_rfe20_425828,main_rf_rfe40_425828,0.8730006835269992,
+different feature set,Random Forest,main_rf_rfe20_425828,main_rf_rf10_425828,0.7922077922077921,
+different feature set,Random Forest,main_rf_rfe20_425828,main_rf_rf20_425828,0.7909090909090909,
+different feature set,Random Forest,main_rf_rfe20_425828,main_rf_rf40_425828,0.6847402597402596,
+different feature set,Random Forest,main_rf_rfe20_425828,main_rf_all_425828,0.853861927546138,
+different feature set,Random Forest,main_rf_rfe40_425828,main_rf_rf10_425828,0.7619834710743801,
+different feature set,Random Forest,main_rf_rfe40_425828,main_rf_rf20_425828,0.7807486631016043,
+different feature set,Random Forest,main_rf_rfe40_425828,main_rf_rf40_425828,0.8052852572647293,
+different feature set,Random Forest,main_rf_rfe40_425828,main_rf_all_425828,0.8871226334640969,
+different feature set,Random Forest,main_rf_rf10_425828,main_rf_rf20_425828,0.8787878787878788,
+different feature set,Random Forest,main_rf_rf10_425828,main_rf_rf40_425828,0.8303030303030302,
+different feature set,Random Forest,main_rf_rf10_425828,main_rf_all_425828,0.8005509641873277,
+different feature set,Random Forest,main_rf_rf20_425828,main_rf_rf40_425828,0.7801777170198222,
+different feature set,Random Forest,main_rf_rf20_425828,main_rf_all_425828,0.7846889952153109,
+different feature set,Random Forest,main_rf_rf40_425828,main_rf_all_425828,0.8169026095855365,
+different feature set,Random Forest,main_rf_anova10_692819,main_rf_anova20_692819,0.746556473829201,
+different feature set,Random Forest,main_rf_anova10_692819,main_rf_anova40_692819,0.6760330578512397,
+different feature set,Random Forest,main_rf_anova10_692819,main_rf_rfe40_692819,0.5259740259740261,
+different feature set,Random Forest,main_rf_anova10_692819,main_rf_rf20_692819,0.603896103896104,
+different feature set,Random Forest,main_rf_anova10_692819,main_rf_rf40_692819,0.6319559228650136,
+different feature set,Random Forest,main_rf_anova10_692819,main_rf_all_692819,0.6760330578512396,
+different feature set,Random Forest,main_rf_anova20_692819,main_rf_anova40_692819,0.8880382775119616,
+different feature set,Random Forest,main_rf_anova20_692819,main_rf_rfe20_692819,0.7727272727272729,
+different feature set,Random Forest,main_rf_anova20_692819,main_rf_rfe40_692819,0.7142857142857143,
+different feature set,Random Forest,main_rf_anova20_692819,main_rf_rf20_692819,0.7757575757575758,
+different feature set,Random Forest,main_rf_anova20_692819,main_rf_rf40_692819,0.6662337662337661,
+different feature set,Random Forest,main_rf_anova20_692819,main_rf_all_692819,0.8846206425153792,
+different feature set,Random Forest,main_rf_anova40_692819,main_rf_rfe10_692819,0.6006493506493508,
+different feature set,Random Forest,main_rf_anova40_692819,main_rf_rfe20_692819,0.7834415584415584,
+different feature set,Random Forest,main_rf_anova40_692819,main_rf_rfe40_692819,0.8072416472416472,
+different feature set,Random Forest,main_rf_anova40_692819,main_rf_rf10_692819,0.6727272727272727,
+different feature set,Random Forest,main_rf_anova40_692819,main_rf_rf20_692819,0.7603305785123967,
+different feature set,Random Forest,main_rf_anova40_692819,main_rf_rf40_692819,0.7376923076923076,
+different feature set,Random Forest,main_rf_anova40_692819,main_rf_all_692819,0.8813917789527547,
+different feature set,Random Forest,main_rf_rfe10_692819,main_rf_rfe20_692819,0.852341597796143,
+different feature set,Random Forest,main_rf_rfe10_692819,main_rf_rfe40_692819,0.7630853994490358,
+different feature set,Random Forest,main_rf_rfe10_692819,main_rf_rf20_692819,0.7766233766233767,
+different feature set,Random Forest,main_rf_rfe10_692819,main_rf_rf40_692819,0.6493506493506496,
+different feature set,Random Forest,main_rf_rfe10_692819,main_rf_all_692819,0.8170798898071626,
+different feature set,Random Forest,main_rf_rfe20_692819,main_rf_rfe40_692819,0.859876965140123,
+different feature set,Random Forest,main_rf_rfe20_692819,main_rf_rf10_692819,0.8857142857142858,
+different feature set,Random Forest,main_rf_rfe20_692819,main_rf_rf20_692819,0.8878787878787879,
+different feature set,Random Forest,main_rf_rfe20_692819,main_rf_rf40_692819,0.743181818181818,
+different feature set,Random Forest,main_rf_rfe20_692819,main_rf_all_692819,0.8910457963089542,
+different feature set,Random Forest,main_rf_rfe40_692819,main_rf_rf10_692819,0.7399449035812672,
+different feature set,Random Forest,main_rf_rfe40_692819,main_rf_rf20_692819,0.8527183600713013,
+different feature set,Random Forest,main_rf_rfe40_692819,main_rf_rf40_692819,0.8302119434817381,
+different feature set,Random Forest,main_rf_rfe40_692819,main_rf_all_692819,0.8760532150776055,
+different feature set,Random Forest,main_rf_rf10_692819,main_rf_rf20_692819,0.7994490358126721,
+different feature set,Random Forest,main_rf_rf10_692819,main_rf_rf40_692819,0.7641873278236914,
+different feature set,Random Forest,main_rf_rf10_692819,main_rf_all_692819,0.7851239669421486,
+different feature set,Random Forest,main_rf_rf20_692819,main_rf_rf40_692819,0.8669856459330144,
+different feature set,Random Forest,main_rf_rf20_692819,main_rf_all_692819,0.8393711551606288,
+different feature set,Random Forest,main_rf_rf40_692819,main_rf_all_692819,0.8005799078969812,
+different feature set,XGBoost,main_xgb_anova10_2184,main_xgb_anova20_2184,0.608815426997245,
+different feature set,XGBoost,main_xgb_anova10_2184,main_xgb_anova40_2184,0.40438732751145917,
+different feature set,XGBoost,main_xgb_anova10_2184,main_xgb_rfe40_2184,0.08080114568189407,
+different feature set,XGBoost,main_xgb_anova10_2184,main_xgb_rf20_2184,0.22873449749933555,
+different feature set,XGBoost,main_xgb_anova10_2184,main_xgb_rf40_2184,0.4194989728898386,
+different feature set,XGBoost,main_xgb_anova10_2184,main_xgb_all_2184,0.2894242963856924,
+different feature set,XGBoost,main_xgb_anova20_2184,main_xgb_anova40_2184,0.7932943667449618,
+different feature set,XGBoost,main_xgb_anova20_2184,main_xgb_rfe20_2184,0.6278030458792816,
+different feature set,XGBoost,main_xgb_anova20_2184,main_xgb_rfe40_2184,0.4941775683795532,
+different feature set,XGBoost,main_xgb_anova20_2184,main_xgb_rf20_2184,0.4526030314062288,
+different feature set,XGBoost,main_xgb_anova20_2184,main_xgb_rf40_2184,0.6530175160957493,
+different feature set,XGBoost,main_xgb_anova20_2184,main_xgb_all_2184,0.7365589702427762,
+different feature set,XGBoost,main_xgb_anova40_2184,main_xgb_rfe10_2184,0.4349846697554103,
+different feature set,XGBoost,main_xgb_anova40_2184,main_xgb_rfe20_2184,0.6284251069190514,
+different feature set,XGBoost,main_xgb_anova40_2184,main_xgb_rfe40_2184,0.7322064413668884,
+different feature set,XGBoost,main_xgb_anova40_2184,main_xgb_rf10_2184,0.5272727272727272,
+different feature set,XGBoost,main_xgb_anova40_2184,main_xgb_rf20_2184,0.6684188064054798,
+different feature set,XGBoost,main_xgb_anova40_2184,main_xgb_rf40_2184,0.8569469879299173,
+different feature set,XGBoost,main_xgb_anova40_2184,main_xgb_all_2184,0.8730888957396381,
+different feature set,XGBoost,main_xgb_rfe10_2184,main_xgb_rfe20_2184,0.7823381187836653,
+different feature set,XGBoost,main_xgb_rfe10_2184,main_xgb_rfe40_2184,0.6224059325958358,
+different feature set,XGBoost,main_xgb_rfe10_2184,main_xgb_rf20_2184,0.7010523568007551,
+different feature set,XGBoost,main_xgb_rfe10_2184,main_xgb_rf40_2184,0.432402159353982,
+different feature set,XGBoost,main_xgb_rfe10_2184,main_xgb_all_2184,0.4476498235254795,
+different feature set,XGBoost,main_xgb_rfe20_2184,main_xgb_rfe40_2184,0.7990724400699626,
+different feature set,XGBoost,main_xgb_rfe20_2184,main_xgb_rf10_2184,0.6675324675324675,
+different feature set,XGBoost,main_xgb_rfe20_2184,main_xgb_rf20_2184,0.7249633682660359,
+different feature set,XGBoost,main_xgb_rfe20_2184,main_xgb_rf40_2184,0.6251350145374386,
+different feature set,XGBoost,main_xgb_rfe20_2184,main_xgb_all_2184,0.6883928779000849,
+different feature set,XGBoost,main_xgb_rfe40_2184,main_xgb_rf10_2184,0.43086836298491415,
+different feature set,XGBoost,main_xgb_rfe40_2184,main_xgb_rf20_2184,0.5629116217196278,
+different feature set,XGBoost,main_xgb_rfe40_2184,main_xgb_rf40_2184,0.5874890537184511,
+different feature set,XGBoost,main_xgb_rfe40_2184,main_xgb_all_2184,0.8266844263894189,
+different feature set,XGBoost,main_xgb_rf10_2184,main_xgb_rf20_2184,0.7588974012487305,
+different feature set,XGBoost,main_xgb_rf10_2184,main_xgb_rf40_2184,0.6536143593225178,
+different feature set,XGBoost,main_xgb_rf10_2184,main_xgb_all_2184,0.39867696769356137,
+different feature set,XGBoost,main_xgb_rf20_2184,main_xgb_rf40_2184,0.746816884899949,
+different feature set,XGBoost,main_xgb_rf20_2184,main_xgb_all_2184,0.5437720218201222,
+different feature set,XGBoost,main_xgb_rf40_2184,main_xgb_all_2184,0.6767361321920558,
+different feature set,XGBoost,main_xgb_anova10_136548,main_xgb_anova20_136548,0.6418732782369145,
+different feature set,XGBoost,main_xgb_anova10_136548,main_xgb_anova40_136548,0.35871626191882,
+different feature set,XGBoost,main_xgb_anova10_136548,main_xgb_rfe40_136548,0.07388936301702026,
+different feature set,XGBoost,main_xgb_anova10_136548,main_xgb_rf20_136548,0.41403449641411555,
+different feature set,XGBoost,main_xgb_anova10_136548,main_xgb_rf40_136548,0.30866608837778925,
+different feature set,XGBoost,main_xgb_anova10_136548,main_xgb_all_136548,0.3591214207456499,
+different feature set,XGBoost,main_xgb_anova20_136548,main_xgb_anova40_136548,0.7390039927767227,
+different feature set,XGBoost,main_xgb_anova20_136548,main_xgb_rfe20_136548,0.5535091638527333,
+different feature set,XGBoost,main_xgb_anova20_136548,main_xgb_rfe40_136548,0.367722933455025,
+different feature set,XGBoost,main_xgb_anova20_136548,main_xgb_rf20_136548,0.5241578421262464,
+different feature set,XGBoost,main_xgb_anova20_136548,main_xgb_rf40_136548,0.5009088434355778,
+different feature set,XGBoost,main_xgb_anova20_136548,main_xgb_all_136548,0.7022340309666961,
+different feature set,XGBoost,main_xgb_anova40_136548,main_xgb_rfe10_136548,0.4952107064178686,
+different feature set,XGBoost,main_xgb_anova40_136548,main_xgb_rfe20_136548,0.6192388991046216,
+different feature set,XGBoost,main_xgb_anova40_136548,main_xgb_rfe40_136548,0.6721570619354457,
+different feature set,XGBoost,main_xgb_anova40_136548,main_xgb_rf10_136548,0.41818181818181804,
+different feature set,XGBoost,main_xgb_anova40_136548,main_xgb_rf20_136548,0.621823145711054,
+different feature set,XGBoost,main_xgb_anova40_136548,main_xgb_rf40_136548,0.7430918308132767,
+different feature set,XGBoost,main_xgb_anova40_136548,main_xgb_all_136548,0.8603177027314292,
+different feature set,XGBoost,main_xgb_rfe10_136548,main_xgb_rfe20_136548,0.78732782369146,
+different feature set,XGBoost,main_xgb_rfe10_136548,main_xgb_rfe40_136548,0.681036183036142,
+different feature set,XGBoost,main_xgb_rfe10_136548,main_xgb_rf20_136548,0.680045614269974,
+different feature set,XGBoost,main_xgb_rfe10_136548,main_xgb_rf40_136548,0.533916300700412,
+different feature set,XGBoost,main_xgb_rfe10_136548,main_xgb_all_136548,0.5800377000492228,
+different feature set,XGBoost,main_xgb_rfe20_136548,main_xgb_rfe40_136548,0.7980034181094254,
+different feature set,XGBoost,main_xgb_rfe20_136548,main_xgb_rf10_136548,0.7766233766233768,
+different feature set,XGBoost,main_xgb_rfe20_136548,main_xgb_rf20_136548,0.7472373397884521,
+different feature set,XGBoost,main_xgb_rfe20_136548,main_xgb_rf40_136548,0.6132228297267568,
+different feature set,XGBoost,main_xgb_rfe20_136548,main_xgb_all_136548,0.7101012109523368,
+different feature set,XGBoost,main_xgb_rfe40_136548,main_xgb_rf10_136548,0.4519995385712836,
+different feature set,XGBoost,main_xgb_rfe40_136548,main_xgb_rf20_136548,0.4975706316697142,
+different feature set,XGBoost,main_xgb_rfe40_136548,main_xgb_rf40_136548,0.5765968073946547,
+different feature set,XGBoost,main_xgb_rfe40_136548,main_xgb_all_136548,0.8272815031459978,
+different feature set,XGBoost,main_xgb_rf10_136548,main_xgb_rf20_136548,0.7584260431529443,
+different feature set,XGBoost,main_xgb_rf10_136548,main_xgb_rf40_136548,0.6460194846420975,
+different feature set,XGBoost,main_xgb_rf10_136548,main_xgb_all_136548,0.37332975418203895,
+different feature set,XGBoost,main_xgb_rf20_136548,main_xgb_rf40_136548,0.7086869594288029,
+different feature set,XGBoost,main_xgb_rf20_136548,main_xgb_all_136548,0.5691484836529273,
+different feature set,XGBoost,main_xgb_rf40_136548,main_xgb_all_136548,0.6618583578026042,
+different feature set,XGBoost,main_xgb_anova10_142707,main_xgb_anova20_142707,0.6584022038567493,
+different feature set,XGBoost,main_xgb_anova10_142707,main_xgb_anova40_142707,0.3522370344695264,
+different feature set,XGBoost,main_xgb_anova10_142707,main_xgb_rfe40_142707,-0.019186689668213453,
+different feature set,XGBoost,main_xgb_anova10_142707,main_xgb_rf20_142707,0.4220779220779221,
+different feature set,XGBoost,main_xgb_anova10_142707,main_xgb_rf40_142707,0.45017250267220527,
+different feature set,XGBoost,main_xgb_anova10_142707,main_xgb_all_142707,0.3054052358134186,
+different feature set,XGBoost,main_xgb_anova20_142707,main_xgb_anova40_142707,0.7951276428084497,
+different feature set,XGBoost,main_xgb_anova20_142707,main_xgb_rfe20_142707,0.5804876502840041,
+different feature set,XGBoost,main_xgb_anova20_142707,main_xgb_rfe40_142707,0.47501912356043313,
+different feature set,XGBoost,main_xgb_anova20_142707,main_xgb_rf20_142707,0.3924877710682859,
+different feature set,XGBoost,main_xgb_anova20_142707,main_xgb_rf40_142707,0.5959307733578775,
+different feature set,XGBoost,main_xgb_anova20_142707,main_xgb_all_142707,0.728521560673845,
+different feature set,XGBoost,main_xgb_anova40_142707,main_xgb_rfe10_142707,0.4952022394959736,
+different feature set,XGBoost,main_xgb_anova40_142707,main_xgb_rfe20_142707,0.66405985855256,
+different feature set,XGBoost,main_xgb_anova40_142707,main_xgb_rfe40_142707,0.6970069849014234,
+different feature set,XGBoost,main_xgb_anova40_142707,main_xgb_rf10_142707,0.5454545454545454,
+different feature set,XGBoost,main_xgb_anova40_142707,main_xgb_rf20_142707,0.6411325757251993,
+different feature set,XGBoost,main_xgb_anova40_142707,main_xgb_rf40_142707,0.7906028739541469,
+different feature set,XGBoost,main_xgb_anova40_142707,main_xgb_all_142707,0.8639499751185933,
+different feature set,XGBoost,main_xgb_rfe10_142707,main_xgb_rfe20_142707,0.8245107788052546,
+different feature set,XGBoost,main_xgb_rfe10_142707,main_xgb_rfe40_142707,0.7321786035029398,
+different feature set,XGBoost,main_xgb_rfe10_142707,main_xgb_rf20_142707,0.6779220779220781,
+different feature set,XGBoost,main_xgb_rfe10_142707,main_xgb_rf40_142707,0.5642004105620535,
+different feature set,XGBoost,main_xgb_rfe10_142707,main_xgb_all_142707,0.6348798732706983,
+different feature set,XGBoost,main_xgb_rfe20_142707,main_xgb_rfe40_142707,0.8320407263047079,
+different feature set,XGBoost,main_xgb_rfe20_142707,main_xgb_rf10_142707,0.7454545454545456,
+different feature set,XGBoost,main_xgb_rfe20_142707,main_xgb_rf20_142707,0.7582148197778534,
+different feature set,XGBoost,main_xgb_rfe20_142707,main_xgb_rf40_142707,0.6456862368558167,
+different feature set,XGBoost,main_xgb_rfe20_142707,main_xgb_all_142707,0.7280860751124529,
+different feature set,XGBoost,main_xgb_rfe40_142707,main_xgb_rf10_142707,0.4568018007659554,
+different feature set,XGBoost,main_xgb_rfe40_142707,main_xgb_rf20_142707,0.5146049874583093,
+different feature set,XGBoost,main_xgb_rfe40_142707,main_xgb_rf40_142707,0.6001183985199678,
+different feature set,XGBoost,main_xgb_rfe40_142707,main_xgb_all_142707,0.837098767420049,
+different feature set,XGBoost,main_xgb_rf10_142707,main_xgb_rf20_142707,0.7767714515657858,
+different feature set,XGBoost,main_xgb_rf10_142707,main_xgb_rf40_142707,0.7152288357139872,
+different feature set,XGBoost,main_xgb_rf10_142707,main_xgb_all_142707,0.48350177856104515,
+different feature set,XGBoost,main_xgb_rf20_142707,main_xgb_rf40_142707,0.7586593456791391,
+different feature set,XGBoost,main_xgb_rf20_142707,main_xgb_all_142707,0.5897592291221089,
+different feature set,XGBoost,main_xgb_rf40_142707,main_xgb_all_142707,0.7123787121213289,
+different feature set,XGBoost,main_xgb_anova10_425828,main_xgb_anova20_425828,0.6145883917853007,
+different feature set,XGBoost,main_xgb_anova10_425828,main_xgb_anova40_425828,0.4341129582749273,
+different feature set,XGBoost,main_xgb_anova10_425828,main_xgb_rfe40_425828,-0.10936858488146117,
+different feature set,XGBoost,main_xgb_anova10_425828,main_xgb_rf20_425828,0.3603896103896104,
+different feature set,XGBoost,main_xgb_anova10_425828,main_xgb_rf40_425828,0.34066824079206304,
+different feature set,XGBoost,main_xgb_anova10_425828,main_xgb_all_425828,0.3427735229420251,
+different feature set,XGBoost,main_xgb_anova20_425828,main_xgb_anova40_425828,0.7613758690252003,
+different feature set,XGBoost,main_xgb_anova20_425828,main_xgb_rfe20_425828,0.6551974091130718,
+different feature set,XGBoost,main_xgb_anova20_425828,main_xgb_rfe40_425828,0.42217852728712707,
+different feature set,XGBoost,main_xgb_anova20_425828,main_xgb_rf20_425828,0.34071850497696055,
+different feature set,XGBoost,main_xgb_anova20_425828,main_xgb_rf40_425828,0.5518646814296598,
+different feature set,XGBoost,main_xgb_anova20_425828,main_xgb_all_425828,0.709122718472167,
+different feature set,XGBoost,main_xgb_anova40_425828,main_xgb_rfe10_425828,0.46546606343899516,
+different feature set,XGBoost,main_xgb_anova40_425828,main_xgb_rfe20_425828,0.6672037925800652,
+different feature set,XGBoost,main_xgb_anova40_425828,main_xgb_rfe40_425828,0.6304950306489098,
+different feature set,XGBoost,main_xgb_anova40_425828,main_xgb_rf10_425828,0.7545454545454544,
+different feature set,XGBoost,main_xgb_anova40_425828,main_xgb_rf20_425828,0.6134832311113579,
+different feature set,XGBoost,main_xgb_anova40_425828,main_xgb_rf40_425828,0.8294969762382588,
+different feature set,XGBoost,main_xgb_anova40_425828,main_xgb_all_425828,0.8331708500378046,
+different feature set,XGBoost,main_xgb_rfe10_425828,main_xgb_rfe20_425828,0.69366391184573,
+different feature set,XGBoost,main_xgb_rfe10_425828,main_xgb_rfe40_425828,0.6632493479520065,
+different feature set,XGBoost,main_xgb_rfe10_425828,main_xgb_rf20_425828,0.671343319471525,
+different feature set,XGBoost,main_xgb_rfe10_425828,main_xgb_rf40_425828,0.4200201414864441,
+different feature set,XGBoost,main_xgb_rfe10_425828,main_xgb_all_425828,0.5092046953362694,
+different feature set,XGBoost,main_xgb_rfe20_425828,main_xgb_rfe40_425828,0.8184299325731584,
+different feature set,XGBoost,main_xgb_rfe20_425828,main_xgb_rf10_425828,0.6987012987012987,
+different feature set,XGBoost,main_xgb_rfe20_425828,main_xgb_rf20_425828,0.7971682273049752,
+different feature set,XGBoost,main_xgb_rfe20_425828,main_xgb_rf40_425828,0.6214513147527615,
+different feature set,XGBoost,main_xgb_rfe20_425828,main_xgb_all_425828,0.6790424145993449,
+different feature set,XGBoost,main_xgb_rfe40_425828,main_xgb_rf10_425828,0.49093634178093914,
+different feature set,XGBoost,main_xgb_rfe40_425828,main_xgb_rf20_425828,0.5372752556733408,
+different feature set,XGBoost,main_xgb_rfe40_425828,main_xgb_rf40_425828,0.5609732978814553,
+different feature set,XGBoost,main_xgb_rfe40_425828,main_xgb_all_425828,0.808326273946146,
+different feature set,XGBoost,main_xgb_rf10_425828,main_xgb_rf20_425828,0.7428439650954275,
+different feature set,XGBoost,main_xgb_rf10_425828,main_xgb_rf40_425828,0.7090018238383725,
+different feature set,XGBoost,main_xgb_rf10_425828,main_xgb_all_425828,0.43578619661819007,
+different feature set,XGBoost,main_xgb_rf20_425828,main_xgb_rf40_425828,0.7251688009951688,
+different feature set,XGBoost,main_xgb_rf20_425828,main_xgb_all_425828,0.568972746364035,
+different feature set,XGBoost,main_xgb_rf40_425828,main_xgb_all_425828,0.6793509615188502,
+different feature set,XGBoost,main_xgb_anova10_692819,main_xgb_anova20_692819,0.6264462809917355,
+different feature set,XGBoost,main_xgb_anova10_692819,main_xgb_anova40_692819,0.47008382285831735,
+different feature set,XGBoost,main_xgb_anova10_692819,main_xgb_rfe40_692819,-0.0011679404143022452,
+different feature set,XGBoost,main_xgb_anova10_692819,main_xgb_rf20_692819,0.41558441558441567,
+different feature set,XGBoost,main_xgb_anova10_692819,main_xgb_rf40_692819,0.49883328864100934,
+different feature set,XGBoost,main_xgb_anova10_692819,main_xgb_all_692819,0.41309505830807575,
+different feature set,XGBoost,main_xgb_anova20_692819,main_xgb_anova40_692819,0.7701038774584749,
+different feature set,XGBoost,main_xgb_anova20_692819,main_xgb_rfe20_692819,0.6031453561259351,
+different feature set,XGBoost,main_xgb_anova20_692819,main_xgb_rfe40_692819,0.37689146235979004,
+different feature set,XGBoost,main_xgb_anova20_692819,main_xgb_rf20_692819,0.5196969696969698,
+different feature set,XGBoost,main_xgb_anova20_692819,main_xgb_rf40_692819,0.6301908712042591,
+different feature set,XGBoost,main_xgb_anova20_692819,main_xgb_all_692819,0.7138483901775614,
+different feature set,XGBoost,main_xgb_anova40_692819,main_xgb_rfe10_692819,0.5020274257049118,
+different feature set,XGBoost,main_xgb_anova40_692819,main_xgb_rfe20_692819,0.6639759263057496,
+different feature set,XGBoost,main_xgb_anova40_692819,main_xgb_rfe40_692819,0.6397594013235518,
+different feature set,XGBoost,main_xgb_anova40_692819,main_xgb_rf10_692819,0.49090909090909085,
+different feature set,XGBoost,main_xgb_anova40_692819,main_xgb_rf20_692819,0.6170882141422183,
+different feature set,XGBoost,main_xgb_anova40_692819,main_xgb_rf40_692819,0.7946798561592839,
+different feature set,XGBoost,main_xgb_anova40_692819,main_xgb_all_692819,0.8339267083875931,
+different feature set,XGBoost,main_xgb_rfe10_692819,main_xgb_rfe20_692819,0.7961432506887051,
+different feature set,XGBoost,main_xgb_rfe10_692819,main_xgb_rfe40_692819,0.6519801590188143,
+different feature set,XGBoost,main_xgb_rfe10_692819,main_xgb_rf20_692819,0.6350555236917422,
+different feature set,XGBoost,main_xgb_rfe10_692819,main_xgb_rf40_692819,0.5344770333559565,
+different feature set,XGBoost,main_xgb_rfe10_692819,main_xgb_all_692819,0.5615022069525324,
+different feature set,XGBoost,main_xgb_rfe20_692819,main_xgb_rfe40_692819,0.844178491723696,
+different feature set,XGBoost,main_xgb_rfe20_692819,main_xgb_rf10_692819,0.6987012987012987,
+different feature set,XGBoost,main_xgb_rfe20_692819,main_xgb_rf20_692819,0.7349707808109109,
+different feature set,XGBoost,main_xgb_rfe20_692819,main_xgb_rf40_692819,0.6202450445032102,
+different feature set,XGBoost,main_xgb_rfe20_692819,main_xgb_all_692819,0.6683736998447675,
+different feature set,XGBoost,main_xgb_rfe40_692819,main_xgb_rf10_692819,0.4679163984584173,
+different feature set,XGBoost,main_xgb_rfe40_692819,main_xgb_rf20_692819,0.5146263426724847,
+different feature set,XGBoost,main_xgb_rfe40_692819,main_xgb_rf40_692819,0.5961234259107722,
+different feature set,XGBoost,main_xgb_rfe40_692819,main_xgb_all_692819,0.7907273451039369,
+different feature set,XGBoost,main_xgb_rf10_692819,main_xgb_rf20_692819,0.7819783572223543,
+different feature set,XGBoost,main_xgb_rf10_692819,main_xgb_rf40_692819,0.6748337849693532,
+different feature set,XGBoost,main_xgb_rf10_692819,main_xgb_all_692819,0.408310213651453,
+different feature set,XGBoost,main_xgb_rf20_692819,main_xgb_rf40_692819,0.7219838038388867,
+different feature set,XGBoost,main_xgb_rf20_692819,main_xgb_all_692819,0.5374113250713362,
+different feature set,XGBoost,main_xgb_rf40_692819,main_xgb_all_692819,0.6772855292904023,

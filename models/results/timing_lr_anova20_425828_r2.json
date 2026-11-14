@@ -1,0 +1,17 @@
+{
+ "run_id": "timing_lr_anova20_425828_r2",
+ "block": "timing",
+ "model": "Logistic Regression",
+ "feature_set": "ANOVA F | top 20",
+ "method": "ANOVA F",
+ "n_features": 20,
+ "seed": 425828,
+ "class_weight": "none",
+ "repeat": 2,
+ "train_rows": 67290,
+ "fit_seconds": 22.2862,
+ "memory_increase_mb": 17.66,
+ "model_size_mb": 0.0026,
+ "inference_ms_per_flow": 0.000314,
+ "converged": true
+}

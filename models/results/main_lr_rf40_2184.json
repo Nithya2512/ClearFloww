@@ -1,0 +1,17 @@
+{
+ "run_id": "main_lr_rf40_2184",
+ "block": "main",
+ "model": "Logistic Regression",
+ "feature_set": "RF importance | top 40",
+ "method": "RF importance",
+ "n_features": 40,
+ "seed": 2184,
+ "class_weight": "none",
+ "repeat": 0,
+ "train_rows": 67290,
+ "fit_seconds": 11.8152,
+ "memory_increase_mb": 28.82,
+ "model_size_mb": 0.004,
+ "inference_ms_per_flow": 0.000314,
+ "converged": true
+}
