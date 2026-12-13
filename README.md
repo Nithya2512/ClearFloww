@@ -15,8 +15,7 @@ ClearFlow trains machine learning models to recognise different types of network
 [Dashboard](#dashboard) ·
 [Run it yourself](#run-it-yourself) ·
 [Project structure](#project-structure) ·
-[Limitations](#limitations) ·
-[Team](#team)
+[Limitations](#limitations)
 
 ## The problem
 
@@ -216,6 +215,8 @@ Download the [dataset from Kaggle](https://www.kaggle.com/datasets/chethuhn/netw
 | [06_evaluation](notebooks/06_evaluation.ipynb) | scores the models (RQ1 and RQ2) | `exports/phase6_eval` |
 | [07_shap](notebooks/07_shap.ipynb) | explains the models (RQ3) | `exports/phase7_shap` |
 
+**To train the models again,** first delete the folders `models/results/` and `models/shap/`. Notebooks 05 and 07 skip any run that already has saved results there, and this repository includes them. On our laptop, training took about 2 hours and SHAP about 45 minutes.
+
 You don't have to run anything to see the results. The notebooks are saved with their outputs, and all result tables and charts are in `exports/`.
 
 ## Project structure
@@ -232,7 +233,7 @@ ClearFlow/
 └── dashboard/          Tableau workbook and the images on this page
 ```
 
-`data/` (2.1 GB) and `models/trained/` (1.2 GB) are too large for GitHub. Once the Kaggle files are in `data/raw/`, the notebooks create the rest.
+`data/` (2.1 GB) and `models/trained/` (1.2 GB) are too large for GitHub. To recreate them, follow the steps in [Run it yourself](#run-it-yourself).
 
 ## Limitations
 
