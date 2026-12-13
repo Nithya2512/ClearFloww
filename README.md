@@ -38,3 +38,16 @@ Run the notebooks in order. `data/` and the trained model files in `models/train
 
 Settings and seeds are in `config.yaml`.
 Class balancing and scaling are done only on the training data, after the split.
+
+## Dashboard
+
+`dashboard/ClearFlow.twbx` is the Tableau workbook. Open it in Tableau Desktop and start with the **ClearFlow** story, which goes through the dashboards in order.
+
+| Dashboard | What it shows |
+|---|---|
+| 1. Data | class sizes and the cleaning steps |
+| 2. RQ1 Feature selection | F1 by number of features, and cost against F1 |
+| 3. RQ2 Attack classes | F1 per attack class, accuracy against F1, and the base rate effect |
+| 4. RQ3 Explanations | how consistent SHAP is, and how much the models rely on the destination port |
+| 4b. Explore | SHAP explorer |
+| 5. Summary | the answers to the three research questions |
