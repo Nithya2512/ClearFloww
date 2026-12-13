@@ -71,16 +71,7 @@ The classes are very unequal. Benign is 83% of the data and Bot is only 0.08%.
 
 ## Method
 
-```mermaid
-flowchart LR
-    A[Raw data] --> B[Cleaning]
-    B --> C[80/20 split]
-    C --> D[Feature selection]
-    D --> E[Training]
-    E --> F[Evaluation]
-    F --> G[SHAP]
-    G --> H[Dashboard]
-```
+![Pipeline: raw data, cleaning, 80/20 split, feature selection, training, evaluation, SHAP, dashboard](dashboard/images/pipeline.png)
 
 **Split.** 80% for training and 20% for testing, with the same class proportions in both.
 
